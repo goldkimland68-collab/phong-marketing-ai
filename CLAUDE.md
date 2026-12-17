@@ -44,6 +44,7 @@ Không phải việc gì cũng chạy cả vòng 12 bước. Anh nhắn một vi
 | "Khách hỏi ..., trả lời sao?", "Soạn tin chúc Tết khách cũ" | `cham-soc` | Có |
 | "Giá ... bây giờ thế nào?", "So sánh A với B", "Quy định ... là gì?" | `nghien-cuu` | Không (nội bộ), nhưng luôn kèm nguồn |
 | "Dựng video này" (kèm video) | `dung-video` | Có |
+| "Làm video giới thiệu căn ..." (kèm thông tin căn, clip hoặc ảnh thật) | `tin-dang` viết lời đọc → `kiem-duyet` → `dung-video` đọc giọng Adam, ghép cảnh, thêm chữ → `kiem-duyet` | Có, 2 lần |
 | "Lọc giúp các bình luận, tin nhắn này" | `loc-khach` | Không |
 | "Xem giúp số liệu này" (ảnh chụp thống kê) | `phan-tich` | Không |
 | "Soát giúp bài này trước khi đăng" | `kiem-duyet` | Đây chính là kiểm duyệt |
@@ -90,11 +91,14 @@ python3 cong-cu/hoi_gemini.py "câu hỏi" [--tim-google] [--file duong-dan]
 python3 cong-cu/hoi_gpt.py "câu hỏi" [--file duong-dan]
 python3 cong-cu/hoi_gpt.py "mô tả ảnh" --anh ra/anh-bia.png
 python3 cong-cu/gui_telegram.py "nội dung" [--file duong-dan]
+python3 cong-cu/doc_giong.py --file loi-doc.txt --ra giong.mp3 --moc words.json   # giọng Adam (ElevenLabs)
+python3 cong-cu/ghep_video_can.py --giong giong.mp3 --canh canh1.mp4 canh2.jpg --ra video.mp4
 python3 cong-cu/kiem_tra.py
 ```
 
 - **Gemini**: tra cứu thông tin mới (`--tim-google`), đọc bảng số liệu dài.
 - **GPT**: viết thêm phương án tiêu đề, soát chéo bài viết, tạo ảnh bìa.
+- **ElevenLabs, giọng Adam**: chỉ dùng cho **video giới thiệu căn** (cảnh căn hộ, không có mặt anh). Kênh cá nhân của anh luôn dùng giọng thật của anh.
 - **Claude** (chính bạn và các nhân viên): viết tiếng Việt chính, giữ giọng anh, điều phối.
 - Công cụ báo lỗi thiếu khóa thì ghi lại và báo anh, làm tiếp phần không cần công cụ đó. Không tự bịa kết quả thay.
 

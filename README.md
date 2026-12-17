@@ -23,6 +23,7 @@ Không cần cài gì trên máy. Mọi thứ nằm trong kho này. Cuối mỗi
 | Anh quay xong rồi (kèm video) | Dựng video, kiểm duyệt, trình anh duyệt |
 | Duyệt / Sửa ... | Ghi quyết định, chuyển bước tiếp |
 | Có khách mới: ... (dán bình luận, tin nhắn) | Lọc khách, soạn tin chăm sóc |
+| Làm video giới thiệu căn ... (kèm thông tin, clip hoặc ảnh thật) | Lời đọc, giọng Adam, ghép cảnh, chữ động; anh duyệt rồi tự đăng |
 | Số liệu tuần: ... | Phân tích, ghi sổ tay bài học |
 | Cập nhật hồ sơ: ... | Sửa `ho-so-cong-ty.md` |
 | Báo cáo | Gửi tóm tắt về Telegram |
@@ -55,6 +56,7 @@ Không bao giờ dán khóa vào chat hay vào file trong kho này. Cả ba khó
 GEMINI_API_KEY=khóa Gemini
 OPENAI_API_KEY=khóa OpenAI
 TELEGRAM_BOT_TOKEN=mã bot Telegram
+ELEVENLABS_API_KEY=khóa ElevenLabs (giọng Adam cho video giới thiệu căn)
 ```
 
 Lấy khóa ở đâu:
