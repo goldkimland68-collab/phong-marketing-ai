@@ -1,48 +1,78 @@
 # Hồ sơ công ty và anh
 
-Cả phòng đọc file này trước khi làm. **Chỉ ghi thông tin đã xác thực.** Mục nào chưa có thì để `[CHƯA ĐIỀN]`. Nhân viên sẽ hỏi anh, không tự bịa.
+Cả phòng đọc file này trước khi làm. **Chỉ ghi thông tin đã xác thực.** Mục nào chưa có thì để `[CHƯA ĐIỀN]` hoặc `[CẦN ANH XÁC NHẬN]`. Nhân viên sẽ hỏi anh, không tự bịa.
 
-Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: "Cập nhật hồ sơ: công ty anh tên là ..., đang bán dự án ...".
+Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: "Cập nhật hồ sơ: ...".
 
 ## Công ty
-- Tên công ty: [CHƯA ĐIỀN]
+- Tên công ty: GOLKIM GROUP [CẦN ANH XÁC NHẬN cách viết: GOLKIM hay GOLDKIM, vì website là goldkimland.com]
 - Lĩnh vực: môi giới, sàn giao dịch; phân phối dự án cho chủ đầu tư.
 - Loại hình chính: căn hộ chung cư; nhà phố, biệt thự; cho thuê.
-- Khu vực hoạt động chính: [CHƯA ĐIỀN]
-- Thông tin liên hệ chính thức (hotline, Zalo OA, website, địa chỉ): [CHƯA ĐIỀN]
+- Khu vực hoạt động chính: Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội); Vinhomes Ocean Park 2 và 3 (khu Nghĩa Trụ). Ngoài ra nhận các dự án Vinhomes trên cả nước.
+- Lưu ý địa chỉ: từ năm 2025 nhiều đơn vị hành chính đã được sắp xếp lại. Khi ghi địa chỉ hành chính trong tin đăng, phải kiểm tra tên mới hiện hành.
+- Thông tin liên hệ chính thức (ghi cuối mỗi nội dung):
+  - Hotline, Zalo: 0974 265 489 · 0981 668 685
+  - Website: goldkimland.com
+  - Ứng dụng: app.goldkimland.com
 
 ## Anh trên kênh
 - Tên hiển thị trên kênh: [CHƯA ĐIỀN]
 - Chức danh: Tổng giám đốc
-- Kinh nghiệm, câu chuyện của anh (vào nghề năm nào, đã làm những gì): [CHƯA ĐIỀN]
+- Kinh nghiệm: 10 năm trong nghề bất động sản. Hiện tập trung vào đầu tư, phát triển doanh nghiệp, và **tìm cơ hội đầu tư căn giá tốt** (căn rẻ hơn mặt bằng).
 - Giọng nói của anh: thẳng thắn, có số liệu (luôn kèm nguồn); gần gũi, hay kể chuyện từ kinh nghiệm thật của nghề; giữ phong thái chuyên gia, điềm đạm. Không giật gân, không làm trò, không hô hào "mua ngay kẻo lỡ".
 - Câu cửa miệng, cách chào đầu video: [CHƯA ĐIỀN]
-- Kênh đang có (đường link TikTok, Facebook, YouTube) và số người theo dõi hiện tại: [CHƯA ĐIỀN]
+- Kênh đang có: TikTok, Facebook, YouTube; mỗi kênh khoảng 1.000 đến 2.000 người theo dõi. Đường link từng kênh: [CHƯA ĐIỀN]
+
+## Định vị gợi ý cho kênh (phòng đề xuất, anh duyệt)
+"Tổng giám đốc 10 năm trong nghề, chuyên săn căn giá tốt ở Vinhomes Ocean Park." Ba mảng nội dung:
+1. **Căn giá tốt tuần này**: căn đang rẻ hơn mặt bằng, vì sao rẻ, có rủi ro gì.
+2. **Đầu tư cho thuê**: giá thuê thực tế, dòng tiền, phân khu nào dễ cho thuê.
+3. **Chuyện nghề 10 năm**: bài học, sai lầm khách hay gặp, kinh nghiệm mua để ở.
 
 ## Dự án, sản phẩm đang bán
-Ghi một mục cho mỗi dự án:
+Công ty bán cả căn sơ cấp (mua từ chủ đầu tư) và căn chuyển nhượng. Với **căn chuyển nhượng**, ghi pháp lý của từng căn (sổ hồng hay hợp đồng mua bán) trong tin đăng. Với **dự án sơ cấp**, chỉ chào bán khi dự án đã đủ điều kiện kinh doanh.
 
-### [Tên dự án]: [CHƯA ĐIỀN]
-- Vị trí:
-- Loại hình (căn hộ, nhà phố, đất nền...):
-- Diện tích, giá từ:
-- Pháp lý (sổ, giấy phép):
-- Tiến độ:
-- Đã đủ điều kiện kinh doanh, được phép chào bán chưa: [CÓ / CHƯA / CẦN KIỂM TRA]
-- Điểm mạnh thật:
-- Điều khách hay lo:
-- Ảnh, video thật đang có ở đâu:
+### Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội)
+- Loại hình: căn hộ, nhà phố, biệt thự, cho thuê.
+- Phân khu, tòa đang có hàng: [CẦN ANH XÁC NHẬN]
+- Khoảng giá đang bán, giá thuê: [CẦN ANH XÁC NHẬN]
+- Ảnh, video thật đang có ở đâu: [CHƯA ĐIỀN]
+
+### Vinhomes Ocean Park 2 (khu Nghĩa Trụ)
+- Loại hình, phân khu đang có hàng: [CẦN ANH XÁC NHẬN]
+- Khoảng giá: [CẦN ANH XÁC NHẬN]
+- Ảnh, video thật: [CHƯA ĐIỀN]
+
+### Vinhomes Ocean Park 3 (khu Nghĩa Trụ)
+- Loại hình, phân khu đang có hàng: [CẦN ANH XÁC NHẬN]
+- Khoảng giá: [CẦN ANH XÁC NHẬN]
+- Ảnh, video thật: [CHƯA ĐIỀN]
+
+### Các dự án Vinhomes khác trên cả nước
+- Dự án nào đang nhận bán: [CẦN ANH XÁC NHẬN]
+
+### Dự án của MIK
+- Dự án nào, vai trò của công ty (phân phối chính thức hay môi giới): [CẦN ANH XÁC NHẬN]
+
+### Dự án Masteri
+- Dự án nào, vai trò của công ty: [CẦN ANH XÁC NHẬN]
+
+Mỗi dự án sơ cấp cần thêm khi có: pháp lý, tiến độ, đã đủ điều kiện kinh doanh chưa, chính sách bán hàng hiện hành (có văn bản).
 
 ## Khách mục tiêu
-- Họ là ai (độ tuổi, nghề, thu nhập, ở đâu): [CHƯA ĐIỀN]
-- Mua để ở hay đầu tư: cả hai. Nội dung cần tách rõ: phần cho người mua để ở (chỗ ở, tiện ích, pháp lý, khả năng trả góp) và phần cho nhà đầu tư (giá thuê, thanh khoản, rủi ro). Có cả khách thuê.
-- Họ hay lo điều gì: [CHƯA ĐIỀN]
+- Mua để ở và đầu tư: cả hai, và có khách thuê. Nội dung cần tách rõ:
+  - Người mua để ở: chỗ ở, tiện ích, trường học, pháp lý, khả năng trả góp.
+  - Nhà đầu tư: giá mua so với mặt bằng, giá thuê, thanh khoản, rủi ro.
+  - Khách thuê: giá thuê, nội thất, thời hạn hợp đồng.
+- Họ là ai (độ tuổi, nghề, đang ở đâu): [CHƯA ĐIỀN]
 
 ## Điều cấm
 - Không hứa lợi nhuận, không nói "chắc chắn tăng giá", không "cam kết mua lại" nếu không có văn bản.
 - Không chào bán dự án chưa đủ điều kiện kinh doanh.
+- Không nói "rẻ nhất thị trường" nếu không có bảng so sánh kèm nguồn. Nói "rẻ hơn mặt bằng X%" kèm căn so sánh.
 - Không nói xấu đối thủ đích danh.
 - Không dùng ảnh AI thay ảnh thật của bất động sản.
+- Không ghi là đại lý chính thức của chủ đầu tư nếu chưa có văn bản.
 - Thêm điều cấm riêng của anh: [CHƯA ĐIỀN]
 
 ## Đối thủ, kênh để tham khảo
