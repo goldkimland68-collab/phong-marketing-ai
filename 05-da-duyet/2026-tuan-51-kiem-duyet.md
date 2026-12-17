@@ -98,3 +98,44 @@ Kiểm duyệt **không duyệt thay anh**. Ba kịch bản trên chỉ là "s�
 11. **Video 2, số thật** (không bắt buộc): giá thuê công ty cho thuê gần đây, phí quản lý hiện hành. Chỉ cần nếu anh muốn thay số ví dụ bằng số thật.
 12. **Pháp lý ở video 1** chỉ nói mức chung (sổ hồng hay hợp đồng mua bán, hỏi công chứng viên, luật sư). Kiểm duyệt thấy đạt. Anh xác nhận giữ như vậy.
 13. **Tên hiển thị, câu chào đầu video, link kênh** còn `[CHƯA ĐIỀN]` trong hồ sơ. Không chặn việc quay.
+
+## Lượt 2 (17/12): soát phần sửa theo quyết định của anh
+
+Phạm vi: chỉ phần biên kịch sửa sau 4 quyết định của anh (`git diff -- 03-kich-ban/ 02-kenh-tgd/`). Không soát lại phần đã đạt ở lượt 1. Soát chéo GPT: vẫn chưa làm (chưa có khóa OpenAI).
+
+**Kết quả: Đạt.** Cả 3 video sẵn sàng để anh quay. Không chặn nội dung nào.
+
+### Đối chiếu 4 quyết định
+
+| Quyết định | Kết quả | Ghi chú |
+|---|---|---|
+| 1. Xưng "tôi", gọi người xem "anh chị" | Đạt, đã sửa thêm 3 câu nhỏ | Không còn "em", "mình", "bạn" ở phần hướng tới người xem: lời nói, chữ trên màn hình (không có đại từ), lời kêu gọi, mô tả 3 nền tảng, tiêu đề (không có đại từ). Kế hoạch kênh cũng đã đổi. |
+| 2. "Cả trăm triệu" | Đạt | V3: câu mở và mô tả Facebook đã đổi thành "thấp hơn hẳn mặt bằng"; số chữ 151 → 149 đúng. V1: giữ ở câu mở và mô tả Facebook (câu giả định). Mô tả TikTok V3 còn câu hỏi "Vì sao có người bán căn hộ thấp hơn thị trường?": là câu hỏi, không có số, giữ. |
+| 3. Thuế ở video 2 | Đạt | Lời nói, chữ màn hình, 3 mô tả giữ đúng như kiểm duyệt đã sửa ở lượt 1. |
+| 4. Dòng cuối mô tả | Đạt | Có đủ 9 chỗ (3 video × 3 nền tảng), đúng nguyên văn, đặt sau dòng liên hệ, trước hashtag. |
+
+### Các câu đã sửa thêm (câu cũ → câu mới)
+
+| Nội dung | Kết quả | Lý do | Câu cũ → câu mới |
+|---|---|---|---|
+| V2 · lời nói, đoạn 5 | Đã sửa | Một câu ngắn lặp "anh chị" hai lần, nói ra nghe nặng. Số chữ thực tế thành 132, lệch với 131 ghi ở đầu file | "Anh chị tự tính trên số thật của căn anh chị định mua." → "Anh chị tự tính trên số thật của căn đang định mua." (số chữ về đúng 131) |
+| V3 · lời nói, đoạn 6 (lời kêu gọi) | Đã sửa | Lời kêu gọi nói duy nhất trong 3 video không gọi người xem. Thêm "Anh chị" cho lịch sự, khớp mô tả Facebook | "Muốn nghe thêm chuyện thật, …" → "Anh chị muốn nghe thêm chuyện thật, …" (số chữ 149 → 151) |
+| V1 · mục 5 lời kêu gọi | Đã sửa | Sau khi đổi "anh" → "tôi", cụm "căn đang để ý" không rõ ai để ý | "để tôi xem giúp căn đang để ý" → "để tôi xem giúp căn anh chị đang để ý" |
+| V2 · mục 8 | Đã sửa | Mục thuế vẫn ghi `[CẦN ANH XÁC NHẬN]` và "hoặc anh thay khoản thuế…" dù anh đã chốt giữ câu | Bỏ thẻ cần xác nhận, đổi thành ghi chú không chặn: chỉ cần kế toán xác nhận nếu sau này muốn nói con số ngưỡng. |
+| Kế hoạch kênh · câu mở video 2 | Đã sửa | Biên kịch đổi "Em" → "Tôi" nhưng vẫn là câu cũ đã sửa ở lượt 1 (video chỉ liệt kê, không tính) | "… Tôi tính cho anh chị thấy còn lại bao nhiêu." → "… Chưa chắc đâu." (khớp kịch bản) |
+| Cả 3 · dòng trạng thái | Đã sửa | Cập nhật tiến độ | "…, đã áp dụng quyết định của anh 17/12, chờ kiểm duyệt lại phần sửa" → "đã qua `kiem-duyet` 17/12 (2 lượt), sẵn sàng để anh quay" |
+
+### Danh sách kiểm tra trên phần sửa
+- Không có lỗi mới: phần sửa không thêm số, giá, lời hứa, tên đối thủ, dữ liệu khách. Dòng "không phải kênh chính thức của chủ đầu tư" không mâu thuẫn hồ sơ.
+- Nhỏ, giữ nguyên: mô tả TikTok V1, YouTube V1 và V3 có "chia sẻ kinh nghiệm" hai lần (dòng lưu ý cũ và dòng anh vừa chốt). Không sai; không sửa vì dòng cuối là câu anh chốt nguyên văn.
+
+### Sẵn sàng để anh quay
+1. **Video 1** · Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao (18/12, 20:00)
+2. **Video 2** · Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiền (21/12, 20:00)
+3. **Video 3** · 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp (24/12, 20:00)
+
+### Còn mở cần anh (số theo mục "Cần anh xác nhận" ở lượt 1)
+- **Đã đóng:** 1 (xưng hô), 2 ("cả trăm triệu"), 3 (câu thuế), dòng mô tả trong mục 5.
+- **Khi quay:** 4 (đọc lại lời viết thay anh; chuyện thật tùy chọn; V3 ba lý do có đúng với anh không).
+- **Trước khi đăng:** 5 (văn bản phân phối chính thức với chủ đầu tư, hashtag `#VinhomesOceanPark`), 6 (phân khu, dự án đủ điều kiện kinh doanh), 7 (ai trả lời bình luận GIÁ, THUÊ, tin nhắn CĂN TỐT, trong bao lâu), 8 (V3 "hết hỗ trợ lãi suất" đi cùng Ocean Park).
+- **Mức thấp:** 9 đến 13, và câu hỏi của biên kịch về phí môi giới tìm khách thuê ở video 2.

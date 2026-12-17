@@ -1,18 +1,16 @@
-[CẦN ANH XÁC NHẬN] Xưng hô: "tôi" hay "em"/"mình" (kịch bản viết với "tôi", gọi người xem là "anh chị")
-
 # Video 3 · Tuần 51 · 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp
 
 - Mảng: Chuyện nghề 10 năm
 - Đăng: Thứ Năm 24/12/2026, 20:00 (TikTok, Facebook Reels, YouTube Shorts)
 - Độ dài: khoảng 55 đến 60 giây. Lời nói: **151 chữ**
-- Trạng thái: đã qua `kiem-duyet` 17/12 (xem `05-da-duyet/2026-tuan-51-kiem-duyet.md`), chờ anh duyệt
+- Trạng thái: đã qua `kiem-duyet` 17/12 (2 lượt), sẵn sàng để anh quay
 - Lưu ý: video này sống bằng chuyện thật của anh. Phần khung dưới đây đủ nói được, nhưng sẽ hay hơn nhiều khi anh điền chuyện thật vào chỗ trống.
 
 ## 1. Tiêu đề
 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp
 
 ## 2. Câu mở (3 giây đầu)
-> Có người bán căn hộ thấp hơn thị trường cả trăm triệu. Tôi làm nghề mười năm, tôi biết vì sao.
+> Có người bán căn hộ thấp hơn hẳn mặt bằng. Tôi làm nghề mười năm, tôi biết vì sao.
 
 ## 3. Lời nói
 **Đoạn 1: vào ý**
@@ -31,7 +29,7 @@
 > Bán gấp là cơ hội, nhưng cũng là rủi ro. Anh chị mua thì hỏi kỹ vì sao họ bán. Rồi kiểm tra pháp lý căn đó: sổ hồng hay hợp đồng mua bán.
 
 **Đoạn 6: lời kêu gọi**
-> Muốn nghe thêm chuyện thật, hoặc đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT.
+> Anh chị muốn nghe thêm chuyện thật, hoặc đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT.
 
 ### Chỗ cài chuyện thật (quan trọng nhất của video này)
 Mỗi lý do nên có một chuyện anh đã gặp, kể 8 đến 10 giây. Nếu cài cả ba thì rút bớt câu ở đoạn 2 đến 4 để giữ trong 60 giây.
@@ -61,23 +59,26 @@ Nhắn tin cho kênh chữ **CĂN TỐT** nếu muốn nghe thêm chuyện thậ
 ## 6. Mô tả và hashtag
 
 ### TikTok
-Vì sao có người bán căn hộ thấp hơn thị trường? 10 năm làm nghề, mình thấy 3 lý do hay gặp: áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch. Bán gấp là cơ hội nhưng cũng là rủi ro: hỏi kỹ vì sao bán và kiểm tra pháp lý. Nhắn CĂN TỐT để nghe thêm chuyện thật hoặc tìm căn giá tốt ở Ocean Park.
+Vì sao có người bán căn hộ thấp hơn thị trường? 10 năm làm nghề, tôi thấy 3 lý do hay gặp: áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch. Bán gấp là cơ hội nhưng cũng là rủi ro: hỏi kỹ vì sao bán và kiểm tra pháp lý. Nhắn CĂN TỐT để nghe thêm chuyện thật hoặc tìm căn giá tốt ở Ocean Park.
 goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #chuyennghe #batdongsan #vinhomesoceanpark #canhochungcu #kinhnghiemmuanha #muacanhogiatot #GOLDKIMGROUP
 
 ### Facebook (Reels)
-Có người bán căn hộ thấp hơn thị trường cả trăm triệu. Tôi làm nghề 10 năm, và không phải lúc nào cũng là chuyện tốt. Ba lý do tôi hay gặp nhất:
+Có người bán căn hộ thấp hơn hẳn mặt bằng. Tôi làm nghề 10 năm, và không phải lúc nào cũng là chuyện tốt. Ba lý do tôi hay gặp nhất:
 1. Áp lực dòng tiền
 2. Hết hỗ trợ lãi suất
 3. Gia đình đổi kế hoạch
 Bán gấp vừa là cơ hội vừa là rủi ro. Người mua nên hỏi kỹ vì sao bán, và kiểm tra pháp lý căn đó (sổ hồng hay hợp đồng mua bán). Anh chị muốn tôi kể thêm chuyện thật, hoặc đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #ChuyenNghe #BatDongSan #VinhomesOceanPark #GOLDKIMGROUP
 
 ### YouTube (Shorts)
 Tiêu đề YouTube: 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp
 Mô tả: Vì sao có căn hộ rao thấp hơn mặt bằng? Chia sẻ kinh nghiệm 10 năm trong nghề về 3 lý do chủ nhà phải bán gấp và điều người mua cần hỏi, cần kiểm tra trước khi quyết định. Nội dung chia sẻ kinh nghiệm, không phải tư vấn đầu tư hay pháp lý.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #Shorts #ChuyenNghe #BatDongSan #VinhomesOceanPark #KinhNghiemMuaNha
 
 ## 7. Ghi chú quay
@@ -89,7 +90,6 @@ Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
 - Lịch: đăng 24/12 lúc 20:00 (Đêm Giáng sinh, lượng xem có thể khác ngày thường, cứ theo dõi).
 
 ## 8. Cần anh xác nhận
-- [CẦN ANH XÁC NHẬN] Xưng hô trên kênh.
 - [CẦN ANH XÁC NHẬN] Ba lý do (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch) có đúng với những gì anh đã gặp trong nghề; anh đổi nếu cần.
-- [CẦN ANH XÁC NHẬN] "Thấp hơn thị trường cả trăm triệu" ở câu mở là cách nói theo kế hoạch kênh; anh đồng ý giữ hay đổi thành mô tả khác.
+- Đã chốt 17/12: xưng hô tôi / anh chị; câu mở đổi "cả trăm triệu" thành "thấp hơn hẳn mặt bằng".
 - [CHUYỆN THẬT CỦA ANH] Bốn chỗ cài chuyện ở mục 3 (ba lý do và điều rút ra).

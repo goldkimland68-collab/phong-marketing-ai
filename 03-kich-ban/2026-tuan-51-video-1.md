@@ -1,11 +1,9 @@
-[CẦN ANH XÁC NHẬN] Xưng hô: "tôi" hay "em"/"mình" (kịch bản viết với "tôi", gọi người xem là "anh chị")
-
 # Video 1 · Tuần 51 · Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao
 
 - Mảng: Căn giá tốt tuần này
 - Đăng: Thứ Sáu 18/12/2026, 20:00 (TikTok, Facebook Reels, YouTube Shorts)
 - Độ dài: khoảng 55 giây. Lời nói: **151 chữ**
-- Trạng thái: đã qua `kiem-duyet` 17/12 (xem `05-da-duyet/2026-tuan-51-kiem-duyet.md`), chờ anh duyệt
+- Trạng thái: đã qua `kiem-duyet` 17/12 (2 lượt), sẵn sàng để anh quay
 
 ## 1. Tiêu đề
 Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao
@@ -50,14 +48,15 @@ Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao
 - Dòng nhỏ cuối: goldkimland.com
 
 ## 5. Lời kêu gọi cuối video
-Bình luận chữ **GIÁ** để anh xem giúp căn đang để ý có thật sự rẻ không. Hoặc vào goldkimland.com để lại thông tin. Không đọc số điện thoại trong video (số nằm ở mô tả).
+Bình luận chữ **GIÁ** để tôi xem giúp căn anh chị đang để ý có thật sự rẻ không. Hoặc vào goldkimland.com để lại thông tin. Không đọc số điện thoại trong video (số nằm ở mô tả).
 
 ## 6. Mô tả và hashtag
 
 ### TikTok
-Thấy căn Ocean Park rao rẻ hơn hàng xóm, đừng vội mừng. 3 bước kiểm tra trước khi tin giá rao: so 3 căn cùng loại, hỏi vì sao chủ bán, xem pháp lý. Bình luận GIÁ để mình xem giúp căn bạn đang để ý.
+Thấy căn Ocean Park rao rẻ hơn hàng xóm, anh chị đừng vội mừng. 3 bước kiểm tra trước khi tin giá rao: so 3 căn cùng loại, hỏi vì sao chủ bán, xem pháp lý. Bình luận GIÁ để tôi xem giúp căn anh chị đang để ý.
 Lưu ý: nội dung chia sẻ kinh nghiệm, không phải tư vấn pháp lý hay lời hứa lợi nhuận.
 goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #batdongsan #vinhomesoceanpark #oceanpark #canho #muanha #dautubatdongsan #kinhnghiemmuanha #GOLDKIMGROUP
 
 ### Facebook (Reels)
@@ -67,12 +66,14 @@ Căn rao rẻ hơn hàng xóm cả trăm triệu chưa chắc là căn giá tố
 3. Kiểm tra pháp lý: sổ hồng hay hợp đồng mua bán; cần thì nhờ công chứng viên hoặc luật sư.
 Anh chị đang để ý căn nào ở Vinhomes Ocean Park, bình luận chữ GIÁ, tôi xem giúp.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #VinhomesOceanPark #BatDongSan #KinhNghiemMuaNha #GOLDKIMGROUP
 
 ### YouTube (Shorts)
 Tiêu đề YouTube: Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao ở Vinhomes Ocean Park
 Mô tả: Giá rao không phải giá bán thật. 3 bước kiểm tra một căn hộ Vinhomes Ocean Park trước khi tin là "giá tốt": so 3 căn cùng loại, hỏi vì sao chủ bán, kiểm tra pháp lý. Nội dung chia sẻ kinh nghiệm, không phải tư vấn pháp lý.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #Shorts #VinhomesOceanPark #BatDongSan #MuaCanHo #KinhNghiemMuaNha
 
 ## 7. Ghi chú quay
@@ -85,7 +86,6 @@ Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
 - Chưa có tên hiển thị, câu chào đầu video, link kênh trong hồ sơ: `[CHƯA ĐIỀN]`. Anh bổ sung nếu muốn chào đầu video.
 
 ## 8. Cần anh xác nhận
-- [CẦN ANH XÁC NHẬN] Xưng hô trên kênh.
-- [CẦN ANH XÁC NHẬN] "Cả trăm triệu" ở câu mở chỉ là cách nói minh họa; anh đồng ý giữ, hay đổi thành "rẻ hơn rõ rệt".
+- Đã chốt 17/12: xưng hô tôi / anh chị; câu "cả trăm triệu" ở video 1 là câu giả định, giữ nguyên.
 - [CẦN ANH XÁC NHẬN] Phần pháp lý chỉ nói mức chung; anh duyệt có giữ như vậy.
 - [CHUYỆN THẬT CỦA ANH] Chỗ cài chuyện ở mục 3.

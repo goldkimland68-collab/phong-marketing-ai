@@ -1,11 +1,9 @@
-[CẦN ANH XÁC NHẬN] Xưng hô: "tôi" hay "em"/"mình" (kịch bản viết với "tôi", gọi người xem là "anh chị")
-
 # Video 2 · Tuần 51 · Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiền
 
 - Mảng: Đầu tư cho thuê
 - Đăng: Thứ Hai 21/12/2026, 20:00 (TikTok, Facebook Reels, YouTube Shorts)
 - Độ dài: khoảng 55 giây. Lời nói: **131 chữ**
-- Trạng thái: đã qua `kiem-duyet` 17/12 (xem `05-da-duyet/2026-tuan-51-kiem-duyet.md`), chờ anh duyệt
+- Trạng thái: đã qua `kiem-duyet` 17/12 (2 lượt), sẵn sàng để anh quay
 
 ## 1. Tiêu đề
 Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiền
@@ -29,7 +27,7 @@ Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiề
 > Năm: lãi vay, nếu anh chị vay để mua.
 
 **Đoạn 5: nguyên tắc**
-> Đừng tin ai nói căn này lãi bao nhiêu phần trăm. Mỗi căn một khác. Anh chị tự tính trên số thật của căn mình định mua.
+> Đừng tin ai nói căn này lãi bao nhiêu phần trăm. Mỗi căn một khác. Anh chị tự tính trên số thật của căn đang định mua.
 
 **Đoạn 6: lời kêu gọi**
 > Bình luận chữ THUÊ. Tôi nhắn lại cách tính dòng tiền cho căn anh chị đang nhắm.
@@ -61,14 +59,15 @@ Nếu anh muốn minh họa bằng số, chỉ dùng một trong hai cách:
 - Dòng nhỏ cuối: goldkimland.com
 
 ## 5. Lời kêu gọi cuối video
-Bình luận chữ **THUÊ**, anh nhắn lại cách tính dòng tiền cho căn khách đang nhắm. Hoặc vào goldkimland.com. Không đọc số điện thoại trong video.
+Bình luận chữ **THUÊ**, tôi nhắn lại cách tính dòng tiền cho căn anh chị đang nhắm. Hoặc vào goldkimland.com. Không đọc số điện thoại trong video.
 
 ## 6. Mô tả và hashtag
 
 ### TikTok
-Căn hộ cho thuê 7 triệu/tháng (ví dụ minh họa) không có nghĩa là bỏ túi 7 triệu. 5 khoản nhiều người quên trừ: phí quản lý, thuế cho thuê (nếu phải nộp), nội thất và sửa chữa, tháng trống khách, lãi vay (nếu có). Bình luận THUÊ để mình nhắn cách tính cho căn bạn đang nhắm.
+Căn hộ cho thuê 7 triệu/tháng (ví dụ minh họa) không có nghĩa là bỏ túi 7 triệu. 5 khoản nhiều người quên trừ: phí quản lý, thuế cho thuê (nếu phải nộp), nội thất và sửa chữa, tháng trống khách, lãi vay (nếu có). Bình luận THUÊ để tôi nhắn cách tính cho căn anh chị đang nhắm.
 Lưu ý: số trong video là ví dụ minh họa, không phải lời hứa lợi nhuận.
 goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #dautubatdongsan #canhochothue #dongtien #batdongsan #kinhnghiemdautu #GOLDKIMGROUP
 
 ### Facebook (Reels)
@@ -78,15 +77,17 @@ Tiền thuê không phải tiền lãi. Trước khi mua căn để cho thuê, a
 3. Nội thất và sửa chữa
 4. Tháng trống khách
 5. Lãi vay, nếu có vay
-Đừng tin con số "lãi bao nhiêu phần trăm" của bất kỳ ai. Hãy tự tính trên số thật của căn mình định mua. Số trong video là ví dụ minh họa, không phải cam kết lợi nhuận.
+Đừng tin con số "lãi bao nhiêu phần trăm" của bất kỳ ai. Hãy tự tính trên số thật của căn anh chị định mua. Số trong video là ví dụ minh họa, không phải cam kết lợi nhuận.
 Bình luận chữ THUÊ, tôi nhắn lại cách tính dòng tiền.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #DauTuBatDongSan #CanHoChoThue #GOLDKIMGROUP
 
 ### YouTube (Shorts)
 Tiêu đề YouTube: Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiền
 Mô tả: Căn cho thuê 7 triệu/tháng (ví dụ minh họa) chưa phải tiền bỏ túi. 5 khoản cần trừ khi tính dòng tiền: phí quản lý, thuế cho thuê (nếu phải nộp), nội thất và sửa chữa, tháng trống khách, lãi vay (nếu có). Chia sẻ nguyên tắc, không phải lời hứa lợi nhuận hay tư vấn thuế.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
+Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
 #Shorts #DauTuBatDongSan #CanHoChoThue
 
 ## 7. Ghi chú quay
@@ -97,9 +98,9 @@ Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
 - Nhớ nói câu "ví dụ, không phải giá thật" rõ ràng.
 
 ## 8. Cần anh xác nhận
-- [CẦN ANH XÁC NHẬN] Xưng hô trên kênh.
 - [CẦN ANH XÁC NHẬN] Giá thuê thực tế công ty đang cho thuê gần đây (nếu muốn dùng số thật thay số ví dụ).
 - [CẦN ANH XÁC NHẬN] Chi phí quản lý hiện hành; mức thuế cho thuê và cách nộp (kịch bản không nêu số).
-- [CẦN ANH XÁC NHẬN] (kiem-duyet thêm) Khoản thuế: báo chí năm 2026 ghi cá nhân cho thuê nhà có tổng tiền thuê dưới khoảng 500 triệu/năm không phải nộp thuế GTGT, TNCN (một nguồn ghi 1 tỷ; chưa đối chiếu văn bản gốc). Căn ví dụ 7 triệu/tháng (84 triệu/năm) nhiều khả năng không phải nộp. Kiểm duyệt đã sửa thành "nếu thuộc diện phải nộp". Anh hoặc kế toán xác nhận; hoặc anh thay khoản thuế bằng phí môi giới tìm khách thuê.
+- Đã chốt 17/12: xưng hô tôi / anh chị; giữ câu "thuế cho thuê, nếu thuộc diện phải nộp" như kiểm duyệt đã sửa (không đổi).
+- Ghi chú (không chặn việc quay): ngưỡng chịu thuế cho thuê năm 2026 báo chí ghi khoảng 500 triệu/năm, một nguồn ghi 1 tỷ, chưa đối chiếu văn bản gốc. Kịch bản không nêu ngưỡng nào nên câu "nếu thuộc diện phải nộp" vẫn đúng. Chỉ cần anh hoặc kế toán xác nhận nếu sau này muốn nói con số ngưỡng.
 - [CẦN ANH XÁC NHẬN] Phí môi giới khi tìm khách thuê và khấu hao nội thất: kịch bản gộp khấu hao vào khoản "nội thất, sửa chữa". Phí môi giới chưa nằm trong 5 khoản; anh có muốn thêm một câu không.
 - [CHUYỆN THẬT CỦA ANH] Chỗ cài chuyện ở mục 3.

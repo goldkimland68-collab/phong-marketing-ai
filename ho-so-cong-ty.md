@@ -20,6 +20,7 @@ Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: 
 - Chức danh: Tổng giám đốc
 - Kinh nghiệm: 10 năm trong nghề bất động sản. Hiện tập trung vào đầu tư, phát triển doanh nghiệp, và **tìm cơ hội đầu tư căn giá tốt** (căn rẻ hơn mặt bằng).
 - Giọng nói của anh: thẳng thắn, có số liệu (luôn kèm nguồn); gần gũi, hay kể chuyện từ kinh nghiệm thật của nghề; giữ phong thái chuyên gia, điềm đạm. Không giật gân, không làm trò, không hô hào "mua ngay kẻo lỡ".
+- Xưng hô trên kênh: **"tôi", gọi người xem là "anh chị"** (anh chốt 17/12). Dùng thống nhất ở lời nói, chữ trên màn hình, mô tả mọi nền tảng.
 - Câu cửa miệng, cách chào đầu video: [CHƯA ĐIỀN]
 - Kênh đang có: TikTok, Facebook, YouTube; mỗi kênh khoảng 1.000 đến 2.000 người theo dõi. Đường link từng kênh: [CHƯA ĐIỀN]
 
@@ -72,7 +73,8 @@ Mỗi dự án sơ cấp cần thêm khi có: pháp lý, tiến độ, đã đ�
 - Không nói "rẻ nhất thị trường" nếu không có bảng so sánh kèm nguồn. Nói "rẻ hơn mặt bằng X%" kèm căn so sánh.
 - Không nói xấu đối thủ đích danh.
 - Không dùng ảnh AI thay ảnh thật của bất động sản.
-- Không ghi là đại lý chính thức của chủ đầu tư nếu chưa có văn bản.
+- Không ghi là đại lý chính thức của chủ đầu tư nếu chưa có văn bản. Cuối mô tả mọi video luôn có dòng: "Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư." (anh chốt 17/12)
+- Không đưa con số làm sự thật khi chưa có nguồn hoặc anh chưa gặp thật (ví dụ "thấp hơn cả trăm triệu"): dùng cách nói chung như "thấp hơn hẳn mặt bằng", hoặc ghi rõ là ví dụ minh họa.
 - Thêm điều cấm riêng của anh: [CHƯA ĐIỀN]
 
 ## Đối thủ, kênh để tham khảo
