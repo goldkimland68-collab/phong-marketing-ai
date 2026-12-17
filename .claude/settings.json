@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 cong-cu/hoi_gemini.py *)",
+      "Bash(python3 cong-cu/hoi_gpt.py *)",
+      "Bash(python3 cong-cu/gui_telegram.py *)",
+      "Bash(python3 cong-cu/kiem_tra.py *)"
+    ],
+    "deny": [
+      "Read(.env)"
+    ]
+  }
+}

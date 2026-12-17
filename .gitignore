@@ -1,0 +1,23 @@
+# Video, âm thanh: quá nặng cho GitHub
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.mp3
+# Bí mật: không bao giờ đưa lên
+.env
+*.key
+# Rác
+__pycache__/
+*.pyc
+.DS_Store
+# Dữ liệu khách: KHÔNG đưa lên GitHub khi kho đang công khai (public).
+# Chỉ xóa 3 dòng dưới khi kho đã chuyển sang riêng tư (private).
+06-khach-hang/khach-hang.csv
+06-khach-hang/dau-vao/*
+!06-khach-hang/dau-vao/.gitkeep
