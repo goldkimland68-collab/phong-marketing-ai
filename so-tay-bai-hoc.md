@@ -1,6 +1,6 @@
 # Sổ tay bài học
 
-Trí nhớ của phòng. Nhân viên `phan-tich` ghi thêm sau mỗi tuần. Trưởng phòng đọc trước khi giao việc tuần mới.
+Trí nhớ của phòng. Nhân viên `quang-cao` ghi thêm sau mỗi tuần. Trưởng phòng đọc trước khi giao việc tuần mới.
 
 Mẫu mỗi bài học:
 

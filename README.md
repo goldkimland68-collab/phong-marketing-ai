@@ -1,11 +1,8 @@
 # Phòng Marketing AI
 
-Phòng marketing của công ty bất động sản, gồm 1 trưởng phòng và 9 nhân viên AI, mỗi người một việc. Hai mục tiêu:
+Phòng marketing của GOLDKIM (môi giới, chủ yếu căn chuyển nhượng ở Vinhomes Ocean Park): 1 trưởng phòng, 5 nhân viên và 1 kiểm duyệt. Anh **ra lệnh**, phòng làm theo quy trình cố định của lệnh, anh nhận **phiếu kết quả** đối chiếu từng ý anh giao. Mọi lệnh ghi trong `so-lenh.md`.
 
-1. Xây kênh cá nhân cho anh trong vai Tổng giám đốc.
-2. Tìm khách mua, thuê bất động sản.
-
-Sơ đồ 3D của phòng: `phong-3d/index.html`.
+Phòng làm 4 việc: nguồn hàng (chủ nhà ký gửi), nội dung và kênh của anh, quảng cáo, khách. Bốn số nhìn mỗi tuần: khách để lại thông tin, chi phí mỗi khách, lịch xem nhà, căn ký gửi mới.
 
 ## Mở phòng ở bất kỳ máy nào
 
@@ -15,38 +12,44 @@ Sơ đồ 3D của phòng: `phong-3d/index.html`.
 
 Không cần cài gì trên máy. Mọi thứ nằm trong kho này. Cuối mỗi lần làm việc, Trưởng phòng tự lưu (commit và push) lên GitHub.
 
-## Câu lệnh hay dùng
+## Lệnh
 
-| Anh nhắn | Phòng làm |
-|---|---|
-| Họp đầu tuần | Nghiên cứu, lên kế hoạch, viết kịch bản và tin đăng, gửi kịch bản cho anh |
-| Anh quay xong rồi (kèm video) | Dựng video, kiểm duyệt, trình anh duyệt |
-| Duyệt / Sửa ... | Ghi quyết định, chuyển bước tiếp |
-| Có khách mới: ... (dán bình luận, tin nhắn) | Lọc khách, soạn tin chăm sóc |
-| Làm video giới thiệu căn ... (kèm thông tin, clip hoặc ảnh thật) | Lời đọc, giọng Adam, ghép cảnh, chữ động; anh duyệt rồi tự đăng |
-| Số liệu tuần: ... | Phân tích, ghi sổ tay bài học |
-| Cập nhật hồ sơ: ... | Sửa `ho-so-cong-ty.md` |
-| Báo cáo | Gửi tóm tắt về Telegram |
+| Anh nhắn | Mức | Phòng làm | Anh nhận, anh làm |
+|---|---|---|---|
+| Đăng video [link Drive] lên TikTok, Shorts, Reels, FB cá nhân | Nhẹ | Video & Đăng: tải, kiểm tra khổ, gói đăng từng kênh | Gói đăng, ảnh bìa; anh bấm đăng |
+| Tìm cho anh chủ đề mới về ... | Nhẹ | Săn tin: 5 chủ đề có nguồn, chấm điểm ra khách | Anh chọn số |
+| Làm video (bài, tin đăng) về chủ đề số ... | Vừa / Nặng | Săn tin (nếu có số liệu) → Nội dung → Kiểm duyệt (+GPT) | Bản hoàn chỉnh, phiếu soát; anh "Duyệt Lxx" hoặc sửa |
+| Dựng video này / Anh quay xong rồi | Vừa | Video & Đăng → Kiểm duyệt | Video thành phẩm; anh duyệt rồi sang lệnh Đăng |
+| Có căn ký gửi / căn mới: ... | Vừa | Nội dung (tin đăng, lời đọc) → Kiểm duyệt → Video & Đăng (video giới thiệu căn) → Kiểm duyệt | Tin đăng và video; anh đăng |
+| Chạy quảng cáo căn ..., ngân sách ... | Nặng | Quảng cáo (kế hoạch, luật tắt và dồn tiền) → Nội dung (3 mẫu) → Kiểm duyệt | Bảng điền sẵn để tạo chiến dịch; anh duyệt số tiền và bấm tạo |
+| Có khách mới: ... / Khách hỏi ..., trả lời sao? | Nhẹ / Vừa | Khách hàng: phân loại, soạn tin → Kiểm duyệt | Tin soạn sẵn; anh tự gửi |
+| Lên chiến lược kênh tháng ... | Nặng | Trưởng phòng | Định vị, mảng nội dung, lịch, chỉ tiêu |
+| Số liệu tuần: ... (hoặc ảnh chụp thống kê) | Nhẹ | Quảng cáo & Số liệu | Báo cáo tuần, bài học |
+| Họp đầu tuần | | Săn tin → Kênh → Nội dung → Kiểm duyệt | Kịch bản để anh quay |
+| Tình hình lệnh / Báo cáo | | Trưởng phòng | Lệnh xong, đang làm, chờ anh; gửi Telegram |
+| Duyệt Lxx / Sửa ... | | Trưởng phòng ghi quyết định | |
+| Cập nhật hồ sơ: ... | | Sửa `ho-so-cong-ty.md` | |
+
+Ba mức việc: **nhẹ** (1 người, tự soát theo `tu-soat.md`), **vừa** (người làm và Kiểm duyệt), **nặng** (thêm Săn tin và GPT soát chéo).
 
 ## Nhân viên
 
 | Nhân viên | Việc | Dùng thêm |
 |---|---|---|
-| Trưởng phòng (phiên chat chính) | Chia việc, tổng hợp, báo cáo | Telegram |
-| `nghien-cuu` | Thị trường, đối thủ | Gemini có tìm Google |
-| `chien-luoc-kenh` | Chủ đề, lịch đăng cho kênh của anh | |
-| `bien-kich` | Kịch bản video | GPT cho thêm phương án câu mở |
-| `tin-dang` | Tin đăng, tiêu đề chuẩn từ khóa | GPT cho tiêu đề, ảnh bìa minh họa |
-| `dung-video` | Dựng video có chữ động | Skill dựng video bất động sản |
-| `kiem-duyet` | Soát pháp lý, thông tin, giọng văn | GPT soát chéo |
-| `loc-khach` | Phân loại khách nóng, ấm, lạnh | Chỉ Claude (vì có thông tin khách) |
-| `cham-soc` | Soạn tin nhắn, lịch hẹn xem nhà | |
-| `phan-tich` | Đo hiệu quả, rút bài học | Gemini đọc bảng số |
+| Trưởng phòng (phiên chat chính) | Nhận lệnh, sổ lệnh, chiến lược kênh, phiếu kết quả, báo cáo | Telegram |
+| `san-tin` | Chủ đề mới, tra cứu, tờ dữ kiện, báo cáo thị trường | Gemini có tìm Google |
+| `noi-dung` | Kịch bản, bài viết, caption, tin đăng, lời đọc, mẫu quảng cáo | GPT cho thêm phương án |
+| `video-dang` | Dựng video, video giới thiệu căn, gói đăng từng nền tảng | Skill dựng video, giọng AI |
+| `quang-cao` | Kế hoạch quảng cáo, tối ưu, báo cáo tuần, sổ tay bài học | Gemini đọc bảng số |
+| `khach-hang` | Phân loại khách (mua, thuê, ký gửi), soạn tin, lịch hẹn | Chỉ Claude (vì có thông tin khách) |
+| `kiem-duyet` | Soát việc vừa, nặng và mọi quảng cáo | GPT soát chéo |
 
 ## Hai việc chỉ anh làm
 
 - **Quay video.** Kênh là của anh.
-- **Duyệt trước khi đăng.** Phòng không bao giờ tự đăng bài hay tự nhắn cho khách.
+- **Duyệt và đăng.** Phòng không bao giờ tự đăng bài, tự nhắn cho khách, tự bấm chạy quảng cáo hay tự tiêu tiền.
+
+Facebook không cho phần mềm đăng lên trang cá nhân. Page Facebook và Instagram đăng tự động được sau khi anh kết nối page. TikTok, YouTube chỉ cho phần mềm đăng ở chế độ riêng tư cho tới khi ứng dụng được nền tảng duyệt.
 
 ## Khóa API và Telegram
 
@@ -79,7 +82,10 @@ Kiểm tra tất cả: `python3 cong-cu/kiem_tra.py`
 | `ho-so-cong-ty.md` | Công ty, dự án, giọng anh, điều cấm. **Điền file này trước.** |
 | `so-tay-bai-hoc.md` | Bài học các tuần |
 | `tuan/` | Kế hoạch và tiến độ từng tuần |
-| `01-thi-truong/` đến `08-bao-cao/` | Kết quả của từng nhân viên |
+| `so-lenh.md` | Sổ lệnh: mọi việc anh giao, ai làm, tới đâu |
+| `tu-soat.md` | 8 điểm tự soát cho việc nhẹ |
+| `01-thi-truong/` đến `09-quang-cao/` | Kết quả của từng nhân viên, tên file bắt đầu bằng mã lệnh |
+| `trang-tuan/` | Trang xem trên điện thoại, máy cũ |
 | `cong-cu/` | Công cụ gọi Gemini, GPT, Telegram |
 | `.claude/agents/` | Mô tả việc của từng nhân viên |
 

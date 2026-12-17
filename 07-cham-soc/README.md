@@ -1,3 +1,3 @@
 # 07-cham-soc
 
-Tin nhắn soạn sẵn cho từng nhóm khách (nhân viên cham-soc). Phòng không tự gửi tin cho khách.
+Tin nhắn soạn sẵn cho từng khách, từng nhóm khách (nhân viên khach-hang), tên file `<mã lệnh>.md`, chỉ ghi mã khách. Phòng không tự gửi tin cho khách.

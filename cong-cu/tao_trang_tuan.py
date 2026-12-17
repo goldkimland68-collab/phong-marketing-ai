@@ -5,8 +5,9 @@ Ví dụ:
   python3 cong-cu/tao_trang_tuan.py 2026-tuan-51
   → trang-tuan/2026-tuan-51.html
 
-Trang gồm: tổng quan tuần, từng kịch bản video (chữ to để đọc khi quay),
-kế hoạch kênh, báo cáo thị trường, báo cáo kiểm duyệt.
+Trang gồm: các lệnh giao trong tuần (từ so-lenh.md) và tiến độ từng lệnh,
+tổng quan tuần, từng kịch bản video (chữ to để đọc khi quay), kế hoạch kênh,
+báo cáo thị trường, báo cáo kiểm duyệt, và mỗi file kết quả ghi trong sổ lệnh.
 Cần thư viện markdown: pip install markdown
 """
 import datetime
@@ -32,6 +33,38 @@ def md(text):
     # Dòng hashtag như "#batdongsan #oceanpark" không phải tiêu đề: thêm \ để giữ nguyên chữ.
     text = re.sub(r"(?m)^#(?=[^#\s])", r"\\#", text)
     return markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
+
+
+def md_dong(text):
+    """Chữ trong một ô bảng: in đậm, mã... nhưng không bọc <p>."""
+    h = md(text).strip()
+    return h[3:-4] if h.startswith("<p>") and h.endswith("</p>") else h
+
+
+LOAI = {"01-thi-truong": "Dữ kiện", "02-kenh-tgd": "Kế hoạch", "03-kich-ban": "Bài",
+        "03-tin-dang": "Tin đăng", "04-video": "Gói đăng", "05-da-duyet": "Kiểm duyệt",
+        "06-khach-hang": "Khách", "07-cham-soc": "Tin khách", "08-bao-cao": "Báo cáo",
+        "09-quang-cao": "Quảng cáo"}
+
+
+def lenh_tuan(tuan):
+    """Các dòng sổ lệnh có ngày giao trong tuần ISO: list of dict theo cột."""
+    if not os.path.exists(os.path.join(GOC, "so-lenh.md")):
+        return []
+    nam, so = (int(x) for x in tuan.split("-tuan-"))
+    cot, ra = None, []
+    for d in doc("so-lenh.md").splitlines():
+        if not d.startswith("|") or set(d) <= set("|-: "):
+            continue
+        o = [x.strip() for x in d.strip().strip("|").split("|")]
+        if cot is None:
+            cot = o
+            continue
+        hang = dict(zip(cot, o))
+        m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", hang.get("Ngày giao", ""))
+        if m and datetime.date(int(m[3]), int(m[2]), int(m[1])).isocalendar()[:2] == (nam, so):
+            ra.append(hang)
+    return ra
 
 
 def bo_tieu_de(text):
@@ -78,9 +111,10 @@ def main():
                     f'<p class="tt">{html.escape(v["trang_thai"])}</p>'
                     f'<h2 class="vt">{html.escape(v["tieu_de"])}</h2>' + md(bo_tieu_de(t)) + f'<p class="goc"><a href="{KHO}{rel}">Bản gốc trên GitHub</a></p>'))
 
-    tong = ('<h2>3 video tuần này</h2><div class="cac-the">' + "".join(the) + "</div>"
+    tong = ((f'<h2>{len(the)} video tuần này</h2><div class="cac-the">' + "".join(the) + "</div>" if the else "")
             + md(bo_tieu_de(tuan_md)))
     muc.insert(0, ("tong-quan", "Tổng quan", tong))
+    tab = {os.path.relpath(p, GOC): f"video-{i}" for i, p in enumerate(videos, 1)}
     for duong_dan, id_, nhan in (
         (f"02-kenh-tgd/{tuan}.md", "ke-hoach", "Kế hoạch kênh"),
         (f"01-thi-truong/{tuan}.md", "thi-truong", "Thị trường"),
@@ -88,7 +122,40 @@ def main():
     ):
         if os.path.exists(os.path.join(GOC, duong_dan)):
             t = doc(duong_dan)
+            tab[duong_dan] = id_
             muc.append((id_, nhan, md(t) + f'<p class="goc"><a href="{KHO}{duong_dan}">Bản gốc trên GitHub</a></p>'))
+
+    # Tab "Lệnh": các lệnh giao trong tuần; mỗi file kết quả chưa có tab thì thêm tab.
+    the_lenh = []
+    for h in lenh_tuan(tuan):
+        ma = h.get("Mã", "")
+        link = []
+        for dd in re.findall(r"`([^`]+)`", h.get("Kết quả", "")):
+            thu_muc = dd.split("/")[0]
+            if dd.endswith(".md") and thu_muc in LOAI and os.path.exists(os.path.join(GOC, dd)):
+                if dd not in tab:
+                    id_ = "f-" + re.sub(r"[^a-z0-9]+", "-", dd[:-3].lower()).strip("-")
+                    nhan = f"{ma} {LOAI[thu_muc]}"
+                    if any(n == nhan for _, n, _ in muc):
+                        nhan += f" {sum(n.startswith(nhan) for _, n, _ in muc) + 1}"
+                    tab[dd] = id_
+                    muc.append((id_, nhan, md(doc(dd)) + f'<p class="goc"><a href="{KHO}{dd}">Bản gốc trên GitHub</a></p>'))
+                link.append(f'<a href="#{tab[dd]}">{html.escape(os.path.basename(dd))}</a>')
+            else:
+                link.append(f'<a href="{KHO}{html.escape(dd)}">{html.escape(dd)}</a>')
+        tt = h.get("Trạng thái", "")
+        the_lenh.append(
+            f'<div class="lenh"><p class="ma"><strong>{html.escape(ma)}</strong> · {html.escape(h.get("Mức", ""))}'
+            f' · giao {html.escape(h.get("Ngày giao", ""))}</p>'
+            f'<h3>{md_dong(h.get("Lệnh", ""))}</h3>'
+            f'<p class="{"cho" if tt.startswith("Chờ anh") else "tt-lenh"}">{md_dong(tt)}</p>'
+            f'<p>{md_dong(h.get("Các bước", ""))}</p>'
+            + (f'<p class="kq">Kết quả: {" · ".join(link)}</p>' if link else "") + "</div>")
+    if the_lenh:
+        cho = sum('class="cho"' in x for x in the_lenh)
+        muc.insert(0, ("lenh", "Lệnh", f'<h2>{len(the_lenh)} lệnh tuần này, {cho} lệnh chờ anh</h2>'
+                       + "".join(the_lenh)
+                       + f'<p class="goc"><a href="{KHO}so-lenh.md">Sổ lệnh đầy đủ trên GitHub</a></p>'))
 
     luc = datetime.datetime.now(ZoneInfo("Asia/Ho_Chi_Minh")).strftime("%H:%M ngày %d/%m/%Y")
     nav = "".join(f'<a href="#{i}" data-id="{i}">{html.escape(n)}</a>' for i, n, _ in muc)
@@ -108,7 +175,7 @@ MAU = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tuần {{SO}} phòng marketing</title>
-<meta name="claude:search" content="Trang xem sản phẩm một tuần của phòng marketing bất động sản: kịch bản video cho tổng giám đốc quay, kế hoạch kênh, báo cáo thị trường và báo cáo kiểm duyệt. Người đọc chuyển giữa các mục bằng thanh tab, đọc lời thoại chữ to khi quay video. Giống một bản tin nội bộ hoặc một tập kịch bản.">
+<meta name="claude:search" content="Trang xem một tuần của phòng marketing bất động sản: danh sách lệnh đã giao và tiến độ từng lệnh, kịch bản video cho tổng giám đốc quay, kế hoạch kênh, báo cáo thị trường và báo cáo kiểm duyệt. Người đọc chuyển giữa các mục bằng thanh tab, đọc lời thoại chữ to khi quay video. Giống một bản tin nội bộ hoặc một tập kịch bản.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
@@ -117,6 +184,7 @@ MAU = """<!DOCTYPE html>
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1726;--ink:#e9f1f9;--mut:#a3b4c8;--line:#21375a;--soft:#12273f;--band:#050c16;--link:#8fd3ff}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#0b1726;--ink:#e9f1f9;--mut:#a3b4c8;--line:#21375a;--soft:#12273f;--band:#050c16;--link:#8fd3ff}
 *{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;overflow-x:hidden}
 a{color:var(--link)}
 header{background:var(--band);color:var(--bandink);padding:28px max(5vw,16px) 22px;padding-left:max(max(5vw,16px),calc((100vw - 860px)/2 + max(5vw,16px)))}
@@ -152,6 +220,12 @@ li{margin:4px 0}
 .the .mo{font-size:16px;color:var(--mut)}
 .the .ngay{font-size:14px;font-weight:600}
 .goc{margin-top:32px;font-size:15px}
+.lenh{padding:16px 18px;border-radius:14px;background:var(--soft);margin:12px 0}
+.lenh h3{margin:4px 0 8px;font-size:19px;line-height:1.35}
+.lenh p{margin:6px 0}
+.lenh .ma{font-size:15px;color:var(--mut)}
+.lenh .cho{font-weight:700;color:var(--or)}
+.lenh .kq{font-size:15px;overflow-wrap:anywhere}
 footer{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 40px;font-size:14px;color:var(--mut)}
 </style>
 </head>

@@ -1,26 +1,26 @@
 # Tuần <số> (<ngày bắt đầu> đến <ngày kết thúc>)
 
-## Mục tiêu tuần
-- Kênh của anh: <ví dụ: 3 video>
-- Tin đăng: <số tin, dự án nào>
-- Khách: <ví dụ: có khách nóng mới, có lịch xem nhà>
+## Chỉ tiêu tuần (4 số)
+- Khách để lại thông tin: <mục tiêu> · thực tế: <số>
+- Chi phí mỗi khách: <mục tiêu> · thực tế: <số>
+- Lịch xem nhà: <mục tiêu> · thực tế: <số>
+- Căn ký gửi mới: <mục tiêu> · thực tế: <số>
 
-## Tiến độ
-- [ ] 1. Đặt mục tiêu, chia việc
-- [ ] 2. Nghiên cứu thị trường → 01-thi-truong/
-- [ ] 3. Chiến lược kênh → 02-kenh-tgd/
-- [ ] 4. Kịch bản → 03-kich-ban/ · Tin đăng → 03-tin-dang/
-- [ ] 5. **Anh quay video**
-- [ ] 6. Dựng video → 04-video/
-- [ ] 7. Kiểm duyệt → 05-da-duyet/
-- [ ] 8. **Anh duyệt và đăng**
-- [ ] 9. Lọc khách → 06-khach-hang/
-- [ ] 10. Chăm sóc khách → 07-cham-soc/
-- [ ] 11. Phân tích → 08-bao-cao/
-- [ ] 12. Ghi sổ tay bài học
+## Lệnh tuần này
+Xem `so-lenh.md` (các lệnh có ngày giao trong tuần). Trang tuần hiện các lệnh này ở tab "Lệnh".
+
+## Vòng tuần
+- [ ] Họp đầu tuần: báo cáo thị trường, kế hoạch kênh → 02-kenh-tgd/, kịch bản (mã lệnh: ...)
+- [ ] **Anh quay video**
+- [ ] Dựng, đăng (mã lệnh: ...)
+- [ ] Khách mới, tin trả lời (mã lệnh: ...)
+- [ ] Số liệu cuối tuần, báo cáo → 08-bao-cao/, sổ tay bài học
+
+## Trang tuần
+- Link: <link> (slug <slug>)
 
 ## Quyết định của anh
-- <ngày>: <anh duyệt, sửa hay bỏ gì>
+- <ngày>: <Lxx: anh duyệt, sửa hay bỏ gì>
 
 ## Đang chờ anh
-- <việc>
+- <Lxx: việc>
