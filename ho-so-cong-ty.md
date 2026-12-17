@@ -6,7 +6,8 @@ Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: 
 
 ## Công ty
 - Tên công ty: [CHƯA ĐIỀN]
-- Lĩnh vực: môi giới / phát triển dự án / phân phối: [CHƯA ĐIỀN]
+- Lĩnh vực: môi giới, sàn giao dịch; phân phối dự án cho chủ đầu tư.
+- Loại hình chính: căn hộ chung cư; nhà phố, biệt thự; cho thuê.
 - Khu vực hoạt động chính: [CHƯA ĐIỀN]
 - Thông tin liên hệ chính thức (hotline, Zalo OA, website, địa chỉ): [CHƯA ĐIỀN]
 
@@ -14,7 +15,7 @@ Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: 
 - Tên hiển thị trên kênh: [CHƯA ĐIỀN]
 - Chức danh: Tổng giám đốc
 - Kinh nghiệm, câu chuyện của anh (vào nghề năm nào, đã làm những gì): [CHƯA ĐIỀN]
-- Giọng nói của anh (ví dụ: thẳng thắn, hay dùng số liệu, gần gũi, có chút hài hước): [CHƯA ĐIỀN]
+- Giọng nói của anh: thẳng thắn, có số liệu (luôn kèm nguồn); gần gũi, hay kể chuyện từ kinh nghiệm thật của nghề; giữ phong thái chuyên gia, điềm đạm. Không giật gân, không làm trò, không hô hào "mua ngay kẻo lỡ".
 - Câu cửa miệng, cách chào đầu video: [CHƯA ĐIỀN]
 - Kênh đang có (đường link TikTok, Facebook, YouTube) và số người theo dõi hiện tại: [CHƯA ĐIỀN]
 
@@ -34,7 +35,7 @@ Ghi một mục cho mỗi dự án:
 
 ## Khách mục tiêu
 - Họ là ai (độ tuổi, nghề, thu nhập, ở đâu): [CHƯA ĐIỀN]
-- Mua để ở hay đầu tư: [CHƯA ĐIỀN]
+- Mua để ở hay đầu tư: cả hai. Nội dung cần tách rõ: phần cho người mua để ở (chỗ ở, tiện ích, pháp lý, khả năng trả góp) và phần cho nhà đầu tư (giá thuê, thanh khoản, rủi ro). Có cả khách thuê.
 - Họ hay lo điều gì: [CHƯA ĐIỀN]
 
 ## Điều cấm
