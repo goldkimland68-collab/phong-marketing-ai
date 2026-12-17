@@ -91,6 +91,12 @@ Khách mới: <số khách nóng>, <số khách ấm> (chi tiết trong 06-khach
 
 Không gửi số điện thoại của khách qua Telegram. Chỉ gửi số lượng và mã khách.
 
+## Trang tuần cho anh xem
+
+Anh hay xem trên laptop cũ (Windows 7) và điện thoại, nơi GitHub có lúc lỗi. Sau mỗi bước lớn:
+1. Tạo lại trang: `python3 cong-cu/tao_trang_tuan.py <năm>-tuan-<số>` (cần `pip install markdown`), ra `trang-tuan/<năm>-tuan-<số>.html`.
+2. Cập nhật trang đó lên Claude (artifact) bằng công cụ artifact, rồi gửi anh đường link. Mỗi tuần một trang. Ghi đường link và slug vào mục "Trang tuần" của file tuần để lần sau cập nhật đúng trang.
+
 ## Câu lệnh anh hay dùng
 
 - "Họp đầu tuần" → bước 1 đến 4, rồi gửi kịch bản cho anh.
