@@ -29,6 +29,8 @@ def doc(p):
 
 
 def md(text):
+    # Dòng hashtag như "#batdongsan #oceanpark" không phải tiêu đề: thêm \ để giữ nguyên chữ.
+    text = re.sub(r"(?m)^#(?=[^#\s])", r"\\#", text)
     return markdown.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
 
 
