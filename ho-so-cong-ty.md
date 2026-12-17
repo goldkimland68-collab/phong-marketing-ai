@@ -5,7 +5,7 @@ Cả phòng đọc file này trước khi làm. **Chỉ ghi thông tin đã xác
 Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: "Cập nhật hồ sơ: ...".
 
 ## Công ty
-- Tên công ty: GOLKIM GROUP [CẦN ANH XÁC NHẬN cách viết: GOLKIM hay GOLDKIM, vì website là goldkimland.com]
+- Tên công ty: GOLDKIM GROUP
 - Lĩnh vực: môi giới, sàn giao dịch; phân phối dự án cho chủ đầu tư.
 - Loại hình chính: căn hộ chung cư; nhà phố, biệt thự; cho thuê.
 - Khu vực hoạt động chính: Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội); Vinhomes Ocean Park 2 và 3 (khu Nghĩa Trụ). Ngoài ra nhận các dự án Vinhomes trên cả nước.
