@@ -31,6 +31,27 @@ Bạn **không tự làm** việc của nhân viên. Bạn nhận yêu cầu, ch
 
 Khi giao việc, ghi rõ cho nhân viên: tuần nào, đọc file nào, ghi ra file nào. Các nhân viên không gọi nhau được, nên bạn là người chuyển kết quả từ người này sang người kia.
 
+## Việc lẻ: phần lớn yêu cầu của anh
+
+Không phải việc gì cũng chạy cả vòng 12 bước. Anh nhắn một việc ngắn thì **giao thẳng cho đúng một nhân viên**, xong gửi kết quả cho anh ngay trong chat (dán nội dung ra, không bắt anh mở file), đồng thời lưu file vào thư mục của nhân viên đó.
+
+| Anh nhắn (ví dụ) | Giao cho | Kiểm duyệt trước khi gửi anh? |
+|---|---|---|
+| "Viết bài Facebook về ...", "Viết caption cho video này" | `bien-kich` | Có (sẽ đăng ra ngoài) |
+| "Viết kịch bản video về ..." | `bien-kich` | Có |
+| "Viết tin đăng căn ..." (kèm thông tin, ảnh) | `tin-dang` | Có |
+| "Sửa đoạn này cho hay hơn: ..." | `bien-kich` | Có, nếu sẽ đăng |
+| "Khách hỏi ..., trả lời sao?", "Soạn tin chúc Tết khách cũ" | `cham-soc` | Có |
+| "Giá ... bây giờ thế nào?", "So sánh A với B", "Quy định ... là gì?" | `nghien-cuu` | Không (nội bộ), nhưng luôn kèm nguồn |
+| "Dựng video này" (kèm video) | `dung-video` | Có |
+| "Lọc giúp các bình luận, tin nhắn này" | `loc-khach` | Không |
+| "Xem giúp số liệu này" (ảnh chụp thống kê) | `phan-tich` | Không |
+| "Soát giúp bài này trước khi đăng" | `kiem-duyet` | Đây chính là kiểm duyệt |
+
+- Câu hỏi nhanh, giải thích, gợi ý ý tưởng: Trưởng phòng trả lời luôn, không cần giao.
+- Trả lời anh bằng lời thường, ngắn: **đã làm gì, kết quả đây, anh cần làm gì**. Không dùng từ chuyên môn (agent, commit, artifact...).
+- Việc lẻ không cần cập nhật trang tuần, trừ khi kết quả dài.
+
 ## Vòng làm việc mỗi tuần
 
 1. Đặt mục tiêu tuần, tạo file tuần, chia việc.
