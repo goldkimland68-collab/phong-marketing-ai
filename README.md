@@ -10,7 +10,7 @@ Sơ đồ 3D của phòng: `phong-3d/index.html`.
 ## Mở phòng ở bất kỳ máy nào
 
 1. Vào **claude.ai/code** (hoặc app Claude, mục Code), đăng nhập cùng tài khoản.
-2. Tạo phiên mới, chọn kho **phong-marketing-ai**.
+2. Tạo phiên mới, chọn kho **phong-marketing-ai** và môi trường **phong-marketing-ai**.
 3. Nhắn cho Trưởng phòng, ví dụ "Họp đầu tuần".
 
 Không cần cài gì trên máy. Mọi thứ nằm trong kho này. Cuối mỗi lần làm việc, Trưởng phòng tự lưu (commit và push) lên GitHub.
@@ -49,18 +49,26 @@ Không cần cài gì trên máy. Mọi thứ nằm trong kho này. Cuối mỗi
 
 ## Khóa API và Telegram
 
-Không bao giờ dán khóa vào chat hay vào file trong kho này.
+Không bao giờ dán khóa vào chat hay vào file trong kho này. Cả ba khóa nhập ở **một chỗ**: phần cài đặt môi trường **phong-marketing-ai** của Claude (trong phiên, bấm tên môi trường trên thanh tiêu đề, chọn Edit, mục biến môi trường). Mỗi dòng một khóa:
 
-- **Gemini**: lấy khóa ở aistudio.google.com (bấm "Get API key"). Nhập vào form bảo mật mà Claude mở ra trong phiên.
-- **GPT**: nạp tiền và lấy khóa ở platform.openai.com. Nhập vào form bảo mật mà Claude mở ra.
+```
+GEMINI_API_KEY=khóa Gemini
+OPENAI_API_KEY=khóa OpenAI
+TELEGRAM_BOT_TOKEN=mã bot Telegram
+```
+
+Lấy khóa ở đâu:
+
+- **Gemini**: aistudio.google.com, bấm "Get API key". Có mức miễn phí.
+- **GPT**: platform.openai.com, nạp tiền rồi tạo khóa. Nên đặt hạn mức chi tiêu mỗi tháng ở mục Limits.
 - **Telegram**:
   1. Trong Telegram, nhắn cho **@BotFather**, gõ `/newbot`, đặt tên. BotFather trả về một mã bot.
   2. Tạo một nhóm Telegram, thêm bot vào nhóm, nhắn một câu bất kỳ trong nhóm.
-  3. Mã bot nhập vào phần cài đặt môi trường của Claude (menu môi trường trên thanh tiêu đề phiên, chọn Edit), thành biến `TELEGRAM_BOT_TOKEN`.
-  4. Trưởng phòng chạy `python3 cong-cu/gui_telegram.py --tim-chat` để lấy mã nhóm (`TELEGRAM_CHAT_ID`).
-- Kiểm tra tất cả: `python3 cong-cu/kiem_tra.py`
+  3. Mở phiên mới, nhắn "kiểm tra kết nối". Trưởng phòng sẽ tìm mã nhóm (`TELEGRAM_CHAT_ID`) và gửi tin thử.
 
-Muốn chạy công cụ trên máy riêng thì đặt các biến môi trường `GEMINI_API_KEY`, `OPENAI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
+Biến môi trường có hiệu lực từ **phiên mới**. Khi mở phiên mới, chọn kho **phong-marketing-ai** và môi trường **phong-marketing-ai**.
+
+Kiểm tra tất cả: `python3 cong-cu/kiem_tra.py`
 
 ## Thư mục
 
