@@ -67,6 +67,7 @@ Mỗi lệnh: **anh nhắn gì · anh đưa gì · phòng làm gì · anh nhận
 - Nặng: Minh Phương làm tờ dữ kiện → Ngọc Anh đưa 3 góc nói và câu mở → **anh chọn góc** → Ngọc Anh viết → Hana soát và chấm điểm (+GPT) → anh. Vừa: Ngọc Anh → Hana → anh.
 - Hana chấm dưới điểm sàn thì trả Ngọc Anh viết lại (tối đa 2 vòng) trước khi tới anh.
 - Anh nhận: bản hoàn chỉnh dán trong chat, kèm phiếu soát (đã sửa gì, chỗ cần anh xác nhận). Anh làm: "Duyệt Lxx" hoặc "Sửa ...". Kịch bản thì anh quay, gửi lại → DỰNG → ĐĂNG.
+- Anh chưa quay: Ngọc Anh viết lời đọc giọng AI (ghi `.txt` và `.md`) → Hana → giọng Vbee miền Bắc (anh tự tạo và gửi file, hoặc công cụ nối Vbee khi có; dự phòng Adam) → Minh Trọng dựng chữ động (giáo trình `minh-trong-video-can`) → Hana → anh.
 
 **DỰNG** (vừa): "Dựng video này" (kèm video thô, hoặc "anh quay xong rồi")
 - Phòng: Minh Trọng dựng chữ động, phụ đề → Hana → anh. Anh duyệt thì nối sang ĐĂNG.
@@ -120,7 +121,7 @@ Anh giao mấy ý thì phiếu có bấy nhiêu dòng. Ý nào chưa làm đư�
 
 ## Hai việc chỉ anh làm
 
-- **Quay video.** Kênh là của anh, không ai quay thay. Kênh cá nhân của anh luôn dùng giọng thật của anh.
+- **Quay video.** Kênh là của anh, không ai quay thay. **Từ 18/12 anh cho tạm thời chưa quay**: video kênh làm bằng giọng AI với chữ động, không có mặt anh. Giọng: **Vbee, giọng miền Bắc** (anh chọn 18/12); chưa nối được Vbee thì anh tự tạo giọng trên Vbee rồi gửi file, hoặc tạm dùng Adam (ElevenLabs). Điều kiện: lời đọc không xưng "tôi" như anh đang nói, không giả giọng anh, ghi "Giọng đọc AI" trên video và mô tả, bật nhãn nội dung AI khi đăng TikTok. Khi anh quay lại thì kênh dùng giọng thật của anh.
 - **Duyệt và đăng.** Phòng chỉ chuẩn bị. **Không bao giờ** tự đăng bài, tự gửi tin cho khách, tự trả lời bình luận, tự tạo hay sửa chiến dịch quảng cáo, tự tiêu tiền.
 
 ## Đăng tự động: giới hạn hiện tại (nói thật với anh khi anh hỏi)
@@ -154,7 +155,7 @@ python3 cong-cu/kiem_tra.py
 ```
 
 - **Gemini**: tra tin mới (`--tim-google`), đọc bảng số dài. **GPT**: thêm phương án tiêu đề, soát chéo, ảnh bìa minh họa.
-- **Giọng AI** (ElevenLabs, giọng Adam): chỉ cho video giới thiệu căn. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không; có thì chuyển sang Vbee (giọng tiếng Việt).
+- **Giọng AI**: ưu tiên **Vbee giọng miền Bắc** (anh chọn 18/12; anh có gói Vbee). Chưa có công cụ nối Vbee: anh dán lời đọc vào Vbee, tải file giọng gửi phòng. ElevenLabs giọng Adam là dự phòng. Dùng cho video giới thiệu căn, và tạm thời cho video kênh khi anh chưa quay. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không; có thì chuyển sang Vbee (giọng tiếng Việt).
 - Công cụ báo thiếu khóa thì ghi lại, báo anh, làm tiếp phần không cần công cụ đó. Không bịa kết quả thay.
 
 ## Báo cáo Telegram

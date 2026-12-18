@@ -3,6 +3,7 @@
 Đọc đầu tiên mỗi lần làm. Sếp ghi thêm mỗi khi anh khen, chê, dặn.
 
 ## Anh dặn
+- 18/12/2026: Anh tạm thời chưa quay; video kênh dùng giọng AI (Vbee giọng miền Bắc, dự phòng Adam). Soát kỹ: lời đọc không xưng "tôi" như anh đang nói, không kể chuyện thật thay anh, có "Giọng đọc AI" trên video và mô tả, nhắc bật nhãn AI trên TikTok.
 - 18/12/2026: Bài nhạt là bài vô ích. Ngoài soát đúng sai, phải chặn bài nhạt, chung chung (thang chấm điểm).
 
 ## Mẫu hay (làm theo)
