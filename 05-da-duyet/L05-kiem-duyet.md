@@ -224,3 +224,53 @@ Anh dán nguyên file `.txt` vào Vbee, chọn giọng nhân bản của anh. Sa
 - Bản xưng "tôi" Hana vừa soát (mục trên) đổi tên thành `03-kich-ban/L05-video-{1,2,3}-giong-anh.txt` và `.md`. Chỉ dùng khi anh tự tạo giọng nhân bản của anh trên Vbee.
 - Ba video tuần 51 dùng bản `-giong-ai` (lời dẫn, không xưng "tôi"), đúng bản Hana đã duyệt 18/12 (19, 18, 18/25). Video 3 áp câu kêu gọi B của Hana: "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Mô tả video 3 tách câu kêu gọi thành hai câu như Hana sửa ở bản xưng "tôi". Nhắc bật ô khai báo nội dung AI khi đăng.
 - Giọng đã tạo: `04-video/L05/giong-video-{1,2,3}.mp3` (54, 47, 42 giây; không lưu lên GitHub). Chờ anh nghe rồi Minh Trọng dựng, Hana soát video thành phẩm.
+
+## Soát video đã dựng 18/12
+Người làm: Hana · Ngày: 18/12/2026 · Soát chéo GPT: không (chỉ soát hình và chữ, không có câu mới) · Không chấm lại: lời đọc giữ 19, 18, 18/25, anh đã nghe và duyệt giọng.
+
+Đã xem: 23 khung Minh Trọng trích, cộng 4 khung mỗi giây Hana tự trích từ 3 file `04-video/L05/L05-video-{1,2,3}.mp4` để xem đủ mọi dòng chữ lớn, đo nhãn và vị trí chữ. Chưa nghe tiếng (máy không nghe được).
+
+### Kết quả
+| Điểm soát | Video 1 | Video 2 | Video 3 | Ghi chú |
+|---|---|---|---|---|
+| Chữ lớn đúng bảng chữ, không thêm số hay câu | Đạt | Đạt | Đạt | Khớp từng dòng với mục 3 của file `.md`. "Cả trăm triệu" không lên màn hình. Phụ đề lấy đúng lời đọc `.txt`. |
+| Dấu tiếng Việt | Sửa nhẹ (1 khung) | **Phải sửa** (3 khung) | **Phải sửa** (2 khung, có khung mở và khung từ khóa) | Chữ đúng, nhưng dấu của dòng dưới chạm hoặc lọt vào dòng trên. Xem bảng "Phải dựng lại". |
+| "GIỌNG ĐỌC AI" suốt video | Đạt | Đạt | Đạt | Có ở mọi khung đã trích (0 khung thiếu). |
+| Video 2: "VÍ DỤ MINH HỌA" đi kèm "7 TRIỆU/THÁNG" | | Đạt | | "7 TRIỆU/THÁNG" hiện 0 đến 4 giây, luôn có "VÍ DỤ MINH HỌA" ngay dưới; dòng này còn giữ tới hết câu 3 (10 giây). Không chỗ nào khác có số 7 triệu. |
+| Từ khóa khớp mô tả | GIÁ: Đạt | THUÊ: Đạt | CĂN TỐT: Đạt (sau khi sửa dấu) | Phụ đề viết hoa vàng GIÁ, THUÊ, CĂN TỐT, GOLDKIM. Khớp mô tả 3 nền tảng. |
+| goldkimland.com | Đạt | Đạt | Đạt | Hiện từ câu kêu gọi tới hết. Đúng hồ sơ. |
+| Chữ không tràn khung | Đạt | Đạt | Đạt | |
+| Không bị nút TikTok, Reels che | Nên sửa | Nên sửa | Nên sửa | Phụ đề cách mép phải 191 px trở lên, đáy cao nhất 1502 px: đạt. Chữ lớn rộng tới sát mép phải 88 đến 106 px (rộng nhất: danh sách 5 khoản video 2, dòng "4 · THÁNG TRỐNG KHÁCH"), ngang tầm ảnh đại diện và nút tim của TikTok: chữ cuối dòng có thể bị che một phần. |
+| Không ảnh AI, không giống kênh chủ đầu tư | Đạt | Đạt | Đạt | Nền màu trơn, không ảnh, không logo dự án. |
+
+### Phải dựng lại
+Cùng một nguyên nhân: khoảng cách giữa hai dòng chữ lớn quá sát, dấu chồng (Ầ, Ằ, Ắ, Ố, Ể) của dòng dưới chạm dòng trên. Sửa một lần: giãn khoảng cách dòng chữ lớn (thông số khoảng dòng trong hàm dựng chữ lớn), chạy lại cả 3 video bằng đúng 3 file giọng đã có. **Không tạo giọng mới, không tốn lượt JSON2Video.**
+
+| Video | Giây | Chữ | Lỗi | Sửa |
+|---|---|---|---|---|
+| 3 | 0 đến 2,7 (khung mở) | THẤP HƠN HẲN / MẶT BẰNG | Dấu huyền của "BẰNG" chạm chân chữ N của "HƠN", trông như "HƠN" có dấu dưới. | Giãn dòng. |
+| 3 | 35,2 đến hết (khung từ khóa) | NHẮN TIN: / CĂN TỐT | Dấu sắc của "TỐT" nằm ngang hàng, ngay sau dấu hai chấm của "NHẮN TIN:", đọc như "TIN:´" và "TÔT". Lần sửa trước đã hết chạm nhưng dấu vẫn nằm trong dòng trên. | Giãn dòng để dấu sắc nằm hẳn trong khoảng trống phía trên chữ Ô. |
+| 2 | 38,2 đến 41,8 | TỰ TÍNH TRÊN / SỐ THẬT | Dấu sắc của "SỐ" nằm ngay dưới chữ I của "TÍNH", dễ đọc thành "TỊNH". | Giãn dòng. |
+| 2 | 12,5 đến 16,2 | 5 KHOẢN / CẦN TRỪ | Dấu huyền của "CẦN" chạm chân chữ K. | Giãn dòng. |
+| 2 | 4,0 đến 10,3 | BỎ TÚI? / CHƯA CHẮC | Dấu sắc của "CHẮC" chạm chân dấu "?". | Giãn dòng. |
+| 1 | 9,0 đến 12,5 | 3 BƯỚC / KIỂM TRA | Dấu hỏi của "KIỂM" chạm chân chữ B (nhẹ). | Giãn dòng (cùng lần chạy). |
+| 3 | 9,3 đến 13,2 | 1 · ÁP LỰC / DÒNG TIỀN | Dấu nặng của "LỰC" sát dấu của "TIỀN" (nhẹ). | Giãn dòng (cùng lần chạy). |
+
+**Nên sửa trong cùng lần chạy:** thu bề ngang tối đa của chữ lớn để cách mép phải ít nhất khoảng 140 px (hiện 88 đến 106 px). Phụ đề giữ nguyên.
+
+Sau khi chạy lại: Minh Trọng gửi 7 khung ở bảng trên (cùng giây), Hana xem nhanh đúng 7 khung đó, không soát lại từ đầu.
+
+### Phụ đề có thể lệch (Minh Trọng đã nêu, phòng chưa nghe được)
+- Video 1: không thấy chỗ nghi.
+- Video 2: khoảng 38,2 đến 41,1 giây, câu "Anh chị tự tính trên | số thật của căn đang định mua", có thể lệch tới 0,3 giây quanh quãng nghỉ. **Anh nghe khi duyệt.**
+- Video 3: các mốc "Một:", "Hai:", "Ba:" và cụm "Chuyển việc, thêm con, cần tiền gấp", có thể lệch dưới 0,3 giây. **Anh nghe khi duyệt.**
+
+### Sẵn sàng để anh duyệt
+**Chưa.** Trả Minh Trọng dựng lại cả 3 (một lần chạy, chỉ sửa khoảng dòng và bề ngang chữ lớn). Hana xem 7 khung xong thì sẵn sàng để anh duyệt. Lời đọc, chữ, nhãn, từ khóa đều đã đạt.
+
+### Cần anh xác nhận
+**Khi duyệt:** nghe phụ đề 2 chỗ ở trên (video 2 giây 38 đến 41; video 3 các mốc Một, Hai, Ba). Lệch rõ thì báo, Minh Trọng chỉnh mốc, không cần làm lại giọng.
+
+**Trước khi đăng:** bật nhãn nội dung AI trên TikTok, ô khai báo AI trên Facebook, YouTube; mô tả đã có "Giọng đọc AI".
+
+**Đã đóng, không hỏi lại:** "10 NĂM TRONG NGHỀ" (video 3) và "mười năm trong nghề" (video 1, 3) nằm trong lời anh xác nhận 18/12. Nền hình thật Ocean Park: không chặn, anh gửi thì làm thêm.
