@@ -1,6 +1,6 @@
 ---
 name: minh-trong-video-can
-description: Giáo trình của Minh Trọng (Edit) để làm video bằng giọng đọc AI (ưu tiên Vbee giọng miền Bắc, dự phòng giọng Adam của ElevenLabs) - video giới thiệu căn ghép clip, ảnh thật của căn; và video kênh khi anh chưa quay, dạng chữ động trên nền. Thêm chữ động, phụ đề, nhãn Giọng đọc AI. Dùng cho phần video của lệnh CĂN MỚI và lệnh LÀM khi anh chưa quay.
+description: Giáo trình của Minh Trọng (Edit) để làm video bằng giọng đọc AI (video kênh: giọng nhân bản của anh trên Vbee, anh tự tạo file; video căn: giọng Vbee miền Bắc có sẵn; dự phòng giọng Adam của ElevenLabs) - video giới thiệu căn ghép clip, ảnh thật của căn; và video kênh khi anh chưa quay, dạng chữ động trên nền. Thêm chữ động, phụ đề, nhãn Giọng đọc AI. Dùng cho phần video của lệnh CĂN MỚI và lệnh LÀM khi anh chưa quay.
 ---
 
 # Video giới thiệu căn bằng giọng AI (Minh Trọng)
@@ -19,7 +19,7 @@ description: Giáo trình của Minh Trọng (Edit) để làm video bằng gi�
 
 ## Video kênh khi anh chưa quay (chữ động, không có mặt anh)
 Đầu vào: lời đọc `.txt` và file `.md` (chữ trên màn hình theo từng câu) của Ngọc Anh, đã qua Hana.
-1. Giọng: ưu tiên file giọng Vbee (giọng miền Bắc) anh tạo và gửi. Khi đó không có `words.json`: lấy mốc từng chữ bằng bước `transcribe` của skill `edit-video-bds-kinetic` với `--script <lời đọc .txt>` (máy chưa có nhận diện giọng nói thì skill căn chữ theo nhịp đọc; lệch nhiều thì xin anh tải thêm file phụ đề từ Vbee nếu có). Không có file Vbee thì đọc bằng ElevenLabs như bước 1. Nghe lại như bước 2.
+1. Giọng: file giọng **nhân bản của anh trên Vbee** do anh tự tạo và gửi. Phòng không tự tạo, không nhân bản giọng anh. Khi đó không có `words.json`: lấy mốc từng chữ bằng bước `transcribe` của skill `edit-video-bds-kinetic` với `--script <lời đọc .txt>` (máy chưa có nhận diện giọng nói thì skill căn chữ theo nhịp đọc; lệch nhiều thì xin anh tải thêm file phụ đề từ Vbee nếu có). Chưa có file của anh thì **chờ**, không tự đọc bằng giọng khác: lời đọc xưng "tôi" chỉ được dùng với giọng của anh (đổi giọng thì Ngọc Anh phải viết lại thành lời dẫn). Nghe lại như bước 2.
 2. **Hình**: nền màu trơn hoặc chuyển màu nhẹ, chữ động lớn ở giữa khung theo đúng câu đang đọc (dùng mốc từng chữ trong `words.json`). Có clip, ảnh thật Ocean Park anh gửi thì làm nền mờ phía sau chữ. Không dùng ảnh AI làm cảnh căn hay dự án.
 3. Phụ đề từng chữ ở nửa dưới, tránh mép dưới và mép phải (nút của TikTok, Reels che).
 4. Chữ nhỏ cố định "Giọng đọc AI" ở góc trên.

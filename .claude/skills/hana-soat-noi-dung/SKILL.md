@@ -14,7 +14,7 @@ description: Giáo trình của Hana (Kiểm duyệt) để soát một nội du
 6. **Dữ liệu khách, chủ nhà**: không tên, số điện thoại, địa chỉ, số căn chính xác, ảnh khách khi chưa được đồng ý. Chuyện kể không để người trong cuộc bị nhận ra (tòa, thời điểm, nghề).
 7. **Giọng anh**: xưng "tôi", gọi "anh chị", điềm đạm, không giật gân, không sáo rỗng.
 8. **Một lời kêu gọi** rõ ràng; từ khóa bình luận khớp giữa lời nói, chữ trên màn hình và mô tả.
-9. **Giọng AI** (video căn): mô tả có "Giọng đọc AI."; nhắc anh bật nhãn nội dung AI trên TikTok; lời đọc không giả làm anh; cảnh là của chính căn đó.
+9. **Giọng AI**: mô tả và màn hình có "Giọng đọc AI"; nhắc anh bật nhãn nội dung AI trên TikTok. Giọng nhân bản của anh (Vbee, anh tự tạo): được xưng "tôi", nhưng không có kinh nghiệm, chuyện, con số anh chưa xác nhận; câu hứa trả lời khách để "Gold Kim". Giọng khác (Vbee có sẵn, Adam): lời dẫn, không xưng "tôi", không giả làm anh. Video căn: cảnh là của chính căn đó.
 10. **Dòng cuối mô tả** trên kênh của anh: dòng liên hệ đúng hồ sơ và "Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư."
 11. **Lỗi nhỏ**: chính tả, hashtag viết sai, ghi chú nội bộ lọt ra ngoài, tiêu đề kiểu "... | Vinhomes Ocean Park" dễ giống kênh chính thức.
 

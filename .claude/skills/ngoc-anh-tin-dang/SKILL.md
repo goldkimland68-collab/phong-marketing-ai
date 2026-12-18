@@ -36,7 +36,7 @@ Ngắn hơn, mở bằng một câu hút (theo giáo trình bài Facebook), 5 đ
 ## 4. Lời đọc video giới thiệu căn (giọng AI)
 - 30 đến 60 giây (90 đến 170 chữ), câu ngắn, theo đúng thứ tự cảnh anh gửi.
 - Viết số và ký hiệu thành chữ: "2,72 tỷ" → "hai tỷ bảy trăm hai mươi triệu"; "68m²" → "sáu mươi tám mét vuông"; "2PN" → "hai phòng ngủ"; "OCP1" → "Ocean Park một".
-- Không xưng "tôi" như thể anh đang nói. Lời dẫn trung tính, gọi "anh chị".
+- Giọng có sẵn (Vbee, Adam): không xưng "tôi" như thể anh đang nói, lời dẫn trung tính, gọi "anh chị". Anh chọn đọc bằng giọng nhân bản của anh thì được xưng "tôi" (chỉ điều anh đã xác nhận).
 - Câu cuối: lời kêu gọi (bình luận, nhắn tin, goldkimland.com).
 - File `.txt` chỉ có lời đọc. File `.md` cùng tên: danh sách cảnh theo thứ tự, mô tả và hashtag từng nền tảng, dòng "Giọng đọc AI."
 

@@ -63,7 +63,7 @@ Không bao giờ dán khóa vào chat hay vào file trong kho này. Cả ba khó
 GEMINI_API_KEY=khóa Gemini
 OPENAI_API_KEY=khóa OpenAI
 TELEGRAM_BOT_TOKEN=mã bot Telegram
-ELEVENLABS_API_KEY=khóa ElevenLabs (giọng Adam cho video giới thiệu căn)
+ELEVENLABS_API_KEY=khóa ElevenLabs (không bắt buộc: giọng Adam dự phòng)
 ```
 
 Lấy khóa ở đâu:

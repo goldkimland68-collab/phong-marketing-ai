@@ -6,6 +6,8 @@
 - 17/12/2026: Anh muốn rõ việc, có đầu vào đầu ra, được ra lệnh, giao nhiệm vụ, nhận báo cáo, nắm từng bước, kết quả rõ theo từng gạch đầu dòng anh đề ra.
 - 17/12/2026: Không tốn công, token vào phần trình diễn không ra khách (bỏ phòng 3D).
 - 18/12/2026: Chốt quy trình cho mượt rồi mới chạy thử. Không có chuyện "ấn một nút là có kết quả": việc làm ra phải tập trung, có nguyên liệu thật, như người làm nghề thật.
+- 18/12/2026: Video kênh khi anh chưa quay dùng giọng nhân bản của anh trên Vbee, anh tự tạo file. Lời đọc xưng "tôi" được, vẫn ghi "Giọng đọc AI". Phòng không tự tạo giọng anh.
+- 18/12/2026: Anh cho phép: việc xong thì tự đưa vào bản chính (main), không hỏi lại; báo anh một dòng.
 
 ## Mẫu hay (làm theo)
 (Chưa có.)
