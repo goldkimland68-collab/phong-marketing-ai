@@ -38,3 +38,9 @@ Không thấy chữ tràn khung, chữ đè nhau, lỗi dấu tiếng Việt hay
 - Clip hoặc ảnh thật Ocean Park (mặt tiền, tiện ích, hành lang, view) nếu anh muốn có nền hình mờ phía sau chữ cho 3 giây đầu. Hiện nền màu trơn.
 - Anh xác nhận chữ "10 NĂM TRONG NGHỀ" (video 3) và câu "mười năm trong nghề" (video 1, 3) còn dùng, vì video không có mặt anh (đã ghi trong phiếu của Ngọc Anh).
 - Khi đăng: bật nhãn nội dung AI trên TikTok, Facebook, YouTube; mô tả có dòng "Giọng đọc AI".
+
+## Sửa theo Hana 18/12
+- Hai dòng chữ lớn đã giãn xa hơn (tính cả dấu tiếng Việt viết hoa), áp dụng cho mọi khung của cả 3 video, không chỉ 7 khung Hana nêu.
+- Chữ lớn thu lại tối đa 800 px bề rộng, căn giữa, nên cách mép phải ít nhất 140 px (trước đó 88 đến 106 px). Phụ đề giữ nguyên.
+- Dựng lại cả 3 video bằng đúng 3 file giọng cũ, tên file giữ nguyên, độ dài và âm lượng không đổi (54,25 / 47,25 / 42,23 giây).
+- 7 khung đã xem lại bằng mắt: `/tmp/claude-0/s/394409414763/scratchpad/L05-khung-sua/` (v3 1,5 giây; v3 38 giây; v2 40; v2 14; v2 7; v1 10,5; v3 11). Dấu chồng không còn chạm dòng trên, "NHẮN TIN:" và "CĂN TỐT" đọc rõ.
