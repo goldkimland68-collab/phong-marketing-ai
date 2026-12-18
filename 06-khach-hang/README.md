@@ -1,6 +1,6 @@
 # 06-khach-hang
 
-Bảng khách hàng và tóm tắt mỗi tuần (nhân viên khach-hang), tên file `<mã lệnh>-tom-tat.md`. Chỉ ghi mã khách.
+Bảng khách hàng và tóm tắt mỗi tuần (Dâu Tây), tên file `<mã lệnh>-tom-tat.md`. Chỉ ghi mã khách.
 
 - `dau-vao/`: anh hoặc nhân viên dán bình luận, tin nhắn, danh sách form vào đây (hoặc dán thẳng vào phiên chat).
 - `khach-hang.csv`: bảng khách. Chỉ khách tự để lại thông tin. Mẫu cột: `khach-hang.mau.csv`.

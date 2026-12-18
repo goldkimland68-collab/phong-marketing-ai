@@ -21,3 +21,5 @@ __pycache__/
 06-khach-hang/khach-hang.csv
 06-khach-hang/dau-vao/*
 !06-khach-hang/dau-vao/.gitkeep
+# Thông tin chủ nhà ký gửi: KHÔNG đưa lên GitHub khi kho đang công khai.
+gio-hang/chu-nha.csv
