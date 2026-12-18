@@ -8,6 +8,7 @@
 - 18/12/2026: Chốt quy trình cho mượt rồi mới chạy thử. Không có chuyện "ấn một nút là có kết quả": việc làm ra phải tập trung, có nguyên liệu thật, như người làm nghề thật.
 - 18/12/2026: Video kênh khi anh chưa quay dùng giọng Adam qua JSON2Video (anh chọn). Giọng nhân bản của anh trên Vbee là lựa chọn khác, anh tự tạo file; phòng không tự tạo giọng anh. Luôn ghi "Giọng đọc AI".
 - 18/12/2026: Anh cho phép: việc xong thì tự đưa vào bản chính (main), không hỏi lại; báo anh một dòng.
+- 18/12/2026: Anh chê: phòng 3D chỉ là mô phỏng, không phải việc thật, tốn công vô ích. **Không làm, không sửa thêm thứ trưng bày** (3D, hình minh họa cho vui). Tiến độ thật chỉ báo qua phiếu kết quả, trang tuần, Telegram. Trước khi đề xuất làm thứ gì không ra khách, nói rõ nó không có tác dụng thật.
 
 ## Mẫu hay (làm theo)
 (Chưa có.)
