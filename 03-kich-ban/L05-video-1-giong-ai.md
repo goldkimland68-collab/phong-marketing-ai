@@ -1,8 +1,8 @@
-Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: sẵn sàng để anh duyệt (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
+Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: anh chọn giọng Adam qua JSON2Video, đang tạo giọng (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
 
 # Video 1 (giọng AI) · Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao
 
-- Gốc: `03-kich-ban/2026-tuan-51-video-1.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Vbee, giọng miền Bắc (dự phòng: Adam), video chữ động, không có mặt anh** (anh quyết 18/12).
+- Gốc: `03-kich-ban/2026-tuan-51-video-1.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Adam (ElevenLabs) qua tài khoản JSON2Video của anh, video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
 - Mảng: Căn giá tốt tuần này. Người xem: người mua đang lướt tin rao, thấy một căn Ocean Park rẻ bất thường.
 - Lời đọc: **164 chữ** (đếm bằng máy, file `L05-video-1-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
 - Đăng: lịch cũ 18/12 20:00 đã dời vì chưa có video. Sếp chốt lịch mới.
@@ -63,7 +63,7 @@ Tổng: **164 chữ**.
 Không đổi: câu "cả trăm triệu" (câu giả định, anh chốt giữ 17/12); pháp lý nói mức chung; không có giá cụ thể nào.
 
 ### Ghi chú đọc giọng (cho Minh Trọng)
-- Giọng: Vbee, giọng miền Bắc (dự phòng: Adam).
+- Giọng: Adam (ElevenLabs) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
 - Tên công ty viết "Gold Kim" (hai tiếng) để giọng đọc không đánh vần từng chữ cái. Phụ đề hiện **GOLDKIM**.
 - Từ khóa viết thường trong ngoặc kép ("giá") để giọng đọc không đánh vần chữ hoa. Phụ đề hiện **GIÁ**.
 - Nghe lại "Ocean Park", "Gold Kim", "sổ hồng", "công chứng viên". Đọc sai thì báo Ngọc Anh sửa lời, không tự sửa.
@@ -124,13 +124,13 @@ Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của
 
 ### Nhắc khi đăng
 - **TikTok: bật nhãn nội dung AI** ("Nội dung do AI tạo") trong phần cài đặt thêm trước khi bấm đăng.
-- Facebook, YouTube: mô tả đã có "Giọng đọc AI.". Nếu lúc đăng có ô khai báo nội dung AI thì bật luôn cho đồng bộ.
+- Facebook, YouTube: mô tả đã có "Giọng đọc AI.". Lúc đăng **bật luôn ô khai báo nội dung AI** nếu nền tảng có ô này.
 
 So với mô tả cũ: bỏ "tôi" (thay bằng "GOLDKIM" hoặc ngôi thứ ba), thêm "Giọng đọc AI.", YouTube thêm lời kêu gọi GIÁ cho khớp video, hashtag TikTok rút từ 8 còn 6 theo giáo trình (bỏ `#oceanpark` trùng, `#dautubatdongsan`). Dòng liên hệ và dòng "Kênh chia sẻ..." giữ nguyên văn.
 
 ## 5. Cần anh xác nhận
 **Trước khi đăng**
-1. [CẦN ANH XÁC NHẬN] Câu 3 nói thay anh ở ngôi thứ ba: "Tổng giám đốc Gold Kim, mười năm trong nghề, chia sẻ ba bước kiểm tra." Trước đây anh sẽ tự đọc lại khi quay; nay không quay nên cần anh xác nhận ba bước này đúng cách anh làm. Anh không muốn nêu chức danh trong video giọng AI thì bỏ câu 3, lời đọc còn 149 chữ, vẫn đủ ý.
+1. Anh đã xác nhận (18/12): dòng kinh nghiệm "mười năm trong nghề" đúng, giữ câu 3. Câu gốc: "Tổng giám đốc Gold Kim, mười năm trong nghề, chia sẻ ba bước kiểm tra." Trước đây anh sẽ tự đọc lại khi quay; nay không quay nên cần anh xác nhận ba bước này đúng cách anh làm. Anh không muốn nêu chức danh trong video giọng AI thì bỏ câu 3, lời đọc còn 149 chữ, vẫn đủ ý.
 2. [CẦN ANH XÁC NHẬN] Ai trả lời bình luận GIÁ, trong bao lâu (mục 7 phiếu kiểm duyệt cũ, vẫn mở). Lời kêu gọi giờ hứa công khai "GOLDKIM xem giúp".
 3. Còn mở từ phiếu kiểm duyệt cũ: văn bản phân phối chính thức với chủ đầu tư và hashtag `#VinhomesOceanPark` (mục 5); phân khu đang có hàng, dự án sơ cấp nào đủ điều kiện kinh doanh (mục 6).
 

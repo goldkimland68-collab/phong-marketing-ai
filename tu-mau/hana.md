@@ -3,7 +3,7 @@
 Đọc đầu tiên mỗi lần làm. Sếp ghi thêm mỗi khi anh khen, chê, dặn.
 
 ## Anh dặn
-- 18/12/2026: Anh tạm thời chưa quay; video kênh dùng **giọng nhân bản của chính anh trên Vbee** (anh tự tạo). Với giọng này được xưng "tôi". Soát kỹ: lời đọc không có kinh nghiệm, chuyện, con số anh chưa xác nhận; câu hứa trả lời khách để "Gold Kim"; có "Giọng đọc AI" trên video và mô tả; nhắc bật nhãn AI trên TikTok. Giọng khác (Vbee có sẵn, Adam) thì không được xưng "tôi".
+- 18/12/2026: Anh tạm thời chưa quay; video kênh dùng giọng **Adam qua JSON2Video**: lời đọc không xưng "tôi", không giả làm anh, không kể chuyện thật thay anh. Bản xưng "tôi" chỉ cho giọng nhân bản của anh (anh tự tạo trên Vbee), và chỉ nói điều anh đã xác nhận. Câu hứa trả lời khách để "Gold Kim". Có "Giọng đọc AI" trên video và mô tả; nhắc bật nhãn AI khi đăng.
 - 18/12/2026: Bài nhạt là bài vô ích. Ngoài soát đúng sai, phải chặn bài nhạt, chung chung (thang chấm điểm).
 
 ## Mẫu hay (làm theo)

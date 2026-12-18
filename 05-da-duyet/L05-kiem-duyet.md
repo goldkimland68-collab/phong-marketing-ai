@@ -124,3 +124,103 @@ Sau khi anh tạo giọng và Minh Trọng dựng xong, video thành phẩm quay
 7. Video 2: số thật (giá thuê công ty cho thuê gần đây, phí quản lý hiện hành) nếu anh muốn thay số ví dụ; phí môi giới tìm khách thuê chưa có trong 5 khoản, anh muốn thêm thì báo.
 8. Gói Vbee anh dùng có cho phép dùng giọng trên kênh có mục đích kinh doanh không: phòng chưa tra, cần Minh Phương tra nếu anh muốn chắc.
 9. Còn mở từ phiếu cũ: văn bản phân phối chính thức với chủ đầu tư (kịch bản không tự nhận là chính thức và đã có dòng "không phải kênh chính thức", nên không chặn); `app.goldkimland.com` có dành cho khách không, có thì thêm vào dòng liên hệ.
+
+---
+
+## Soát lại 18/12 (giọng nhân bản của anh)
+
+Lệnh: L05 · Người làm: Hana · Ngày: 18/12/2026 · Soát chéo GPT: chưa (việc mức vừa, không bắt buộc) · Điểm: 19/25 · 18/25 · 18/25 (video 1 · 2 · 3)
+
+**Bối cảnh (anh chốt 18/12):** anh tự tạo giọng trên Vbee bằng giọng nhân bản của chính anh, nên lời đọc về lại xưng "tôi", vẫn ghi "Giọng đọc AI". Anh xác nhận dòng kinh nghiệm "mười năm làm nghề" và "ba lý do hay gặp nhất" (dùng cho video 1 và 3). Video 3 chọn câu kêu gọi B. Câu hứa trả lời khách để chủ thể "Gold Kim".
+
+**Đã soát:** chỉ các câu Ngọc Anh đổi so với bản Hana soát sáng nay (đối chiếu từng dòng bằng bản lưu trước), cộng chữ màn hình, mô tả 3 nền tảng, ghi chú đọc giọng, số thứ tự câu. Phần không đổi đã đạt ở phiếu trên, không soát lại.
+- Video 1: đổi câu 3 cũ ("Tổng giám đốc Gold Kim, mười năm trong nghề, chia sẻ ba bước kiểm tra.") thành câu 3 và 4 mới; mô tả TikTok, Facebook, YouTube thêm "tôi"; chữ màn hình thêm dòng "10 NĂM LÀM NGHỀ".
+- Video 2: đổi câu 3 thành "Bảy triệu là con số tôi lấy làm ví dụ minh họa, không phải giá thuê thật."; mô tả Facebook đổi theo.
+- Video 3: đổi câu 3 thành "Qua mười năm làm nghề, tôi thấy ba lý do hay gặp nhất."; câu 15 thành phương án B; mô tả 3 nền tảng đổi theo; chữ màn hình "10 NĂM TRONG NGHỀ" thành "10 NĂM LÀM NGHỀ".
+
+Đối chiếu: bản anh định quay `03-kich-ban/2026-tuan-51-video-{1,2,3}.md`, `ho-so-cong-ty.md` (10 năm trong nghề, dòng liên hệ, dòng cuối mô tả), `tu-mau/hana.md`.
+
+### Kết quả từng video
+
+| Video | Kết quả | Điểm | Lý do chính |
+|---|---|---|---|
+| 1 · Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao | **Sẵn sàng để anh duyệt** | 19/25 | "Tôi" quay lại đúng câu chữ bản anh định quay, chỉ đổi thứ tự. Bỏ chữ "luôn" ở mô tả Facebook (đúng: anh chưa nói "luôn"). |
+| 2 · Mua căn cho thuê: 5 khoản nhiều người quên trừ | **Sẵn sàng để anh duyệt** | 18/25 (sát sàn) | Một chỗ "tôi" duy nhất là anh tự nói số 7 triệu do anh lấy ví dụ. Không thêm số, không thêm kinh nghiệm. |
+| 3 · 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp | **Sẵn sàng để anh duyệt** | 18/25 (sát sàn) | Câu kêu gọi B khớp ở lời đọc, chữ màn hình, 3 mô tả. "Đáng tin" không còn sát 2. |
+
+Không video nào bị chặn hay trả về Ngọc Anh. Hana không duyệt thay anh.
+
+### Bảng soát
+
+| Điểm soát | Kết quả | Lý do | Câu cũ → câu mới |
+|---|---|---|---|
+| 1. Xưng "tôi" nhất quán, không còn câu ngôi thứ ba | Đạt | `.txt`: video 1 có 2 chữ "tôi" (câu 3, 4), video 2 có 1 (câu 3), video 3 có 1 (câu 3). Mô tả: video 1 cả 3 nền tảng có "tôi"; video 2 Facebook có "tôi", TikTok và YouTube không xưng ngôi nào (không mâu thuẫn); video 3 cả 3 nền tảng có "tôi". Chữ màn hình không xưng ngôi. Cụm "Tổng giám đốc ... chia sẻ" chỉ còn trong bảng "đã đổi gì" của file `.md` (ghi chú nội bộ, không lên video, không nằm trong mô tả). | |
+| 2. Không kinh nghiệm, chuyện, con số anh chưa xác nhận | Đạt | Video 1: "Tôi làm nghề mười năm" và "tôi kiểm tra ba bước" là câu chữ bản anh định quay ("Tôi làm nghề mười năm. Tôi kiểm tra ba thứ này trước."); mô tả Facebook bỏ chữ "luôn" của bản gốc. Video 2: không thêm gì. Video 3: "Qua mười năm làm nghề, tôi thấy ba lý do hay gặp nhất" là câu gốc của anh, thêm "làm nghề"; "Nhiều người vay trong thời gian được hỗ trợ" có sẵn trong bản anh chốt 17/12. Ngọc Anh đã tự loại các bản có "chưa bao giờ", "không ít người" (đúng). "Mười năm" khớp hồ sơ. Chỗ cài chuyện thật chỉ nằm trong `.md`, không có trong `.txt`. | |
+| 3. Nhãn AI | Đạt, đã sửa nhắc đăng | "GIỌNG ĐỌC AI" cố định trên màn hình cả 3 video; "Giọng đọc AI." ở 9/9 mô tả; cả 3 file nhắc bật nhãn AI trên TikTok. Giọng nhân bản nghe như anh thật, nên ô khai báo AI trên Facebook và YouTube không nên để "nếu có thì bật". | Cả 3 file, mục "Nhắc khi đăng": "Nếu lúc đăng có ô khai báo nội dung AI thì bật luôn cho đồng bộ." → "Giọng nhân bản nghe như người thật, nên lúc đăng **bật luôn ô khai báo nội dung AI** (Facebook và YouTube Studio đều có ô này khi đăng video), không để tùy." |
+| 4. Video 3: câu kêu gọi B | Đạt, đã sửa dấu câu | Lời đọc câu 15, TikTok, Facebook, YouTube đều có "Gold Kim (GOLDKIM) nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Chữ màn hình "NHẮN TIN: CĂN TỐT" khớp từ khóa. Không còn "gửi các căn đang có" trong lời đọc, màn hình, mô tả (chỉ còn trong bảng "đã đổi gì"). Ở 3 mô tả, câu kêu gọi nối bằng dấu phẩy thành câu 4 vế, đọc dễ dính thành "nhắn CĂN TỐT cho kênh GOLDKIM"; tách hai câu cho khớp lời đọc. | TikTok: "nhắn CĂN TỐT cho kênh, GOLDKIM nhắn lại..." → "nhắn CĂN TỐT cho kênh. GOLDKIM nhắn lại..." · Facebook: "nhắn cho kênh chữ CĂN TỐT, GOLDKIM nhắn lại..." → "nhắn cho kênh chữ CĂN TỐT. GOLDKIM nhắn lại..." · YouTube: "nhắn Zalo theo số bên dưới, GOLDKIM nhắn lại..." → "nhắn Zalo theo số bên dưới. GOLDKIM nhắn lại..." |
+| 5. File `.txt` chỉ có lời đọc | Đạt | Không chữ số, không ngoặc vuông, không ngoặc đơn, không ghi chú. Ngoặc kép chỉ quanh từ khóa ("giá", "thuê", "căn tốt") để giọng không đánh vần, như phiếu trên đã duyệt. Số chữ đếm lại bằng máy: 166, 161, 157, khớp file `.md`. | |
+| 6. Lỗi nhỏ | Đạt | Chính tả: không thấy lỗi. Từ khóa: GIÁ, THUÊ, CĂN TỐT khớp ở lời đọc, chữ màn hình, 3 mô tả (YouTube video 3 là "bình luận CĂN TỐT hoặc nhắn Zalo", như phiếu trên đã sửa). Dòng liên hệ đúng hồ sơ và dòng "Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư." đủ 9/9 mô tả. Hashtag không đổi. Số thứ tự câu sau khi chèn câu mới (video 1: 16 câu) khớp bảng chữ màn hình, mốc goldkimland.com, ghi chú bỏ câu khi quá 75 giây. | |
+| 6b. Dòng trạng thái | Đã sửa | Ngọc Anh ghi "sẵn sàng để anh dán vào Vbee" trước khi qua Hana. | Cả 3 file: "Trạng thái: sẵn sàng để anh dán vào Vbee (giọng nhân bản của anh)" → "Trạng thái: sẵn sàng để anh duyệt và dán vào Vbee, giọng nhân bản của anh (Hana soát lại 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)" |
+| Giữ giọng đúng người | Đạt | Cả 3 file có ghi chú "Chỉ đọc bằng giọng nhân bản của anh", giọng khác thì phải viết lại thành lời dẫn. Đúng `tu-mau/hana.md`. | |
+
+### Bảng điểm (đọc như người mua đang lướt điện thoại, nghe giọng anh, không thấy mặt anh)
+
+**Video 1 · 19/25 · Đạt**
+
+| Tiêu chí | Điểm | Lý do (trích câu) | Hướng sửa |
+|---|---|---|---|
+| 1. Câu mở | 4 | Không đổi: "Thấy căn Ocean Park rao rẻ hơn hàng xóm cả trăm triệu, anh chị đừng vội mừng." | Lên 5 cần hình thật ở 3 giây đầu. |
+| 2. Cụ thể | 4 | Không đổi: ba bước làm được ngay ("so ít nhất ba căn cùng loại, cùng tòa"...). | Căn thật để so. |
+| 3. Đáng tin | 3 | "Tôi làm nghề mười năm. Trước khi tin một căn rao rẻ, tôi kiểm tra ba bước." Anh tự nói cách anh làm, bằng giọng anh: chắc hơn câu ngôi thứ ba. Vẫn chưa có bằng chứng (chuyện thật, căn so sánh). | Chuyện thật của anh (file `.md` mục 5, số 4) thì lên 4. |
+| 4. Đúng người | 4 | Không đổi. | |
+| 5. Lý do hành động | 4 | Không đổi: "Gold Kim xem giúp căn đó có thật sự rẻ không." | |
+
+**Video 2 · 18/25 · Đạt, sát sàn**
+
+| Tiêu chí | Điểm | Lý do (trích câu) | Hướng sửa |
+|---|---|---|---|
+| 1. Câu mở | 4 | Không đổi. Câu 3 dài thêm 2 chữ (15 thành 17) nhưng nằm sau 3 giây đầu, không làm yếu câu mở. | |
+| 2. Cụ thể | 3 | Không đổi: năm khoản có tên, không khoản nào có độ lớn. | Như phiếu trên: phép tính từ chính số ví dụ (Sếp cho thì thêm) hoặc số thật của công ty. |
+| 3. Đáng tin | 3 | "Bảy triệu là con số tôi lấy làm ví dụ minh họa, không phải giá thuê thật." Anh đứng tên con số và nói thật nó là ví dụ: nghe thẳng thắn, nhưng vẫn không nguồn, không chuyện thật. | Chuyện thật (mục 5, số 3) hoặc số thật thì lên 4. |
+| 4. Đúng người | 4 | Không đổi. | |
+| 5. Lý do hành động | 4 | Không đổi: "Gold Kim nhắn lại cách tính dòng tiền cho căn anh chị đang nhắm." | Người nhắn lại cần mẫu cách tính. |
+
+**Video 3 · 18/25 · Đạt, sát sàn**
+
+| Tiêu chí | Điểm | Lý do (trích câu) | Hướng sửa |
+|---|---|---|---|
+| 1. Câu mở | 4 | "Có người bán căn hộ thấp hơn hẳn mặt bằng. Vì sao họ chịu bán như vậy?" rồi câu 3 trả lời ngay bằng giọng anh. | Chi tiết thật ở 3 giây đầu. |
+| 2. Cụ thể | 3 | Không đổi. | Như phiếu trên. |
+| 3. Đáng tin | 3 (không còn sát 2) | "Qua mười năm làm nghề, tôi thấy ba lý do hay gặp nhất." Là kinh nghiệm anh đã xác nhận, anh tự nói. Chưa có chuyện thật. | Chuyện thật cho từng lý do (mục 5, số 3) thì lên 4; video này được lợi nhất. |
+| 4. Đúng người | 4 | Không đổi. | |
+| 5. Lý do hành động | 4 | "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Biết nhắn gì, được gì, nối đúng bài học pháp lý, không hứa có hàng sẵn. | |
+
+### Sẵn sàng để anh duyệt (thay cho mục cùng tên ở phiếu trên)
+1. **Video 1** · 19/25 · lời đọc `03-kich-ban/L05-video-1-giong-ai.txt` (166 chữ).
+2. **Video 2** · 18/25 · lời đọc `03-kich-ban/L05-video-2-giong-ai.txt` (161 chữ).
+3. **Video 3** · 18/25 · lời đọc `03-kich-ban/L05-video-3-giong-ai.txt` (157 chữ).
+
+Anh dán nguyên file `.txt` vào Vbee, chọn giọng nhân bản của anh. Sau khi Minh Trọng dựng, video thành phẩm quay lại Hana soát một lượt (chữ màn hình, nhãn GIỌNG ĐỌC AI, phụ đề) trước khi tới anh.
+
+### Cần anh xác nhận (thay cho mục cùng tên ở phiếu trên)
+**Đã đóng 18/12:** giọng đọc (giọng nhân bản của anh); dòng kinh nghiệm "mười năm làm nghề", ba bước (video 1), "ba lý do hay gặp nhất" (video 3); câu kêu gọi video 3 chọn B; câu hứa trả lời để "Gold Kim".
+
+**Trước khi dán vào Vbee** (không chặn; đổi lời sau khi làm giọng thì phải làm lại giọng)
+1. **Ba lý do ở video 3.** Hana hiểu anh đã xác nhận cả ba lý do và thứ tự (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch), không chỉ câu "mười năm". Bản anh định quay ghi ba lý do này là gợi ý để anh đổi theo thực tế. Lúc dán vào Vbee anh đọc lại một lượt; muốn đổi lý do nào thì báo trước khi tạo giọng.
+2. **Nghe thử khi tạo giọng:** "Gold Kim", "Ocean Park", "sổ hồng", "công chứng viên", "hỗ trợ lãi suất". Đọc chưa đúng thì báo, Ngọc Anh đổi cách viết, Hana soát lại câu đó.
+3. **Chuyện thật (nếu anh gửi):** giờ là giọng anh nên chèn được, và đây là cách duy nhất để "Đáng tin" lên 4 ở cả 3 video. Anh gửi thì Ngọc Anh chèn, Hana soát riêng mấy câu mới (không để người trong cuộc bị nhận ra) rồi anh mới dán vào Vbee.
+
+**Trước khi đăng**
+4. Ai trả lời bình luận GIÁ (video 1), THUÊ (video 2), tin nhắn CĂN TỐT (video 3), trong bao lâu. Video 2 cần sẵn mẫu cách tính dòng tiền (Dâu Tây soạn). YouTube trả lời dưới bình luận, mời nhắn Zalo. TikTok: anh kiểm tra cài đặt để người chưa theo dõi vẫn nhắn được.
+5. Video 3: giữ hay bỏ `#VinhomesOceanPark`. Khi nhắn lại khách CĂN TỐT: chỉ gửi căn chuyển nhượng có sổ hồng hay hợp đồng mua bán rõ (giỏ hàng đang trống), không giới thiệu căn nào là "chủ cần bán gấp" nếu chủ nhà chưa đồng ý.
+6. Lúc đăng: bật nhãn AI trên TikTok, và ô khai báo nội dung AI trên Facebook, YouTube (đã ghi trong mục "Nhắc khi đăng" của cả 3 file).
+
+**Mức thấp, không chặn**
+7. Clip, ảnh thật Ocean Park làm nền mờ (video 1 và 3). Video 2: số thật nếu anh muốn thay số ví dụ.
+8. Gói Vbee anh dùng có cho dùng giọng nhân bản trên kênh có mục đích kinh doanh không: chưa tra, cần Minh Phương tra nếu anh muốn chắc.
+9. Còn mở từ trước: văn bản phân phối chính thức với chủ đầu tư (không chặn); `app.goldkimland.com` có dành cho khách không.
+
+## Ghi chú của Sếp, 18/12 (sau): anh chọn giọng Adam qua JSON2Video
+- Bản xưng "tôi" Hana vừa soát (mục trên) đổi tên thành `03-kich-ban/L05-video-{1,2,3}-giong-anh.txt` và `.md`. Chỉ dùng khi anh tự tạo giọng nhân bản của anh trên Vbee.
+- Ba video tuần 51 dùng bản `-giong-ai` (lời dẫn, không xưng "tôi"), đúng bản Hana đã duyệt 18/12 (19, 18, 18/25). Video 3 áp câu kêu gọi B của Hana: "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Mô tả video 3 tách câu kêu gọi thành hai câu như Hana sửa ở bản xưng "tôi". Nhắc bật ô khai báo nội dung AI khi đăng.
+- Giọng đã tạo: `04-video/L05/giong-video-{1,2,3}.mp3` (54, 47, 42 giây; không lưu lên GitHub). Chờ anh nghe rồi Minh Trọng dựng, Hana soát video thành phẩm.

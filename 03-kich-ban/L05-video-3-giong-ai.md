@@ -1,10 +1,10 @@
-Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: sẵn sàng để anh duyệt (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
+Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: anh chọn giọng Adam qua JSON2Video, đang tạo giọng (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
 
 # Video 3 (giọng AI) · 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp
 
-- Gốc: `03-kich-ban/2026-tuan-51-video-3.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Vbee, giọng miền Bắc (dự phòng: Adam), video chữ động, không có mặt anh** (anh quyết 18/12).
+- Gốc: `03-kich-ban/2026-tuan-51-video-3.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Adam (ElevenLabs) qua tài khoản JSON2Video của anh, video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
 - Mảng: Chuyện nghề 10 năm. Người xem: người mua đang săn căn giá tốt, thấy căn rẻ thì vừa mừng vừa ngờ.
-- Lời đọc: **159 chữ** (đếm bằng máy, file `L05-video-3-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
+- Lời đọc: **161 chữ** (đếm bằng máy, file `L05-video-3-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
 - Đăng: dự kiến Thứ Năm 24/12/2026, 20:00 theo kế hoạch kênh. Sếp chốt lại khi có video.
 - Lưu ý: bản gốc sống bằng chuyện thật của anh. Bản giọng AI bỏ hết chỗ chuyện thật, giữ khung 3 lý do ở mức chung, không thêm tình tiết nào. Khi anh quay lại được, video này nên làm lại bằng giọng thật có chuyện của anh.
 
@@ -48,9 +48,9 @@ Số trong ngoặc là số chữ của câu.
 **Đoạn 6: lời kêu gọi**
 
 14. Anh chị đang tìm căn giá tốt ở Ocean Park, nhắn tin cho kênh chữ "căn tốt". (17)
-15. Gold Kim gửi các căn đang có, ghi rõ pháp lý từng căn. (13)
+15. Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn. (15)
 
-Tổng: **159 chữ**.
+Tổng: **161 chữ**.
 
 ### Đã đổi gì so với bản anh chốt (để Hana soát đúng chỗ)
 | Chỗ | Bản anh quay | Bản giọng AI | Vì sao |
@@ -59,13 +59,13 @@ Tổng: **159 chữ**.
 | Đoạn 1 | "Và không phải lúc nào cũng là chuyện tốt. Qua mười năm, tôi thấy ba lý do hay gặp nhất." | Câu 3: "Tổng giám đốc Gold Kim, mười năm trong nghề, chia sẻ ba lý do hay gặp nhất." Ý "không phải lúc nào cũng tốt" chuyển xuống câu 11. | Ngôi thứ ba, chỉ dùng chức danh và "mười năm trong nghề" có trong hồ sơ. |
 | Câu 8 | "Hết ưu đãi, khoản trả tăng lên, họ phải tính lại." | Thêm "mỗi tháng" | Rõ hơn khi chỉ nghe. Không nêu ngân hàng, chủ đầu tư, phân khu, mức lãi nào. |
 | Câu 11 | "Bán gấp là cơ hội, nhưng cũng là rủi ro." | Thêm "Với người mua," | Nói rõ cơ hội, rủi ro là của ai. Gộp ý "không phải lúc nào cũng là chuyện tốt" của bản gốc. |
-| Lời kêu gọi | "Anh chị muốn nghe thêm chuyện thật, hoặc đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT." | Câu 14 và 15. Bỏ vế "muốn nghe thêm chuyện thật"; thêm "Gold Kim gửi các căn đang có, ghi rõ pháp lý từng căn." | Giọng AI không hứa kể chuyện thay anh. Cho người xem biết nhắn xong được gì; "ghi rõ pháp lý" khớp quy tắc tin đăng căn chuyển nhượng. Từ khóa CĂN TỐT giữ nguyên. Cần anh xác nhận (mục 5). |
+| Lời kêu gọi | "Anh chị muốn nghe thêm chuyện thật, hoặc đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT." | Câu 14 và 15. Bỏ vế "muốn nghe thêm chuyện thật"; thêm "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." | Giọng AI không hứa kể chuyện thay anh. Cho người xem biết nhắn xong được gì; "ghi rõ pháp lý" khớp quy tắc tin đăng căn chuyển nhượng. Từ khóa CĂN TỐT giữ nguyên. Cần anh xác nhận (mục 5). |
 | Bốn chỗ cài chuyện thật | Có | Bỏ hết | Giọng AI không kể chuyện thay anh. |
 
 Không đổi: "thấp hơn hẳn mặt bằng" (không "cả trăm triệu"); ba lý do và thứ tự; pháp lý nói mức chung; không dẫn bài báo, không nhận định thị trường chung, không gắn "hết hỗ trợ lãi suất" với dự án hay phân khu nào.
 
 ### Ghi chú đọc giọng (cho Minh Trọng)
-- Giọng: Vbee, giọng miền Bắc (dự phòng: Adam).
+- Giọng: Adam (ElevenLabs) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
 - "Gold Kim" viết hai tiếng để giọng đọc không đánh vần. Phụ đề hiện **GOLDKIM**.
 - Từ khóa viết thường ("căn tốt") để không bị đánh vần. Phụ đề hiện **CĂN TỐT**.
 - Bản này hợp nhịp chậm, trầm hơn hai video kia (giọng kể). Nghe lại "mặt bằng", "hỗ trợ lãi suất", "Ocean Park".
@@ -97,7 +97,7 @@ Ghi chú hình: video không có số ví dụ nên không cần dòng "VÍ DỤ
 ## 4. Mô tả 3 nền tảng
 
 ### TikTok
-Vì sao có người bán căn hộ thấp hơn hẳn mặt bằng? Tổng giám đốc GOLDKIM, 10 năm trong nghề, chia sẻ 3 lý do hay gặp (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch) và điều người mua cần làm: hỏi kỹ vì sao chủ bán, kiểm tra pháp lý. Đang tìm căn giá tốt ở Ocean Park, nhắn CĂN TỐT cho kênh, GOLDKIM gửi các căn đang có, ghi rõ pháp lý từng căn.
+Vì sao có người bán căn hộ thấp hơn hẳn mặt bằng? Tổng giám đốc GOLDKIM, 10 năm trong nghề, chia sẻ 3 lý do hay gặp (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch) và điều người mua cần làm: hỏi kỹ vì sao chủ bán, kiểm tra pháp lý. Đang tìm căn giá tốt ở Ocean Park, nhắn CĂN TỐT cho kênh. GOLDKIM nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn.
 Giọng đọc AI.
 goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
 Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
@@ -108,7 +108,7 @@ Có người bán căn hộ thấp hơn hẳn mặt bằng. Với người mua, 
 1. Áp lực dòng tiền
 2. Hết hỗ trợ lãi suất
 3. Gia đình đổi kế hoạch
-Bán gấp vừa là cơ hội vừa là rủi ro. Người mua nên hỏi kỹ vì sao chủ bán, và kiểm tra pháp lý căn đó (sổ hồng hay hợp đồng mua bán). Anh chị đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT, GOLDKIM gửi các căn đang có, ghi rõ pháp lý từng căn.
+Bán gấp vừa là cơ hội vừa là rủi ro. Người mua nên hỏi kỹ vì sao chủ bán, và kiểm tra pháp lý căn đó (sổ hồng hay hợp đồng mua bán). Anh chị đang tìm căn giá tốt ở Ocean Park, nhắn cho kênh chữ CĂN TỐT. GOLDKIM nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn.
 Giọng đọc AI.
 Website: goldkimland.com · Hotline, Zalo: 0974 265 489 · 0981 668 685
 Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư.
@@ -124,15 +124,14 @@ Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của
 
 ### Nhắc khi đăng
 - **TikTok: bật nhãn nội dung AI** ("Nội dung do AI tạo") trong phần cài đặt thêm trước khi bấm đăng.
-- Facebook, YouTube: mô tả đã có "Giọng đọc AI.". Nếu lúc đăng có ô khai báo nội dung AI thì bật luôn cho đồng bộ.
+- Facebook, YouTube: mô tả đã có "Giọng đọc AI.". Lúc đăng **bật luôn ô khai báo nội dung AI** nếu nền tảng có ô này.
 
 So với mô tả cũ: bỏ "tôi" và vế "muốn nghe thêm chuyện thật" (thay bằng ngôi thứ ba "Tổng giám đốc GOLDKIM"); TikTok đổi "thấp hơn thị trường" thành "thấp hơn hẳn mặt bằng" cho khớp câu anh chốt; thêm "Giọng đọc AI."; YouTube thêm lời kêu gọi CĂN TỐT cho khớp video; hashtag TikTok rút từ 7 còn 6 theo giáo trình (bỏ `#canhochungcu`). Dòng liên hệ và dòng "Kênh chia sẻ..." giữ nguyên văn.
 
 ## 5. Cần anh xác nhận
 **Trước khi đăng**
-1. [CẦN ANH XÁC NHẬN] Ba lý do (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch) giờ được nói là "Tổng giám đốc GOLDKIM, mười năm trong nghề, chia sẻ ba lý do hay gặp nhất". Trước đây anh sẽ đọc lại khi quay; nay không quay nên cần anh xác nhận đúng với những gì anh đã gặp. Anh đổi lý do hoặc thứ tự thì báo.
-2. [CẦN ANH XÁC NHẬN] Lời kêu gọi mới: "Gold Kim gửi các căn đang có, ghi rõ pháp lý từng căn." Chỉ giữ nếu nhân viên kinh doanh gửi được căn ở Ocean Park khi khách nhắn (giỏ hàng đang trống; phân khu đang có hàng chưa ghi trong hồ sơ, mục 6 phiếu kiểm duyệt cũ). Chưa chắc thì dùng câu dự phòng: "Gold Kim nhắn lại cho anh chị." (lời đọc còn 153 chữ, điểm lý do hành động xuống 3, tổng còn 17, dưới sàn).
-   - Hana thêm phương án giữa (18/12): "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Không hứa có sẵn hàng, vẫn giữ điểm 18/25. Xem phiếu `05-da-duyet/L05-kiem-duyet.md`.
+1. Anh đã xác nhận (18/12) dòng kinh nghiệm, giữ nguyên. Ba lý do (áp lực dòng tiền, hết hỗ trợ lãi suất, gia đình đổi kế hoạch) giờ được nói là "Tổng giám đốc GOLDKIM, mười năm trong nghề, chia sẻ ba lý do hay gặp nhất". Trước đây anh sẽ đọc lại khi quay; nay không quay nên cần anh xác nhận đúng với những gì anh đã gặp. Anh đổi lý do hoặc thứ tự thì báo.
+2. Anh chọn (18/12) lời kêu gọi phương án B của Hana: "Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Không hứa có sẵn hàng.
 3. [CẦN ANH XÁC NHẬN] Ai trả lời tin nhắn CĂN TỐT, trong bao lâu (mục 7 cũ, vẫn mở).
 4. Còn mở từ phiếu cũ: mục 8, "hết hỗ trợ lãi suất" đi cùng lời kêu gọi Ocean Park và hashtag `#VinhomesOceanPark`. Lời đọc vẫn nói mức chung, không nêu dự án hay phân khu. Mục 5 (văn bản phân phối, hashtag) như video 1.
 
@@ -150,6 +149,6 @@ So với mô tả cũ: bỏ "tôi" và vế "muốn nghe thêm chuyện thật" 
 | 2. Cụ thể | 3 | Mỗi lý do có một chi tiết đời thường ("Hết ưu đãi, khoản trả mỗi tháng tăng lên", "Chuyển việc, thêm con"), nhưng không có chuyện, con số, căn thật nào. | Nguyên liệu thiếu: chuyện thật của anh cho từng lý do. |
 | 3. Đáng tin | 3 | Chỉ dựa vào "Tổng giám đốc Gold Kim, mười năm trong nghề" và lý lẽ hợp lẽ thường. Bản gốc lấy độ tin từ chuyện thật và mặt anh, bản này không có cả hai. | Như trên. Câu chữ không bù được. |
 | 4. Đúng người | 4 | Nói với người mua căn giá tốt và nỗi lo "rẻ thế có vấn đề gì không": "Anh chị hỏi kỹ vì sao chủ bán. Rồi kiểm tra pháp lý căn đó." | Ngân hàng câu hỏi khách còn trống. |
-| 5. Lý do hành động | 4 | "Anh chị đang tìm căn giá tốt ở Ocean Park, nhắn tin cho kênh chữ căn tốt. Gold Kim gửi các căn đang có, ghi rõ pháp lý từng căn." Biết nhắn gì, nhắn xong được gì, nối đúng bài học của video (pháp lý). | Phụ thuộc mục 5.2: anh không xác nhận thì xuống 3. |
+| 5. Lý do hành động | 4 | "Anh chị đang tìm căn giá tốt ở Ocean Park, nhắn tin cho kênh chữ căn tốt. Gold Kim nhắn lại khi có căn phù hợp, ghi rõ pháp lý từng căn." Biết nhắn gì, nhắn xong được gì, nối đúng bài học của video (pháp lý). | Phụ thuộc mục 5.2: anh không xác nhận thì xuống 3. |
 
 **Tổng: 18/25 · Đạt, sát sàn** (không tiêu chí nào dưới 3), với điều kiện anh xác nhận lời kêu gọi ở mục 5.2. Nguyên liệu thiếu: chuyện thật của anh.
