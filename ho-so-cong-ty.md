@@ -51,6 +51,7 @@ Công ty bán cả căn sơ cấp (mua từ chủ đầu tư) và căn chuyển 
 
 ### Các dự án Vinhomes khác trên cả nước
 - Dự án nào đang nhận bán: [CẦN ANH XÁC NHẬN]
+- **Vinhomes King Park** (phân khu Thời Đại, Hưng Thịnh): 18/12/2026 anh gửi ảnh **giá khảo sát, chưa chính thức** (liền kề, shophouse). Số giá chỉ để trên trang Phòng 3D, mục "Giá King Park", vì trang đó chỉ anh xem; không chép số vào kho vì kho đang công khai. Đủ điều kiện kinh doanh chưa: [CẦN ANH XÁC NHẬN]. Vai trò công ty: [CẦN ANH XÁC NHẬN]. Chưa có bảng giá chính thức và xác nhận điều kiện kinh doanh thì **không** viết nội dung, tin đăng, quảng cáo hay báo giá cho khách về dự án này.
 
 ### Dự án của MIK
 - Dự án nào, vai trò của công ty (phân phối chính thức hay môi giới): [CẦN ANH XÁC NHẬN]
