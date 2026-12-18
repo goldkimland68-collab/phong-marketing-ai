@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Tạo giọng đọc bằng tài khoản JSON2Video của anh, ra file mp3.
 
-Mặc định giọng tiếng Việt nam vi-VN-NamMinhNeural (Azure, không tốn thêm lượt giọng).
-Giọng nữ: --giong vi-VN-HoaiMyNeural. KHÔNG dùng Adam (ElevenLabs) cho lời tiếng Việt:
-Adam là giọng tiếng Anh, anh nghe ra như tiếng nước ngoài (18/12).
+Mặc định: giọng Adam đúng như trợ lý edit video "Xưởng Video Goldkim" của anh đang dùng
+(anh chọn 18/12 vì nghe thật, giống người): model elevenlabs-v4, mã giọng pNInz6obpgDQGcFmaJgB,
+tốc độ 1.25, thêm 0.5 giây cuối. ĐỪNG gọi "Adam" bằng model "elevenlabs" đời cũ: đọc tiếng Việt
+ra như tiếng nước ngoài (anh bác L05, 18/12).
+Giọng tiếng Việt có sẵn của Azure (dự phòng): --model azure --giong vi-VN-NamMinhNeural (nam)
+hoặc vi-VN-HoaiMyNeural (nữ), --toc-do 1.
 
 JSON2Video chỉ trả về video, nên công cụ dựng một video nền đen chỉ có giọng đọc,
 tải về rồi tách lấy tiếng thành mp3. Phần hình do Minh Trọng dựng sau.
@@ -15,7 +18,7 @@ Ví dụ:
 
 Khóa: mạng của môi trường tự gắn khóa JSON2Video vào yêu cầu (ô bảo mật, header x-api-key).
 Mỗi lần tạo giọng tốn lượt (credit) của tài khoản JSON2Video. Không chạy thử thừa.
-Đổi giọng: --giong "Tên giọng"; đổi nhà giọng: --model (azure, elevenlabs).
+Đổi giọng: --giong <mã giọng>; đổi model: --model; tốc độ: --toc-do; thêm giây cuối: --them-giay.
 """
 import argparse
 import os
@@ -30,13 +33,26 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _chung import GIU_CHO, LoiAPI, bao_loi, doc_file, goi  # noqa: E402
 
 GOC = "https://api.json2video.com/v2/movies"
+# Cài đặt giọng Adam của "Xưởng Video Goldkim" (đọc từ các video cũ trong tài khoản, 18/12)
+ADAM_MODEL = "elevenlabs-v4"
+ADAM_GIONG = "pNInz6obpgDQGcFmaJgB"
+ADAM_TOC_DO = 1.25
+
+
+def voice_element(van_ban, giong, model, toc_do=None, them_giay=None):
+    e = {"type": "voice", "text": van_ban, "voice": giong, "model": model}
+    if toc_do:
+        e["speed"] = toc_do
+    if them_giay:
+        e["extra-time"] = them_giay
+    return e
 
 
 def headers():
     return {"x-api-key": os.environ.get("JSON2VIDEO_API_KEY") or GIU_CHO}
 
 
-def tao(van_ban, giong, model):
+def tao(van_ban, giong, model, toc_do=None, them_giay=None):
     phim = {
         "resolution": "custom",
         "width": 360,
@@ -44,7 +60,7 @@ def tao(van_ban, giong, model):
         "quality": "low",
         "scenes": [{
             "background-color": "#000000",
-            "elements": [{"type": "voice", "text": van_ban, "voice": giong, "model": model}],
+            "elements": [voice_element(van_ban, giong, model, toc_do, them_giay)],
         }],
     }
     kq = goi(GOC, phim, headers=headers())
@@ -89,8 +105,10 @@ def main():
     p.add_argument("van_ban", nargs="?", help="Lời đọc (hoặc dùng --file)")
     p.add_argument("--file", help="File .txt chỉ chứa lời đọc")
     p.add_argument("--ra", help="File mp3 ra")
-    p.add_argument("--giong", default="vi-VN-NamMinhNeural")
-    p.add_argument("--model", default="azure")
+    p.add_argument("--giong", default=ADAM_GIONG)
+    p.add_argument("--model", default=ADAM_MODEL)
+    p.add_argument("--toc-do", type=float, default=None, help="mặc định 1.25 với Adam")
+    p.add_argument("--them-giay", type=float, default=0.5, help="giây im lặng thêm ở cuối")
     p.add_argument("--kiem-tra", action="store_true", help="Chỉ kiểm tra khóa, không tạo giọng")
     a = p.parse_args()
     try:
@@ -101,11 +119,12 @@ def main():
         van_ban = (doc_file(a.file) if a.file else a.van_ban or "").strip()
         if not van_ban or not a.ra:
             p.error("cần lời đọc (chữ hoặc --file) và --ra")
-        project = tao(van_ban, a.giong, a.model)
+        toc_do = a.toc_do if a.toc_do is not None else (ADAM_TOC_DO if a.model.startswith("elevenlabs") else None)
+        project = tao(van_ban, a.giong, a.model, toc_do, a.them_giay)
         print(f"Đã gửi JSON2Video, mã dự án {project}. Đang chờ...", file=sys.stderr)
         phim = cho(project)
         tai_va_tach(phim["url"], a.ra)
-        print(f"Xong: {a.ra} ({do_dai(a.ra):.1f} giây, giọng {a.giong}, {a.model})")
+        print(f"Xong: {a.ra} ({do_dai(a.ra):.1f} giây, giọng {a.giong}, {a.model}, tốc độ {toc_do or 1})")
     except (LoiAPI, RuntimeError, subprocess.CalledProcessError, OSError) as e:
         bao_loi("JSON2Video", e)
 

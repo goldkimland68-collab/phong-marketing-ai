@@ -1,8 +1,8 @@
-Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: đổi sang giọng tiếng Việt Nam Minh, chờ anh nghe (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
+Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: giọng Adam v4 như Xưởng Video Goldkim, chờ anh nghe (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
 
 # Video 3 (giọng AI) · 10 năm làm nghề, 3 lý do khiến người ta phải bán căn hộ gấp
 
-- Gốc: `03-kich-ban/2026-tuan-51-video-3.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua tài khoản JSON2Video của anh (Adam bị anh bác vì đọc ra tiếng nước ngoài), video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
+- Gốc: `03-kich-ban/2026-tuan-51-video-3.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Adam v4 (ElevenLabs, tốc độ 1,25, đúng cài đặt trợ lý Xưởng Video Goldkim) qua tài khoản JSON2Video của anh, video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
 - Mảng: Chuyện nghề 10 năm. Người xem: người mua đang săn căn giá tốt, thấy căn rẻ thì vừa mừng vừa ngờ.
 - Lời đọc: **161 chữ** (đếm bằng máy, file `L05-video-3-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
 - Đăng: dự kiến Thứ Năm 24/12/2026, 20:00 theo kế hoạch kênh. Sếp chốt lại khi có video.
@@ -65,7 +65,7 @@ Tổng: **161 chữ**.
 Không đổi: "thấp hơn hẳn mặt bằng" (không "cả trăm triệu"); ba lý do và thứ tự; pháp lý nói mức chung; không dẫn bài báo, không nhận định thị trường chung, không gắn "hết hỗ trợ lãi suất" với dự án hay phân khu nào.
 
 ### Ghi chú đọc giọng (cho Minh Trọng)
-- Giọng: tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
+- Giọng: Adam v4 (elevenlabs-v4, tốc độ 1,25) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
 - "Gold Kim" viết hai tiếng để giọng đọc không đánh vần. Phụ đề hiện **GOLDKIM**.
 - Từ khóa viết thường ("căn tốt") để không bị đánh vần. Phụ đề hiện **CĂN TỐT**.
 - Bản này hợp nhịp chậm, trầm hơn hai video kia (giọng kể). Nghe lại "mặt bằng", "hỗ trợ lãi suất", "Ocean Park".

@@ -67,7 +67,7 @@ Mỗi lệnh: **anh nhắn gì · anh đưa gì · phòng làm gì · anh nhận
 - Nặng: Minh Phương làm tờ dữ kiện → Ngọc Anh đưa 3 góc nói và câu mở → **anh chọn góc** → Ngọc Anh viết → Hana soát và chấm điểm (+GPT) → anh. Vừa: Ngọc Anh → Hana → anh.
 - Hana chấm dưới điểm sàn thì trả Ngọc Anh viết lại (tối đa 2 vòng) trước khi tới anh.
 - Anh nhận: bản hoàn chỉnh dán trong chat, kèm phiếu soát (đã sửa gì, chỗ cần anh xác nhận). Anh làm: "Duyệt Lxx" hoặc "Sửa ...". Kịch bản thì anh quay, gửi lại → DỰNG → ĐĂNG.
-- Anh chưa quay: Ngọc Anh viết lời đọc giọng AI (ghi `.txt` và `.md`) → Hana → Minh Trọng tạo giọng **tiếng Việt Nam Minh qua JSON2Video** (`cong-cu/giong_json2video.py`), anh nghe xác nhận đúng tiếng Việt, và dựng chữ động (giáo trình `minh-trong-video-can`) → Hana → anh. Anh muốn dùng giọng nhân bản của anh thì anh tự tạo trên Vbee, gửi file, Ngọc Anh viết bản xưng "tôi".
+- Anh chưa quay: Ngọc Anh viết lời đọc giọng AI (ghi `.txt` và `.md`) → Hana → Minh Trọng tạo giọng **Adam v4 qua JSON2Video** (`cong-cu/giong_json2video.py`), anh nghe xác nhận, và dựng chữ động (giáo trình `minh-trong-video-can`) → Hana → anh. Anh muốn dùng giọng nhân bản của anh thì anh tự tạo trên Vbee, gửi file, Ngọc Anh viết bản xưng "tôi".
 
 **DỰNG** (vừa): "Dựng video này" (kèm video thô, hoặc "anh quay xong rồi")
 - Phòng: Minh Trọng dựng chữ động, phụ đề → Hana → anh. Anh duyệt thì nối sang ĐĂNG.
@@ -121,7 +121,7 @@ Anh giao mấy ý thì phiếu có bấy nhiêu dòng. Ý nào chưa làm đư�
 
 ## Hai việc chỉ anh làm
 
-- **Quay video.** Kênh là của anh, không ai quay thay. **Từ 18/12 anh cho tạm thời chưa quay**: video kênh làm bằng giọng AI với chữ động, không có mặt anh. Giọng: **giọng tiếng Việt nam Nam Minh (vi-VN-NamMinhNeural) qua tài khoản JSON2Video của anh**, phòng tự tạo (18/12: Adam đọc ra tiếng nước ngoài, anh bác; không dùng Adam cho lời tiếng Việt); lời đọc là lời dẫn, không xưng "tôi", không giả làm anh. Lựa chọn khác: **giọng nhân bản của chính anh trên Vbee**, anh tự tạo file (phòng **không bao giờ** tự tạo hay nhân bản giọng anh); khi đó lời đọc xưng "tôi" được, nhưng chỉ nói điều anh đã xác nhận. Luôn ghi "Giọng đọc AI" trên video và mô tả, bật nhãn nội dung AI khi đăng. Khi anh quay lại thì kênh dùng giọng thật của anh.
+- **Quay video.** Kênh là của anh, không ai quay thay. **Từ 18/12 anh cho tạm thời chưa quay**: video kênh làm bằng giọng AI với chữ động, không có mặt anh. Giọng: giọng **Adam đúng cài đặt của trợ lý "Xưởng Video Goldkim"** (ElevenLabs đời v4, tốc độ 1,25) qua tài khoản JSON2Video của anh, phòng tự tạo (anh chọn 18/12 vì nghe thật, giống người; Adam đời cũ đọc ra tiếng nước ngoài, không dùng); lời đọc là lời dẫn, không xưng "tôi", không giả làm anh. Lựa chọn khác: **giọng nhân bản của chính anh trên Vbee**, anh tự tạo file (phòng **không bao giờ** tự tạo hay nhân bản giọng anh); khi đó lời đọc xưng "tôi" được, nhưng chỉ nói điều anh đã xác nhận. Luôn ghi "Giọng đọc AI" trên video và mô tả, bật nhãn nội dung AI khi đăng. Khi anh quay lại thì kênh dùng giọng thật của anh.
 - **Duyệt và đăng.** Phòng chỉ chuẩn bị. **Không bao giờ** tự đăng bài, tự gửi tin cho khách, tự trả lời bình luận, tự tạo hay sửa chiến dịch quảng cáo, tự tiêu tiền.
 
 ## Đăng tự động: giới hạn hiện tại (nói thật với anh khi anh hỏi)
@@ -148,7 +148,7 @@ python3 cong-cu/hoi_gemini.py "câu hỏi" [--tim-google] [--file duong-dan]
 python3 cong-cu/hoi_gpt.py "câu hỏi" [--file duong-dan]
 python3 cong-cu/hoi_gpt.py "mô tả ảnh" --anh ra/anh-bia.png
 python3 cong-cu/gui_telegram.py "nội dung" [--file duong-dan]
-python3 cong-cu/giong_json2video.py --file loi-doc.txt --ra giong.mp3            # giọng tiếng Việt Nam Minh qua JSON2Video (tài khoản của anh)
+python3 cong-cu/giong_json2video.py --file loi-doc.txt --ra giong.mp3            # giọng Adam v4 như Xưởng Video Goldkim, qua JSON2Video (tài khoản của anh)
 python3 cong-cu/doc_giong.py --file loi-doc.txt --ra giong.mp3 --moc words.json   # dự phòng: ElevenLabs trực tiếp (chưa có khóa)
 python3 cong-cu/ghep_video_can.py --giong giong.mp3 --canh canh1.mp4 canh2.jpg --ra video.mp4
 python3 cong-cu/tao_trang_tuan.py <năm>-tuan-<số>   # cần: pip install markdown
@@ -156,7 +156,7 @@ python3 cong-cu/kiem_tra.py
 ```
 
 - **Gemini**: tra tin mới (`--tim-google`), đọc bảng số dài. **GPT**: thêm phương án tiêu đề, soát chéo, ảnh bìa minh họa.
-- **Giọng AI**: mặc định **giọng tiếng Việt Nam Minh qua tài khoản JSON2Video của anh** (khóa đã lưu trong ô bảo mật của môi trường); giọng nữ Hoài My (`--giong vi-VN-HoaiMyNeural`). **Không dùng Adam cho lời tiếng Việt** (anh nghe ra tiếng nước ngoài, 18/12). Phòng không nghe được tiếng: lần đầu dùng giọng nào cũng phải để anh nghe xác nhận trước khi dựng. Mỗi lần tạo giọng tốn lượt của tài khoản: chạy một lần cho bản đã qua Hana, không thử thừa. Giọng nhân bản của anh trên Vbee: anh tự tạo file gửi phòng. `doc_giong.py` (ElevenLabs trực tiếp) chưa có khóa, để dự phòng.
+- **Giọng AI**: mặc định giọng **Adam đúng cài đặt của trợ lý "Xưởng Video Goldkim"** (ElevenLabs đời v4, tốc độ 1,25) qua tài khoản JSON2Video của anh (khóa đã lưu trong ô bảo mật của môi trường; công cụ đã đặt sẵn cài đặt này). **Không gọi Adam bằng model "elevenlabs" đời cũ** (đọc tiếng Việt ra tiếng nước ngoài, anh bác 18/12). Dự phòng: giọng tiếng Việt Azure Nam Minh hoặc Hoài My (`--model azure --giong vi-VN-NamMinhNeural --toc-do 1`). Phòng không nghe được tiếng: giọng hay cài đặt mới nào cũng phải để anh nghe xác nhận trước khi dựng.
 - Công cụ báo thiếu khóa thì ghi lại, báo anh, làm tiếp phần không cần công cụ đó. Không bịa kết quả thay.
 
 ## Báo cáo Telegram

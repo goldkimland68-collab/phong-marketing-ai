@@ -5,7 +5,7 @@
 ## Anh dặn
 - 17/12/2026: Giọng AI chỉ dùng cho video giới thiệu căn. Kênh cá nhân của anh luôn là giọng thật của anh.
 - 18/12/2026: **Đổi**: anh tạm thời chưa quay. Video kênh làm bằng giọng AI với chữ động trên nền (thêm clip, ảnh thật Ocean Park nếu anh gửi). Luôn có "Giọng đọc AI" trên video.
-- 18/12/2026: Video kênh dùng giọng **tiếng Việt Nam Minh qua JSON2Video** (tài khoản của anh): `python3 cong-cu/giong_json2video.py --file <lời đọc .txt> --ra <giong.mp3>` (mặc định vi-VN-NamMinhNeural). Mỗi lần tạo tốn lượt, chỉ chạy cho bản đã qua Hana. Không có `words.json`: lấy mốc từng chữ bằng bước `transcribe` với `--script`. Tiếng ra nhỏ (khoảng -30 dB): chuẩn hóa âm lượng khi dựng. Anh gửi file giọng nhân bản của anh thì dùng file đó với lời đọc bản `-giong-anh`; phòng không tự tạo giọng anh.
+- 18/12/2026: Video kênh dùng giọng **Adam v4 (như Xưởng Video Goldkim) qua JSON2Video** (tài khoản của anh): `python3 cong-cu/giong_json2video.py --file <lời đọc .txt> --ra <giong.mp3>` (mặc định đã là Adam v4 của Xưởng Video Goldkim: model elevenlabs-v4, mã giọng pNInz6obpgDQGcFmaJgB, tốc độ 1.25). Mỗi lần tạo tốn lượt, chỉ chạy cho bản đã qua Hana. Không có `words.json`: lấy mốc từng chữ bằng bước `transcribe` với `--script`. Tiếng ra nhỏ (khoảng -30 dB): chuẩn hóa âm lượng khi dựng. Anh gửi file giọng nhân bản của anh thì dùng file đó với lời đọc bản `-giong-anh`; phòng không tự tạo giọng anh.
 - 17/12/2026: Video có giọng AI phải ghi "Giọng đọc AI" và bật nhãn nội dung AI khi đăng TikTok (anh khen phòng làm đúng việc này).
 - 17/12/2026: Giọng Adam (ElevenLabs) là giọng tiếng Anh, đọc tiếng Việt dễ lơ lớ. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không để chuyển sang giọng tiếng Việt.
 
@@ -13,5 +13,5 @@
 (Chưa có.)
 
 ## Mẫu dở (tránh)
-- L05 (18/12/2026): dựng 3 video trên giọng Adam: Adam là giọng tiếng Anh, đọc lời tiếng Việt ra như tiếng nước ngoài, anh bác cả 3. **Không dùng Adam cho lời tiếng Việt.** Máy không nghe được: thấy độ dài giọng lệch nhiều so với số chữ (video 3: 161 chữ chỉ 42 giây) là dấu hiệu giọng đọc sai, phải báo Sếp trước khi dựng.
+- L05 (18/12/2026): dựng 3 video trên giọng Adam: Adam là giọng tiếng Anh, đọc lời tiếng Việt ra như tiếng nước ngoài, anh bác cả 3. **Không gọi Adam bằng model "elevenlabs" đời cũ**; anh muốn đúng Adam v4 như Xưởng Video Goldkim. Máy không nghe được: thấy độ dài giọng lệch nhiều so với số chữ (video 3: 161 chữ chỉ 42 giây) là dấu hiệu giọng đọc sai, phải báo Sếp trước khi dựng.
 (Chưa có.)
