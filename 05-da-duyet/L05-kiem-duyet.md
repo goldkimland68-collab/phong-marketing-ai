@@ -274,3 +274,7 @@ Sau khi chạy lại: Minh Trọng gửi 7 khung ở bảng trên (cùng giây),
 **Trước khi đăng:** bật nhãn nội dung AI trên TikTok, ô khai báo AI trên Facebook, YouTube; mô tả đã có "Giọng đọc AI".
 
 **Đã đóng, không hỏi lại:** "10 NĂM TRONG NGHỀ" (video 3) và "mười năm trong nghề" (video 1, 3) nằm trong lời anh xác nhận 18/12. Nền hình thật Ocean Park: không chặn, anh gửi thì làm thêm.
+
+### Xem lại 7 khung sau khi Minh Trọng dựng lại (18/12)
+Đạt cả 7 khung (`/tmp/claude-0/s/394409414763/scratchpad/L05-khung-sua/`): dấu chồng của dòng dưới không còn chạm dòng trên; "NHẮN TIN:" và "CĂN TỐT" đọc rõ, dấu sắc của "TỐT" đã nằm dưới dòng "NHẮN TIN:"; "TỰ TÍNH" không còn đọc nhầm. Chữ lớn cách mép phải 148 đến 197 px (yêu cầu từ 140 px). Giọng và lời đọc giữ nguyên.
+**Kết quả: video 1, 2, 3 sẵn sàng để anh duyệt.** Còn lại khi duyệt: anh nghe phụ đề ở video 2 (giây 38 đến 41) và video 3 (mốc Một, Hai, Ba); lúc đăng bật nhãn nội dung AI.
