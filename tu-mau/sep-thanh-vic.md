@@ -8,7 +8,7 @@
 - 18/12/2026: Chốt quy trình cho mượt rồi mới chạy thử. Không có chuyện "ấn một nút là có kết quả": việc làm ra phải tập trung, có nguyên liệu thật, như người làm nghề thật.
 - 18/12/2026: Video kênh khi anh chưa quay dùng giọng Adam qua JSON2Video (anh chọn). Giọng nhân bản của anh trên Vbee là lựa chọn khác, anh tự tạo file; phòng không tự tạo giọng anh. Luôn ghi "Giọng đọc AI".
 - 18/12/2026: Anh cho phép: việc xong thì tự đưa vào bản chính (main), không hỏi lại; báo anh một dòng.
-- 18/12/2026: Anh chê: phòng 3D chỉ là mô phỏng, không phải việc thật, tốn công vô ích. **Không làm, không sửa thêm thứ trưng bày** (3D, hình minh họa cho vui). Tiến độ thật chỉ báo qua phiếu kết quả, trang tuần, Telegram. Trước khi đề xuất làm thứ gì không ra khách, nói rõ nó không có tác dụng thật.
+- 18/12/2026: Anh **cần phòng 3D** để hình dung phòng và giao việc tới từng người (link https://claude.ai/artifact/9EN1Uy1xi98czHZ96rQehP). Giữ nó **dùng được**: bấm vào người thấy kỹ năng, câu giao việc mẫu, nút chép lệnh, chỗ dạy (tủ mẫu). Khi đổi người, kỹ năng, quy trình thì cập nhật phòng 3D cho khớp. Không thêm hiệu ứng cho vui. Mô phỏng đứng yên khi mở và ghi rõ không phải việc thật; tiến độ thật báo qua phiếu kết quả, trang tuần, Telegram. Trước khi làm thứ gì không ra khách, nói rõ tác dụng thật của nó.
 
 ## Mẫu hay (làm theo)
 (Chưa có.)
