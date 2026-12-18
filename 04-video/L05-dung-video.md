@@ -1,6 +1,8 @@
-Lệnh: L05 · Người làm: Minh Trọng · Ngày: 18/12/2026
+Lệnh: L05 · Người làm: Minh Trọng · Ngày: 18/12/2026 · Giọng: Adam v4 (bản dựng lại 18/12)
 
-# L05: 3 video chữ động giọng AI (Adam), khổ dọc, không có mặt anh
+# L05: 3 video chữ động giọng AI, khổ dọc, không có mặt anh
+
+> Bản hiện hành: dựng lại 18/12 trên giọng **Adam v4** (xem mục "Dựng lại trên giọng Adam v4 18/12" ở cuối). Các mục trên mô tả bản đầu dùng giọng Adam đời cũ, anh đã bác; độ dài, LUFS, mốc phụ đề và khung hình ở các mục đó không còn đúng.
 
 Video không đưa lên GitHub (nằm trong thư mục tạm của phiên, Sếp gửi file cho anh). Giọng dùng nguyên 3 file đã duyệt `04-video/L05/giong-video-1..3.mp3`, không tạo lại giọng.
 
@@ -44,3 +46,20 @@ Không thấy chữ tràn khung, chữ đè nhau, lỗi dấu tiếng Việt hay
 - Chữ lớn thu lại tối đa 800 px bề rộng, căn giữa, nên cách mép phải ít nhất 140 px (trước đó 88 đến 106 px). Phụ đề giữ nguyên.
 - Dựng lại cả 3 video bằng đúng 3 file giọng cũ, tên file giữ nguyên, độ dài và âm lượng không đổi (54,25 / 47,25 / 42,23 giây).
 - 7 khung đã xem lại bằng mắt: `/tmp/claude-0/s/394409414763/scratchpad/L05-khung-sua/` (v3 1,5 giây; v3 38 giây; v2 40; v2 14; v2 7; v1 10,5; v3 11). Dấu chồng không còn chạm dòng trên, "NHẮN TIN:" và "CĂN TỐT" đọc rõ.
+
+## Dựng lại trên giọng Adam v4 18/12
+Giọng: Adam v4 (đúng cài đặt trợ lý Xưởng Video Goldkim, tốc độ 1,25), 3 file cũ tên cũ trong `04-video/L05/`, không tạo lại giọng. Anh nghe video 2 và 3 "oke"; video 1 chưa nghe riêng, dựng luôn vì cùng giọng. Kiểu dựng giữ nguyên bản Hana đã duyệt (1080×1920, 30 khung/giây, navy; video 3 tông ấm; chữ lớn tối đa 800 px, cách mép phải ít nhất 140 px; dòng chữ lớn đã giãn). Chữ không đổi. Âm lượng: giọng ra khoảng -18 LUFS, tăng về -14 LUFS, đỉnh khoảng -3 dBFS (dưới -1 dBTP).
+
+| Video | File | Độ dài | LUFS |
+|---|---|---|---|
+| 1 | `04-video/L05/L05-video-1.mp4` | 39,40 giây | -14,0 |
+| 2 | `04-video/L05/L05-video-2.mp4` | 38,66 giây | -14,0 |
+| 3 | `04-video/L05/L05-video-3.mp4` | 39,25 giây | -14,1 |
+
+Mốc từng chữ làm lại từ đầu (transcribe `--script`, rồi căn lại theo quãng lặng thật và dấu câu). Giọng v4 đọc nhanh hơn (trung bình khoảng 23 ký tự/giây, bản cũ khoảng 17), nên sai số mỗi chữ cỡ ±0,1 giây. Chỗ phụ đề có thể lệch nhẹ (tới khoảng 0,2 giây), vì đoạn rất ngắn hoặc tốc độ chữ lệch so với hai đoạn bên cạnh:
+- Video 1: "Tổng giám đốc Gold Kim, | mười năm trong nghề" (7,1 đến 9,0 giây); "hướng không đẹp, hoặc chưa có nội thất" (20,9 đến 22,3 giây, đọc nhanh).
+- Video 2: các nhịp liệt kê ngắn "Một:", "Hai:", "Ba:", "Bốn:", "Năm:" (quãng nghỉ sau số rất ngắn, đoạn "Ba:" 14,9 đến 15,2 giây rõ nhất); "Điều hòa, máy giặt, sơn tường" (16,7 đến 18,4 giây); "không phải giá thuê thật" (6,2 đến 7,0 giây, đọc nhanh).
+- Video 3: "Một:", "Hai:", "Ba:" (đặc biệt "Ba:" 18,8 đến 19,1 giây); "Chuyển việc, thêm con" (20,6 đến 21,7 giây).
+Chưa nghe lại bằng tai (máy không nghe được).
+
+Khung hình đã xem (8 + 8 + 7 khung: mở, đoạn chữ dày, đoạn từ khóa, cuối): `/tmp/claude-0/s/394409414763/scratchpad/L05-khung-v4/` (`v1-*.png`, `v2-*.png`, `v3-*.png`). Không thấy chữ tràn khung, chữ đè nhau, dấu chạm dòng trên, lỗi dấu tiếng Việt hay chữ sai; GOLDKIM, GIÁ, THUÊ, CĂN TỐT đúng.

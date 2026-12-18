@@ -278,3 +278,31 @@ Sau khi chạy lại: Minh Trọng gửi 7 khung ở bảng trên (cùng giây),
 ### Xem lại 7 khung sau khi Minh Trọng dựng lại (18/12)
 Đạt cả 7 khung (`/tmp/claude-0/s/394409414763/scratchpad/L05-khung-sua/`): dấu chồng của dòng dưới không còn chạm dòng trên; "NHẮN TIN:" và "CĂN TỐT" đọc rõ, dấu sắc của "TỐT" đã nằm dưới dòng "NHẮN TIN:"; "TỰ TÍNH" không còn đọc nhầm. Chữ lớn cách mép phải 148 đến 197 px (yêu cầu từ 140 px). Giọng và lời đọc giữ nguyên.
 **Kết quả: video 1, 2, 3 sẵn sàng để anh duyệt.** Còn lại khi duyệt: anh nghe phụ đề ở video 2 (giây 38 đến 41) và video 3 (mốc Một, Hai, Ba); lúc đăng bật nhãn nội dung AI.
+
+## Soát video dựng lại trên giọng Adam v4 18/12
+Người làm: Hana · Ngày: 18/12/2026 · Soát chéo GPT: không (chỉ soát hình và chữ) · Không chấm lại lời đọc.
+
+Đã xem: 23 khung Minh Trọng trích (`/tmp/claude-0/s/394409414763/scratchpad/L05-khung-v4/`), cộng 14 chữ lớn còn lại Hana tự trích từ 3 file mp4 (4 khung mỗi giây), nên đã xem đủ mọi dòng trong bảng chữ của cả 3 video. Đo bằng máy trên toàn bộ khung: nhãn, vị trí chữ, lề phải.
+
+**Kết quả: đạt cả 3 video, không trả về.**
+
+| Điểm soát | Video 1 (39,4 giây) | Video 2 (38,7 giây) | Video 3 (39,3 giây) |
+|---|---|---|---|
+| Chữ lớn đúng bảng chữ, không thêm số, câu | Đạt (11 chữ lớn + dòng phụ) | Đạt (12 chữ lớn + danh sách 5 khoản) | Đạt (10 chữ lớn + "10 NĂM TRONG NGHỀ") |
+| Dấu tiếng Việt, dấu chạm dòng trên, chữ đè | Đạt | Đạt | Đạt ("THẤP HƠN HẲN", "NHẮN TIN: / CĂN TỐT" giữ đúng bản đã sửa) |
+| Chữ tràn khung, lề phải | Đạt, cách mép phải 142 px trở lên | Đạt, 140 px trở lên | Đạt, 138 px trở lên (chỉ trong nhịp chữ nảy ra) |
+| "GIỌNG ĐỌC AI" suốt video | Có ở mọi khung | Có ở mọi khung | Có ở mọi khung |
+| Video 2: "VÍ DỤ MINH HỌA" đi kèm "7 TRIỆU/THÁNG" | | Đạt: "7 TRIỆU/THÁNG" 0 đến 3,3 giây luôn có "VÍ DỤ MINH HỌA" ngay dưới, dòng này giữ tới hết câu 3 (khoảng 7,2 giây) | |
+| Từ khóa | BÌNH LUẬN: GIÁ | BÌNH LUẬN: THUÊ | NHẮN TIN: CĂN TỐT |
+| goldkimland.com ở đoạn kêu gọi | Từ 33,8 giây tới hết | Từ 34,3 giây tới hết | Từ 31,8 giây tới hết |
+| Phụ đề nằm trong vùng an toàn | Đạt (lề phải 191 px trở lên, đáy 1502 px) | Đạt | Đạt |
+
+**Ghi chú, không trả về**
+- Phụ đề có thể lệch tới khoảng 0,2 giây ở các chỗ Minh Trọng đã nêu: video 1 (7,1 đến 9,0 giây; 20,9 đến 22,3 giây), video 2 (các nhịp "Một:" đến "Năm:", rõ nhất "Ba:" 14,9 đến 15,2 giây; 6,2 đến 7,0; 16,7 đến 18,4), video 3 ("Ba:" 18,8 đến 19,1 giây; 20,6 đến 21,7). Phòng không nghe được: anh nghe khi duyệt.
+- Giọng v4 đọc nhanh hơn nên chữ lớn đổi nhanh hơn bản trước: có chữ chỉ đứng khoảng 1,25 giây (ví dụ "3 · PHÁP LÝ", "5 KHOẢN CẦN TRỪ", "VÌ SAO CHỊU BÁN?"). Chữ ngắn nên vẫn đọc kịp. Anh xem trên điện thoại thấy nhanh quá thì báo.
+- Phụ đề có 2 chỗ tách đôi một từ ghép qua hai cụm: "để | ý" (video 1, khoảng 34,5 giây), "pháp | lý" (video 3, khoảng 38 giây). Nhẹ, không cần dựng lại. Lần dựng sau nên giữ từ ghép trong cùng một cụm.
+
+### Cần anh xác nhận khi duyệt
+1. **Giọng video 1 anh chưa nghe riêng** (anh đã nghe file giọng video 2 và 3). Cùng giọng, cùng cài đặt, nhưng anh nghe lại video 1 một lượt.
+2. Nghe các chỗ phụ đề có thể lệch nêu trên. Lệch rõ thì báo, Minh Trọng chỉnh mốc, không phải làm lại giọng.
+3. Lúc đăng: bật nhãn nội dung AI trên TikTok, ô khai báo AI trên Facebook, YouTube.

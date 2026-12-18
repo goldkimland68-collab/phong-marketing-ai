@@ -10,7 +10,7 @@
 - 17/12/2026: Giọng Adam (ElevenLabs) là giọng tiếng Anh, đọc tiếng Việt dễ lơ lớ. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không để chuyển sang giọng tiếng Việt.
 
 ## Mẫu hay (làm theo)
-(Chưa có.)
+- 18/12/2026: Giọng Adam v4 (đúng cài đặt Xưởng Video Goldkim, tốc độ 1,25) anh nghe ổn ("oke đó"), dùng làm giọng mặc định. Không dùng Adam đời cũ (model "elevenlabs"), đọc tiếng Việt ra tiếng nước ngoài.
 
 ## Mẫu dở (tránh)
 - L05 (18/12/2026): dựng 3 video trên giọng Adam: Adam là giọng tiếng Anh, đọc lời tiếng Việt ra như tiếng nước ngoài, anh bác cả 3. **Không gọi Adam bằng model "elevenlabs" đời cũ**; anh muốn đúng Adam v4 như Xưởng Video Goldkim. Máy không nghe được: thấy độ dài giọng lệch nhiều so với số chữ (video 3: 161 chữ chỉ 42 giây) là dấu hiệu giọng đọc sai, phải báo Sếp trước khi dựng.
