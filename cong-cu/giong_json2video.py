@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Tạo giọng đọc bằng tài khoản JSON2Video của anh (mặc định giọng "Adam" của ElevenLabs), ra file mp3.
+"""Tạo giọng đọc bằng tài khoản JSON2Video của anh, ra file mp3.
+
+Mặc định giọng tiếng Việt nam vi-VN-NamMinhNeural (Azure, không tốn thêm lượt giọng).
+Giọng nữ: --giong vi-VN-HoaiMyNeural. KHÔNG dùng Adam (ElevenLabs) cho lời tiếng Việt:
+Adam là giọng tiếng Anh, anh nghe ra như tiếng nước ngoài (18/12).
 
 JSON2Video chỉ trả về video, nên công cụ dựng một video nền đen chỉ có giọng đọc,
 tải về rồi tách lấy tiếng thành mp3. Phần hình do Minh Trọng dựng sau.
@@ -11,7 +15,7 @@ Ví dụ:
 
 Khóa: mạng của môi trường tự gắn khóa JSON2Video vào yêu cầu (ô bảo mật, header x-api-key).
 Mỗi lần tạo giọng tốn lượt (credit) của tài khoản JSON2Video. Không chạy thử thừa.
-Đổi giọng: --giong "Tên giọng"; đổi nhà giọng: --model (elevenlabs, elevenlabs-flash-v2-5, azure).
+Đổi giọng: --giong "Tên giọng"; đổi nhà giọng: --model (azure, elevenlabs).
 """
 import argparse
 import os
@@ -85,8 +89,8 @@ def main():
     p.add_argument("van_ban", nargs="?", help="Lời đọc (hoặc dùng --file)")
     p.add_argument("--file", help="File .txt chỉ chứa lời đọc")
     p.add_argument("--ra", help="File mp3 ra")
-    p.add_argument("--giong", default="Adam")
-    p.add_argument("--model", default="elevenlabs")
+    p.add_argument("--giong", default="vi-VN-NamMinhNeural")
+    p.add_argument("--model", default="azure")
     p.add_argument("--kiem-tra", action="store_true", help="Chỉ kiểm tra khóa, không tạo giọng")
     a = p.parse_args()
     try:

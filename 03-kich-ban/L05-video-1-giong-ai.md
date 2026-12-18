@@ -1,8 +1,8 @@
-Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: anh chọn giọng Adam qua JSON2Video, đang tạo giọng (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
+Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: đổi sang giọng tiếng Việt Nam Minh, chờ anh nghe (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
 
 # Video 1 (giọng AI) · Căn rẻ hơn thị trường? 3 bước kiểm tra trước khi tin giá rao
 
-- Gốc: `03-kich-ban/2026-tuan-51-video-1.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Adam (ElevenLabs) qua tài khoản JSON2Video của anh, video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
+- Gốc: `03-kich-ban/2026-tuan-51-video-1.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua tài khoản JSON2Video của anh (Adam bị anh bác vì đọc ra tiếng nước ngoài), video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
 - Mảng: Căn giá tốt tuần này. Người xem: người mua đang lướt tin rao, thấy một căn Ocean Park rẻ bất thường.
 - Lời đọc: **164 chữ** (đếm bằng máy, file `L05-video-1-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
 - Đăng: lịch cũ 18/12 20:00 đã dời vì chưa có video. Sếp chốt lịch mới.
@@ -63,7 +63,7 @@ Tổng: **164 chữ**.
 Không đổi: câu "cả trăm triệu" (câu giả định, anh chốt giữ 17/12); pháp lý nói mức chung; không có giá cụ thể nào.
 
 ### Ghi chú đọc giọng (cho Minh Trọng)
-- Giọng: Adam (ElevenLabs) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
+- Giọng: tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
 - Tên công ty viết "Gold Kim" (hai tiếng) để giọng đọc không đánh vần từng chữ cái. Phụ đề hiện **GOLDKIM**.
 - Từ khóa viết thường trong ngoặc kép ("giá") để giọng đọc không đánh vần chữ hoa. Phụ đề hiện **GIÁ**.
 - Nghe lại "Ocean Park", "Gold Kim", "sổ hồng", "công chứng viên". Đọc sai thì báo Ngọc Anh sửa lời, không tự sửa.

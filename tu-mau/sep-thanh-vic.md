@@ -6,7 +6,8 @@
 - 17/12/2026: Anh muốn rõ việc, có đầu vào đầu ra, được ra lệnh, giao nhiệm vụ, nhận báo cáo, nắm từng bước, kết quả rõ theo từng gạch đầu dòng anh đề ra.
 - 17/12/2026: Không tốn công, token vào phần trình diễn không ra khách (bỏ phòng 3D).
 - 18/12/2026: Chốt quy trình cho mượt rồi mới chạy thử. Không có chuyện "ấn một nút là có kết quả": việc làm ra phải tập trung, có nguyên liệu thật, như người làm nghề thật.
-- 18/12/2026: Video kênh khi anh chưa quay dùng giọng Adam qua JSON2Video (anh chọn). Giọng nhân bản của anh trên Vbee là lựa chọn khác, anh tự tạo file; phòng không tự tạo giọng anh. Luôn ghi "Giọng đọc AI".
+- 18/12/2026: Video kênh khi anh chưa quay dùng giọng tiếng Việt Nam Minh qua JSON2Video (anh chọn). Giọng nhân bản của anh trên Vbee là lựa chọn khác, anh tự tạo file; phòng không tự tạo giọng anh. Luôn ghi "Giọng đọc AI".
+- 18/12/2026: Phòng **không nghe được tiếng**. Giọng mới nào cũng phải gửi anh nghe một câu và hỏi rõ "có đúng tiếng Việt, nghe ổn không" trước khi dựng. L05 đã dựng cả 3 video trên giọng Adam đọc ra tiếng nước ngoài, phải làm lại. Dấu hiệu nhận ra: độ dài giọng lệch nhiều so với số chữ.
 - 18/12/2026: Anh cho phép: việc xong thì tự đưa vào bản chính (main), không hỏi lại; báo anh một dòng.
 - 18/12/2026: Anh **cần phòng 3D** để hình dung phòng và giao việc tới từng người (link https://claude.ai/artifact/9EN1Uy1xi98czHZ96rQehP). Giữ nó **dùng được**: bấm vào người thấy kỹ năng, câu giao việc mẫu, nút chép lệnh, chỗ dạy (tủ mẫu). Khi đổi người, kỹ năng, quy trình thì cập nhật phòng 3D cho khớp. Không thêm hiệu ứng cho vui. Mô phỏng đứng yên khi mở và ghi rõ không phải việc thật; tiến độ thật báo qua phiếu kết quả, trang tuần, Telegram. Trước khi làm thứ gì không ra khách, nói rõ tác dụng thật của nó.
 

@@ -1,8 +1,8 @@
-Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: anh chọn giọng Adam qua JSON2Video, đang tạo giọng (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
+Lệnh: L05 · Người làm: Ngọc Anh · Ngày: 18/12/2026 · Trạng thái: đổi sang giọng tiếng Việt Nam Minh, chờ anh nghe (Hana soát 18/12, phiếu `05-da-duyet/L05-kiem-duyet.md`)
 
 # Video 2 (giọng AI) · Mua căn cho thuê: 5 khoản nhiều người quên trừ khi tính dòng tiền
 
-- Gốc: `03-kich-ban/2026-tuan-51-video-2.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI Adam (ElevenLabs) qua tài khoản JSON2Video của anh, video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
+- Gốc: `03-kich-ban/2026-tuan-51-video-2.md` (đã qua kiểm duyệt 2 lượt, anh chốt nội dung 17/12). Bản này chuyển sang **giọng AI tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua tài khoản JSON2Video của anh (Adam bị anh bác vì đọc ra tiếng nước ngoài), video chữ động, không có mặt anh** (anh quyết 18/12). Bản xưng "tôi" cho giọng nhân bản của anh để riêng ở file `-giong-anh` cùng số.
 - Mảng: Đầu tư cho thuê. Người xem: người đang tính mua căn để cho thuê, nhìn tiền thuê mỗi tháng là thấy lãi.
 - Lời đọc: **159 chữ** (đếm bằng máy, file `L05-video-2-giong-ai.txt`). Ước tính 50 đến 60 giây, Minh Trọng đo thật sau khi đọc giọng.
 - Đăng: dự kiến Thứ Hai 21/12/2026, 20:00 theo kế hoạch kênh. Sếp chốt lại khi có video.
@@ -65,7 +65,7 @@ Tổng: **159 chữ**.
 Không đổi: câu thuế "nếu thuộc diện phải nộp" (anh chốt 17/12); lãi vay "nếu anh chị vay để mua"; không nêu mức phí, mức thuế, ngưỡng thuế, tỷ suất nào; không nhắc Ocean Park (số ví dụ không bị hiểu là giá thuê ở dự án).
 
 ### Ghi chú đọc giọng (cho Minh Trọng)
-- Giọng: Adam (ElevenLabs) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
+- Giọng: tiếng Việt Nam Minh (vi-VN-NamMinhNeural) qua JSON2Video, công cụ `cong-cu/giong_json2video.py`. Lời đọc này không xưng "tôi", chỉ dùng cho giọng không phải của anh.
 - "Gold Kim" viết hai tiếng để giọng đọc không đánh vần. Phụ đề hiện **GOLDKIM**.
 - Từ khóa viết thường ("thuê") để không bị đánh vần. Phụ đề hiện **THUÊ**.
 - Nghe lại "bảy triệu", "thuộc diện", "điều hòa". Đọc sai thì báo Ngọc Anh sửa lời.
