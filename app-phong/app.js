@@ -389,12 +389,12 @@ function md(src){
 const giay=ms=>{const s=Math.max(0,Math.round(ms/1000));return s<60?s+' giây':Math.floor(s/60)+' phút '+pad(s%60)}
 function dangLam(pid){
  if(pid==='sep-thanh-vic'){
-  if(S.sep)return {ma:'',viec:'Đang đọc lệnh của anh, chia việc',text:S.sep.text?'':'',bd:S.sep.bd,sep:1};
-  for(const [ma,r] of S.run)if(r.phieu)return {ma,viec:'Đang viết phiếu kết quả',text:r.text,bd:r.bd};
+  if(S.sep)return {ma:'',viec:'Đang đọc lệnh của anh, chia việc',text:S.sep.text?'':'',bd:S.sep.bd,sep:1,kn:'sep-dat-hang'};
+  for(const [ma,r] of S.run)if(r.phieu)return {ma,viec:'Đang viết phiếu kết quả',text:r.text,bd:r.bd,kn:'sep-dat-hang'};
  }
  for(const [ma,r] of S.run){
   if(r.bid==null)continue;const L=S.lenh.get(ma);if(!L)continue;const b=L.buoc.find(x=>x.id===r.bid);
-  if(b&&b.nguoi===pid)return {ma,viec:tenKN(b.kn)+(b.vietlai?' (viết lại)':''),text:r.text,bd:r.bd};
+  if(b&&b.nguoi===pid)return {ma,viec:tenKN(b.kn)+(b.vietlai?' (viết lại)':''),text:r.text,bd:r.bd,kn:b.kn};
  }
  return null;
 }
@@ -413,6 +413,7 @@ function veDesks(){
  const dang=[...S.run.keys()].length+(S.sep?1:0);
  $('stat').innerHTML='<button type="button" data-loc="dang" data-cuon="1"><b>'+dang+'</b> đang làm</button><button type="button" class="'+(c.length?'hot':'')+'" data-act="banAnh"><b>'+c.length+'</b> chờ anh</button>';
  if(P3.p)P3.p.capNhat();
+ veKN();
 }
 function stepDots(L){return '<span class="steps">'+L.buoc.map(b=>'<i style="--c:'+ai(b.nguoi).mau+'" class="'+(b.tt==='xong'?'x':b.tt==='dang'&&S.run.has(L.ma)?'d':'')+((b.kieu==='anh'||b.kieu==='may')&&b.tt==='cho'&&L.buoc.find(x=>x.tt==='cho')===b?' g':'')+'" title="'+esc(ai(b.nguoi).ten)+'"></i>').join('')+'</span>'}
 function veList(){
@@ -557,6 +558,7 @@ document.addEventListener('click',async e=>{
  const lay=k=>{const t=$(k);const v=t?t.value.trim():'';return v};
  const xoa=k=>{delete S.draft[k];const t=$(k);if(t)t.value=''};
  if(a==='nguoi')moPane({k:'nguoi',id});
+ else if(a==='kn'){S.chonKN[id]=el.dataset.kn;moPane({k:'nguoi',id})}
  else if(a==='xem'){try{localStorage.setItem('pm-view',el.dataset.v)}catch(err){}veXem()}
  else if(a==='xoay'){if(P3.p)P3.p.xoay(+el.dataset.g)}
  else if(a==='goc'){if(P3.p)P3.p.gocDau()}
@@ -610,18 +612,28 @@ $('msg').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKe
 /* ---------- Phòng 3D ---------- */
 function bay3d(a,b){if(P3.p&&a&&b&&a!==b)P3.p.bay(a,b)}
 function gon(t){t=String(t||'').replace(/```[a-z]*/g,'').replace(/[#*_`>|]/g,'').replace(/\s+/g,' ').trim();return t.length>150?'…'+t.slice(-150):t}
+function ttNguoi(pid){
+ const d=dangLam(pid);
+ if(d)return {busy:true,ma:d.ma,kn:d.kn,dong:(d.ma?d.ma+' · ':'')+d.viec,bd:d.bd,bdTxt:giay(Date.now()-d.bd),tail:d.text?gon(d.text):'Đang suy nghĩ…'};
+ for(const L of S.lenh.values()){
+  const t=ttOf(L);
+  if(t==='dang'&&!S.run.has(L.ma)){const b=L.buoc.find(x=>x.tt==='dang');if(b&&b.nguoi===pid)return {busy:true,ma:L.ma,kn:b.kn,dong:L.ma+' · '+tenKN(b.kn),tail:'Đang làm trên máy khác của anh.'}}
+  if(t==='cho_may'){const b=L.buoc.find(x=>x.tt==='cho');if(b&&b.nguoi===pid)return {cho:true,ma:L.ma,kn:b.kn,dong:L.ma+' · chờ phòng máy làm'}}
+ }
+ const n=soViec(pid);return {dong:'Rảnh'+(n?' · đã làm '+n+' việc':''),n};
+}
+/* Bảng nhân sự và kỹ năng, nằm ngay dưới phòng */
+function veKN(){
+ const h=NGUOI.map(p=>{
+  const t=ttNguoi(p.id);
+  const st=t.busy?'<span class="dot"></span>Đang làm '+esc(t.ma||'')+'':t.cho?'Chờ phòng máy '+esc(t.ma||''):'Rảnh'+(t.n?' · '+t.n+' việc':'');
+  return '<div class="nv'+(t.busy?' on':'')+'" style="--c:'+p.mau+'"><button type="button" class="t" data-act="nguoi" data-id="'+p.id+'"><span class="av">'+tat(p.ten)+'</span><span><b>'+esc(p.ten)+'</b><small>'+esc(p.vt)+'</small></span><span class="st">'+st+'</span></button><div class="ks">'+p.kn.map(k=>{const dung=(t.busy||t.cho)&&t.kn===k.id;return '<button type="button" class="'+(dung?'dung':'')+'" data-act="kn" data-id="'+p.id+'" data-kn="'+k.id+'" title="'+esc(k.mo)+'">'+(dung?'● ':'')+esc(k.ten)+(MAY.has(k.id)?'<small> · phòng máy</small>':'')+'</button>'}).join('')+'</div></div>';
+ });
+ $('bangKN').innerHTML='<div class="h"><b>Nhân sự và kỹ năng</b><span>Kỹ năng đang dùng thì sáng màu. Bấm một kỹ năng để giao thẳng việc đó cho người đó; giao cho Sếp thì Sếp tự chia đúng người, đúng kỹ năng.</span></div><div class="g">'+h.join('')+'</div>';
+}
 const API3D={
  nguoi:NGUOI,
- trangThai(pid){
-  const d=dangLam(pid);
-  if(d)return {busy:true,dong:(d.ma?d.ma+' · ':'')+d.viec,bd:d.bd,bdTxt:giay(Date.now()-d.bd),tail:d.text?gon(d.text):'Đang suy nghĩ…'};
-  for(const L of S.lenh.values()){
-   const t=ttOf(L);
-   if(t==='dang'&&!S.run.has(L.ma)){const b=L.buoc.find(x=>x.tt==='dang');if(b&&b.nguoi===pid)return {busy:true,dong:L.ma+' · '+tenKN(b.kn),tail:'Đang làm trên máy khác của anh.'}}
-   if(t==='cho_may'){const b=L.buoc.find(x=>x.tt==='cho');if(b&&b.nguoi===pid)return {cho:true,dong:L.ma+' · chờ phòng máy làm'}}
-  }
-  const n=soViec(pid);return {dong:'Rảnh'+(n?' · đã làm '+n+' việc':'')};
- },
+ trangThai:ttNguoi,
  anh(){const c=choAnh();return {n:c.length,dong:c.length?'Chờ anh: '+c.slice(0,3).map(L=>L.ma).join(', ')+(c.length>3?'…':''):'Không có gì chờ anh'}},
  chon(id){if(id==='anh'){S.loc='cho';veList();$('lenhH').scrollIntoView({behavior:'smooth'})}else if(BY[id])moPane({k:'nguoi',id})}
 };

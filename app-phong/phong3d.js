@@ -103,14 +103,14 @@ gocQuay(-3.4,7.4);
 
 /* Nhãn chữ trên đầu */
 const NHAN={};
-function taoNhan(id,ten,mau,laAnh){
+function taoNhan(id,ten,vt,mau,laAnh){
  const d=document.createElement('button');d.type='button';d.className='n3'+(laAnh?' n3a':'');d.style.setProperty('--c',mau);
- d.innerHTML='<b>'+esc(ten)+'</b><span class="n3s"></span><span class="n3b"></span>';
+ d.innerHTML='<b>'+esc(ten)+(vt?'<small> · '+esc(vt)+'</small>':'')+'</b><span class="n3s"></span><span class="n3b"></span>';
  d.addEventListener('click',e=>{e.stopPropagation();api.chon(id)});
  lop.appendChild(d);NHAN[id]={d,s:d.querySelector('.n3s'),b:d.querySelector('.n3b')};
 }
-api.nguoi.forEach(p=>{if(BAN[p.id])taoNhan(p.id,p.ten,p.mau)});
-taoNhan('anh','Bàn của anh','#ff4a1c',true);
+api.nguoi.forEach(p=>{if(BAN[p.id])taoNhan(p.id,p.ten,p.vt,p.mau)});
+taoNhan('anh','Bàn của anh','','#ff4a1c',true);
 const nhanPhu=[['Tủ mẫu, sổ tay',new T.Vector3(.4,3.2,-9.5)],['Góc quay (tạm nghỉ)',new T.Vector3(-3.4,2.5,7.4)]].map(([t,v])=>{const d=document.createElement('span');d.className='n3p';d.textContent=t;lop.appendChild(d);return {d,v}});
 
 function capNhat(){

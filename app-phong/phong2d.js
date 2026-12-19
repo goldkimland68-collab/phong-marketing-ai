@@ -122,14 +122,14 @@ function ve(){
 }
 
 /* Nhãn */
-function taoNhan(id,ten,mau2,laAnh){
+function taoNhan(id,ten,vt,mau2,laAnh){
  const d=document.createElement('button');d.type='button';d.className='n3'+(laAnh?' n3a':'');d.style.setProperty('--c',mau2);
- d.innerHTML='<b>'+esc(ten)+'</b><span class="n3s"></span><span class="n3b"></span>';
+ d.innerHTML='<b>'+esc(ten)+(vt?'<small> · '+esc(vt)+'</small>':'')+'</b><span class="n3s"></span><span class="n3b"></span>';
  d.addEventListener('click',e=>{e.stopPropagation();api.chon(id)});
  lop.appendChild(d);NHAN[id]={d,s:d.querySelector('.n3s'),b:d.querySelector('.n3b')};
 }
-api.nguoi.forEach(p=>{if(BAN[p.id])taoNhan(p.id,p.ten,p.mau)});
-taoNhan('anh','Bàn của anh','#ff4a1c',true);
+api.nguoi.forEach(p=>{if(BAN[p.id])taoNhan(p.id,p.ten,p.vt,p.mau)});
+taoNhan('anh','Bàn của anh','','#ff4a1c',true);
 const phu=[['Tủ mẫu, sổ tay',.4,3.1,-9.5],['Góc quay (tạm nghỉ)',-3.4,2.3,7.4]].map(([t,x,y,z])=>{const d=document.createElement('span');d.className='n3p';d.textContent=t;lop.appendChild(d);return {d,x,y,z}});
 function dat(d,p,dw){const m=dw/2+6;const x=Math.max(m,Math.min(W-m,p[0]));d.style.transform='translate(-50%,-100%) translate('+x.toFixed(1)+'px,'+p[1].toFixed(1)+'px)'}
 function datNhan(){
