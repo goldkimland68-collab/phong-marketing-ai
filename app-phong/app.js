@@ -47,6 +47,7 @@ const NGUOI=[
   {id:'dau-tay-tin-tra-loi',ten:'Tin trả lời',mo:'Soạn tin Zalo, Messenger, lịch hẹn xem nhà. Anh tự gửi.',vd:'Khách hỏi căn 2 phòng ngủ còn không, giá bao nhiêu, trả lời sao?'}]}
 ];
 const BY={};NGUOI.forEach(p=>BY[p.id]=p);
+const P3={p:null,dang:false,loi:false};
 const KN={};NGUOI.forEach(p=>p.kn.forEach(k=>{KN[k.id]=Object.assign({nguoi:p.id},k)}));
 const ANH={id:'anh',ten:'Anh',vt:'Tổng giám đốc',mau:'#ff4a1c'};
 const ai=id=>id==='anh'?ANH:(BY[id]||{id,ten:id,vt:'',mau:'#777'});
@@ -224,8 +225,9 @@ async function chay(ma){
   for(let vong=0;vong<40;vong++){
    const b=L.buoc.find(x=>x.tt==='cho');
    if(!b){await vietPhieu(L,r);break}
-   if(b.kieu==='anh'){if(b.tra_loi){b.tt='xong';continue}L.tt='cho_anh';await luu(L);break}
-   if(b.kieu==='may'){L.tt='cho_may';await luu(L);break}
+   if(b.kieu==='anh'){if(b.tra_loi){b.tt='xong';continue}L.tt='cho_anh';bay3d(truoc(L,b),'anh');await luu(L);break}
+   if(b.kieu==='may'){L.tt='cho_may';bay3d(truoc(L,b),b.nguoi);await luu(L);break}
+   bay3d(truoc(L,b),b.nguoi);
    b.tt='dang';b.bd=now();L.tt='dang';delete b.loi;
    r.ctl=new AbortController();r.bid=b.id;r.text='';r.bd=Date.now();r.phieu=false;
    await luu(L);
@@ -257,7 +259,9 @@ async function chay(ma){
   }
  }finally{S.run.delete(ma);ve()}
 }
+function truoc(L,b){let m=null;for(const x of L.buoc){if(x===b)break;if(x.tt==='xong')m=x}return m?m.nguoi:(L.loai==='GIAO THẲNG'?'anh':'sep-thanh-vic')}
 async function vietPhieu(L,r){
+ bay3d(truoc(L,null),'sep-thanh-vic');
  r.phieu=true;r.bid=null;r.text='';r.bd=Date.now();r.ctl=new AbortController();ve();
  try{
   const kq=await napKQ(L.ma);
@@ -267,7 +271,7 @@ async function vietPhieu(L,r){
   if(r.huy){L.tt='huy';await luu(L);return}
   L.phieu_kq='(Sếp chưa viết được phiếu: '+loiText(e)+') Thành phẩm vẫn ở dưới, anh xem và duyệt được.';
  }
- L.tt='cho_duyet';await luu(L);
+ L.tt='cho_duyet';bay3d('sep-thanh-vic','anh');await luu(L);
 }
 
 /* ---------- Giao việc ---------- */
@@ -296,7 +300,7 @@ async function giaoSep(text,imgs){
  if(!S.sample){baoLoi('App chưa gọi được nhân viên ở chỗ này. Anh mở app trong Claude (trình duyệt hoặc ứng dụng Claude).');return}
  if(S.db&&!S.daNap){baoLoi('Đang mở sổ lệnh, anh đợi vài giây rồi giao lại.');return false}
  const soAnh=imgs.length&&S.lim&&S.lim.images?Math.min(imgs.length,S.lim.images.maxCount||imgs.length):0;
- S.sep={text:'',bd:Date.now(),ctl:new AbortController(),loi:text};ve();
+ S.sep={text:'',bd:Date.now(),ctl:new AbortController(),loi:text};bay3d('anh','sep-thanh-vic');ve();
  let j;
  try{
   const opts={modelTier:'default',cache:false,signal:S.sep.ctl.signal,onText:({text})=>{if(S.sep){S.sep.text=text;hen()}}};
@@ -332,7 +336,7 @@ async function giaoThang(pid,kn,text,quaHana){
 }
 async function duyet(ma){
  const L=clone(S.lenh.get(ma));if(!L)return;
- L.tt='xong';(L.qd=L.qd||[]).push({luc:now(),nd:'Duyệt'});await luu(L);
+ L.tt='xong';(L.qd=L.qd||[]).push({luc:now(),nd:'Duyệt'});bay3d('anh','sep-thanh-vic');await luu(L);
 }
 async function sua(ma,note,ghiTuMau){
  const L=clone(S.lenh.get(ma));if(!L||S.run.has(ma))return;
@@ -407,7 +411,8 @@ function veDesks(){
  h.push('<button type="button" class="desk me" data-act="banAnh"><span class="who"><span class="av">A</span><span><b>Bàn của anh</b><small>Duyệt, chọn, bổ sung</small></span></span><span class="st">'+(c.length?'<span class="dot"></span>Chờ anh: '+c.length+' lệnh':'Không có gì chờ anh')+'</span><span class="tail">'+(c.length?esc(c.map(L=>L.ma+' '+(TT[ttOf(L)]||'')).join(' · ')):'Giao việc ở khung bên dưới.')+'</span></button>');
  $('desks').innerHTML=h.join('');
  const dang=[...S.run.keys()].length+(S.sep?1:0);
- $('stat').innerHTML='<span><b>'+dang+'</b> đang làm</span><span class="'+(c.length?'hot':'')+'"><b>'+c.length+'</b> chờ anh</span>';
+ $('stat').innerHTML='<button type="button" data-loc="dang" data-cuon="1"><b>'+dang+'</b> đang làm</button><button type="button" class="'+(c.length?'hot':'')+'" data-act="banAnh"><b>'+c.length+'</b> chờ anh</button>';
+ if(P3.p)P3.p.capNhat();
 }
 function stepDots(L){return '<span class="steps">'+L.buoc.map(b=>'<i style="--c:'+ai(b.nguoi).mau+'" class="'+(b.tt==='xong'?'x':b.tt==='dang'&&S.run.has(L.ma)?'d':'')+((b.kieu==='anh'||b.kieu==='may')&&b.tt==='cho'&&L.buoc.find(x=>x.tt==='cho')===b?' g':'')+'" title="'+esc(ai(b.nguoi).ten)+'"></i>').join('')+'</span>'}
 function veList(){
@@ -432,6 +437,7 @@ function veSep(){
 }
 function ve(){veDesks();veList();veSep();if(S.mo)vePane()}
 function liveTick(){
+ if(P3.p)P3.p.chu();
  NGUOI.forEach(p=>{const d=dangLam(p.id);const el=document.querySelector('[data-tail="'+p.id+'"]');if(d&&el)el.textContent=d.text?d.text.slice(-220):'Đang suy nghĩ…'});
  document.querySelectorAll('[data-live]').forEach(el=>{
   const [ma,bid]=el.dataset.live.split('|');const r=S.run.get(ma);if(!r)return;
@@ -546,11 +552,14 @@ document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.datas
 $('pane').addEventListener('click',e=>{if(e.target===$('pane'))dongPane()});
 document.addEventListener('click',async e=>{
  const el=e.target.closest('[data-act],[data-loc]');if(!el)return;
- if(el.dataset.loc){S.loc=el.dataset.loc;veList();return}
+ if(el.dataset.loc){S.loc=el.dataset.loc;veList();if(el.dataset.cuon)$('lenhH').scrollIntoView({behavior:'smooth'});return}
  const a=el.dataset.act,ma=el.dataset.ma,id=el.dataset.id;
  const lay=k=>{const t=$(k);const v=t?t.value.trim():'';return v};
  const xoa=k=>{delete S.draft[k];const t=$(k);if(t)t.value=''};
  if(a==='nguoi')moPane({k:'nguoi',id});
+ else if(a==='xem'){try{localStorage.setItem('pm-view',el.dataset.v)}catch(err){}veXem()}
+ else if(a==='xoay'){if(P3.p)P3.p.xoay(+el.dataset.g)}
+ else if(a==='goc'){if(P3.p)P3.p.gocDau()}
  else if(a==='banAnh'){S.loc='cho';veList();$('lenhH').scrollIntoView({behavior:'smooth'})}
  else if(a==='lenh')moPane({k:'lenh',ma});
  else if(a==='dong')dongPane();
@@ -598,8 +607,50 @@ $('gui').addEventListener('click',async()=>{
 });
 $('msg').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();$('gui').click()}});
 
+/* ---------- Phòng 3D ---------- */
+function bay3d(a,b){if(P3.p&&a&&b&&a!==b)P3.p.bay(a,b)}
+function gon(t){t=String(t||'').replace(/```[a-z]*/g,'').replace(/[#*_`>|]/g,'').replace(/\s+/g,' ').trim();return t.length>150?'…'+t.slice(-150):t}
+const API3D={
+ nguoi:NGUOI,
+ trangThai(pid){
+  const d=dangLam(pid);
+  if(d)return {busy:true,dong:(d.ma?d.ma+' · ':'')+d.viec,bd:d.bd,bdTxt:giay(Date.now()-d.bd),tail:d.text?gon(d.text):'Đang suy nghĩ…'};
+  for(const L of S.lenh.values()){
+   const t=ttOf(L);
+   if(t==='dang'&&!S.run.has(L.ma)){const b=L.buoc.find(x=>x.tt==='dang');if(b&&b.nguoi===pid)return {busy:true,dong:L.ma+' · '+tenKN(b.kn),tail:'Đang làm trên máy khác của anh.'}}
+   if(t==='cho_may'){const b=L.buoc.find(x=>x.tt==='cho');if(b&&b.nguoi===pid)return {cho:true,dong:L.ma+' · chờ phòng máy làm'}}
+  }
+  const n=soViec(pid);return {dong:'Rảnh'+(n?' · đã làm '+n+' việc':'')};
+ },
+ anh(){const c=choAnh();return {n:c.length,dong:c.length?'Chờ anh: '+c.slice(0,3).map(L=>L.ma).join(', ')+(c.length>3?'…':''):'Không có gì chờ anh'}},
+ chon(id){if(id==='anh'){S.loc='cho';veList();$('lenhH').scrollIntoView({behavior:'smooth'})}else if(BY[id])moPane({k:'nguoi',id})}
+};
+function napJS(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error('Không tải được '+src));document.head.appendChild(s)})}
+async function bat3d(){
+ if(P3.p||P3.dang||P3.loi)return;P3.dang=true;
+ try{
+  if(!window.THREE)await napJS('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');
+  if(!window.THREE.OrbitControls)await napJS('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js');
+  if(!window.Phong3D)await napJS('phong3d.js');
+  const ch=$('san3dCh');
+  P3.p=window.Phong3D($('san3d'),API3D);
+  if(P3.p&&ch)ch.remove();
+ }catch(e){console.warn(e)}
+ P3.dang=false;
+ if(!P3.p)P3.loi=true;
+ veXem();
+}
+function veXem(){
+ let v='3d';try{v=localStorage.getItem('pm-view')||'3d'}catch(e){}
+ if(P3.loi)v='ds';
+ $('xem').hidden=P3.loi;
+ document.querySelectorAll('[data-act=xem]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));
+ $('san3d').hidden=v!=='3d';$('desks').hidden=v==='3d';
+ if(v==='3d'){if(P3.p)P3.p.capNhat();else bat3d()}
+}
+
 /* ---------- Khởi động ---------- */
-ve();
+ve();veXem();
 cu('sample').then(async s=>{
  S.sample=s;
  if(!s){baoLoi('Chỗ này chưa gọi được nhân viên. Anh mở app trong Claude (trình duyệt hoặc ứng dụng Claude).');return}

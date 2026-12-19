@@ -33,7 +33,39 @@ h1,h2,h3{line-height:1.1;margin:0}
 .top h1{font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.01em}
 .top p{margin:6px 0 0;color:#c9c9c4;font-size:15px}
 .stat{display:flex;gap:8px;flex-wrap:wrap}
-.stat span{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #3a3a37;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;color:#fff}
+.stat span,.stat button{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #3a3a37;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;color:#fff;background:transparent;min-height:36px}
+.topr{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.xem{display:inline-flex;border:1.5px solid #3a3a37;border-radius:999px;padding:2px}
+.xem button{min-height:32px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#fff;font-size:14px}
+.xem button[aria-pressed=true]{background:#fff;color:#141414}
+/* Phòng 3D */
+.san3d{position:relative;height:min(66vh,640px);min-height:380px;border-radius:16px;overflow:hidden;background:#1d1d1b;user-select:none;-webkit-user-select:none}
+.san3d canvas{display:block}
+.san3d-ch{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:#c9c9c4;font-size:15px}
+.dk3d{position:absolute;right:10px;bottom:10px;display:flex;gap:6px;z-index:2}
+.dk3d button{min-height:38px;padding:0 12px;border-radius:999px;border:0;background:rgba(20,20,20,.72);color:#fff;font-size:14px;backdrop-filter:blur(4px)}
+.dk3d button:first-child,.dk3d button:last-child{font-size:18px;width:42px;padding:0}
+.nhan3d{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.n3{position:absolute;left:0;top:0;pointer-events:auto;min-height:0;padding:5px 10px 6px;border-radius:10px;border:0;border-left:4px solid var(--c);background:rgba(255,255,255,.95);color:#141414;text-align:left;width:max-content;max-width:220px;box-shadow:0 2px 12px rgba(0,0,0,.3);font-weight:400;line-height:1.25;will-change:transform}
+.n3:hover{background:#fff}
+.n3 b{display:block;font-size:13.5px;font-weight:700}
+.n3s{display:block;font-size:12px;color:#5c5c58;margin-top:1px}
+.n3s i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-right:5px;vertical-align:1px;animation:nhay 1s ease-in-out infinite}
+.n3.on{outline:2px solid var(--c);outline-offset:0}
+.n3.on .n3s{color:var(--c);font-weight:600}
+.n3.wait .n3s{color:#9a5b00;font-weight:600}
+.n3b{display:none;font-size:12px;line-height:1.4;color:#2d2d2a;margin-top:4px;max-width:220px;overflow:hidden;overflow-wrap:anywhere;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.n3.on .n3b:not(:empty){display:-webkit-box}
+.n3a{background:var(--acc);color:#fff;border-left-color:#fff}
+.n3a:hover{background:#ff5f36}
+.n3a .n3s{color:#fff}
+.n3a.on{animation:goi 1.6s ease-in-out infinite;outline-color:#fff}
+.n3a.on .n3s{color:#fff}
+.n3p{position:absolute;left:0;top:0;font-size:11.5px;color:#e4e4df;background:rgba(0,0,0,.5);padding:2px 9px;border-radius:999px;white-space:nowrap}
+@keyframes nhay{50%{opacity:.25}}
+@keyframes goi{50%{box-shadow:0 0 0 6px rgba(255,74,28,.35),0 2px 12px rgba(0,0,0,.3)}}
+@media(max-width:820px){.san3d{height:58vh;min-height:340px;border-radius:12px}.n3{max-width:150px;padding:4px 8px 5px}.n3 b{font-size:12.5px}.n3s{font-size:11px}.n3b{font-size:11px;max-width:150px;-webkit-line-clamp:2}.n3p{display:none}}
+@media(prefers-reduced-motion:reduce){.n3s i,.n3a.on{animation:none}}
 .stat b{font-size:17px}
 .stat .hot{background:var(--acc);border-color:var(--acc)}
 .desks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -147,8 +179,9 @@ label.file input{position:absolute;opacity:0;width:1px;height:1px}
 <div class="wrap">
 <div class="top">
 <div><h1>Phòng Marketing</h1><p>GOLDKIM · 7 người làm theo lệnh của anh. Bấm vào một người để giao việc, xem họ đang làm gì.</p></div>
-<div class="stat" id="stat"></div>
+<div class="topr"><div class="stat" id="stat"></div><div class="xem" id="xem" role="group" aria-label="Cách xem phòng"><button type="button" data-act="xem" data-v="3d" aria-pressed="true">3D</button><button type="button" data-act="xem" data-v="ds" aria-pressed="false">Danh sách</button></div></div>
 </div>
+<div class="san3d" id="san3d" hidden><p class="san3d-ch" id="san3dCh">Đang dựng phòng 3D…</p><div class="dk3d"><button type="button" data-act="xoay" data-g="-45" aria-label="Xoay phòng sang trái">↺</button><button type="button" data-act="goc" aria-label="Về góc nhìn ban đầu">Góc chính</button><button type="button" data-act="xoay" data-g="45" aria-label="Xoay phòng sang phải">↻</button></div></div>
 <div class="desks" id="desks"></div>
 </div>
 </section>
