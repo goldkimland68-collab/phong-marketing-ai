@@ -219,7 +219,7 @@ async function chay(ma){
  if(S.run.has(ma)||!S.sample)return;
  const L0=S.lenh.get(ma);if(!L0)return;
  const L=clone(L0);
- const r={ctl:null,bid:null,text:'',bd:0,huy:false};S.run.set(ma,r);L.tb=S.tb;
+ const r={ctl:null,bid:null,text:'',bd:0,huy:false};S.run.set(ma,r);L.tb=S.tb;giuMan(true);
  L.buoc.forEach(b=>{if(b.tt==='dang'||b.tt==='loi')b.tt='cho'});
  try{
   for(let vong=0;vong<40;vong++){
@@ -257,7 +257,7 @@ async function chay(ma){
    r.ctl=null;r.bid=null;r.text='';
    await luu(L);
   }
- }finally{S.run.delete(ma);ve()}
+ }finally{S.run.delete(ma);if(!S.run.size&&!S.sep)giuMan(false);ve()}
 }
 function truoc(L,b){let m=null;for(const x of L.buoc){if(x===b)break;if(x.tt==='xong')m=x}return m?m.nguoi:(L.loai==='GIAO THẲNG'?'anh':'sep-thanh-vic')}
 async function vietPhieu(L,r){
@@ -300,14 +300,14 @@ async function giaoSep(text,imgs){
  if(!S.sample){baoLoi('App chưa gọi được nhân viên ở chỗ này. Anh mở app trong Claude (trình duyệt hoặc ứng dụng Claude).');return}
  if(S.db&&!S.daNap){baoLoi('Đang mở sổ lệnh, anh đợi vài giây rồi giao lại.');return false}
  const soAnh=imgs.length&&S.lim&&S.lim.images?Math.min(imgs.length,S.lim.images.maxCount||imgs.length):0;
- S.sep={text:'',bd:Date.now(),ctl:new AbortController(),loi:text};bay3d('anh','sep-thanh-vic');ve();
+ S.sep={text:'',bd:Date.now(),ctl:new AbortController(),loi:text};giuMan(true);bay3d('anh','sep-thanh-vic');ve();
  let j;
  try{
   const opts={modelTier:'default',cache:false,signal:S.sep.ctl.signal,onText:({text})=>{if(S.sep){S.sep.text=text;hen()}}};
   if(soAnh)opts.images=imgs.slice(0,soAnh);
   j=await S.sample.json(promptSep(text,soAnh),opts);
- }catch(e){S.sep=null;ve();if(e&&e.code!=='cancelled')baoLoi(loiText(e));return false}
- S.sep=null;
+ }catch(e){S.sep=null;if(!S.run.size)giuMan(false);ve();if(e&&e.code!=='cancelled')baoLoi(loiText(e));return false}
+ S.sep=null;setTimeout(()=>{if(!S.run.size&&!S.sep)giuMan(false)},1500);
  if(!j||typeof j!=='object'){baoLoi('Sếp chưa hiểu lệnh. Anh nhắn lại rõ hơn.');ve();return false}
  const loai=String(j.loai||'').toUpperCase();
  const traLoi=String(j.tra_loi||'').trim();
@@ -675,8 +675,10 @@ async function bat3d(kieu){
 }
 /* Ghi lại máy anh vẽ được kiểu nào, để phòng biết mà sửa (chỉ anh đọc được) */
 function baoMay(){
- if(!S.db||baoMay.da)return;baoMay.da=1;
- try{ghi('may/'+S.tb,{luc:now(),kieu:P3.kieu||'danh-sach',lydo:P3.lydo||'',webgl:coWebGL(),man:innerWidth+'x'+innerHeight,ua:String(navigator.userAgent||'').slice(0,240)})}catch(e){}
+ if(!S.db)return;
+ const d={kieu:P3.kieu||(P3.dang?'dang-dung':'danh-sach'),lydo:P3.lydo||'',webgl:coWebGL(),nhanVien:S.daCu?(S.sample?'duoc':'khong'):'dang-thu',anh:!!(S.lim&&S.lim.images),giuMan:!!navigator.wakeLock,man:innerWidth+'x'+innerHeight,ua:String(navigator.userAgent||'').slice(0,240)};
+ const k=JSON.stringify(d);if(k===baoMay.k)return;baoMay.k=k;
+ try{ghi('may/'+S.tb,Object.assign({luc:now()},d))}catch(e){}
 }
 function veXem(){
  let v='3d';try{v=localStorage.getItem('pm-view')||'3d'}catch(e){}
@@ -690,6 +692,16 @@ function veXem(){
  if(!P3.p||(muon==='phang'&&P3.kieu!=='phang')||(muon==='3d'&&P3.kieu==='phang'&&!P3.hong3d)){bat3d(muon);return}
  P3.p.capNhat();
 }
+
+/* ---------- Giữ màn hình sáng khi phòng đang làm (điện thoại cho phép thì mới được) ---------- */
+let wl=null;
+async function giuMan(on){
+ try{
+  if(on){if(!wl&&navigator.wakeLock&&document.visibilityState==='visible'){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}}
+  else if(wl){const w=wl;wl=null;await w.release()}
+ }catch(e){wl=null}
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&(S.run.size||S.sep))giuMan(true)});
 
 /* ---------- Thẻ giải thích khi rê chuột vào tên, kỹ năng ---------- */
 const tip=document.createElement('div');tip.className='tip';tip.hidden=true;tip.setAttribute('role','tooltip');document.body.appendChild(tip);
@@ -724,8 +736,9 @@ addEventListener('scroll',()=>{if(tipEl&&!tip.hidden)datTip(tipEl)},{passive:tru
 ve();veXem();
 cu('sample').then(async s=>{
  S.sample=s;
- if(!s){baoLoi('Chỗ này chưa gọi được nhân viên. Anh mở app trong Claude (trình duyệt hoặc ứng dụng Claude).');return}
+ if(!s){S.daCu=1;baoMay();baoLoi('Chỗ này chưa gọi được nhân viên. Anh mở app trong Claude (trình duyệt hoặc ứng dụng Claude).');return}
  try{S.lim=await s.limits()}catch(e){S.lim=null}
+ S.daCu=1;baoMay();
  if(S.lim&&S.lim.images){$('anhL').hidden=false;$('anh').accept=(S.lim.images.mediaTypes||['image/jpeg','image/png']).join(',')}
  ve();
 });
