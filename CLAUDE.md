@@ -173,6 +173,15 @@ Khách mới: <số nóng> nóng, <số ấm> ấm (mã khách trong 06-khach-ha
 
 Không gửi số điện thoại, tên khách qua Telegram. Chỉ số lượng và mã khách.
 
+## App Phòng Marketing (từ 19/12)
+
+Anh giao việc và xem phòng làm trong app: https://claude.ai/artifact/JMZnSCfh9fakKEB88C2uQJ (mã trang `8c8a6fa2-e3b6-4406-8602-5c2245781b8f`, chỉ anh xem). Mã nguồn ở `app-phong/`.
+- Trong app, Sếp chia bước, từng người làm bằng Claude trên tài khoản của anh theo đúng hồ sơ việc, giáo trình, tủ mẫu; Hana soát và trả về viết lại (tối đa 2 vòng); anh trả lời ở bước "anh chọn", rồi bấm Duyệt hoặc gửi yêu cầu sửa. App không đăng bài, không gửi tin cho khách, không tiêu tiền.
+- Lệnh trong app nối tiếp mã sổ lệnh (từ L07), lưu trong dữ liệu của app: `lenh/<mã>` (lời anh, phiếu đặt hàng, các bước, trạng thái), `kq/<mã>-<số bước>` (kết quả từng bước), `dan/<người>` (lời anh dặn ghi trong app).
+- **Phòng máy** (phiên Claude Code này): anh nhắn "Làm việc phòng máy Lxx" → đọc `lenh/Lxx` (db_get) và kết quả các bước (db_query `kq` với `ma == Lxx`), làm bước có `kieu: "may"` đang `tt: "cho"` bằng công cụ (giọng Adam, dựng video), gửi file cho anh trong chat, rồi ghi `kq/Lxx-<id bước>` (`ma, bid, nguoi, kn, text, nguon: [], luc`) và sửa `lenh/Lxx`: bước đó `tt: "xong"`, `xl` (giờ xong), lệnh `tt: "dang"`. Anh bấm "Chạy tiếp" trong app để phòng làm các bước sau. Ghi dữ liệu luôn kèm ifVersion vừa đọc.
+- **Đồng bộ kiến thức**: sửa giáo trình, tủ mẫu, hồ sơ công ty, giỏ hàng, sổ lệnh xong thì chạy `python3 cong-cu/dong_bo_app.py` rồi cập nhật các file `kien-thuc/` của app (giữ nguyên đường dẫn). Lời anh dặn trong app (`dan/`) thì chép vào `tu-mau/` của người đó, rồi đồng bộ lại.
+- Khi phiên làm việc chạy: chép tóm tắt các lệnh trong app (mã, tên, trạng thái, tên file nếu có) vào `so-lenh.md`. Không chép dữ liệu khách vào kho.
+
 ## Trang tuần cho anh xem
 
 Anh hay xem trên laptop cũ (Windows 7) và điện thoại, nơi GitHub có lúc lỗi. Sau mỗi lệnh lớn:
