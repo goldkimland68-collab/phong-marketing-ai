@@ -405,10 +405,10 @@ function veDesks(){
   const d=dangLam(p.id);
   const st=d?'<span class="dot"></span>'+(d.ma?esc(d.ma)+' · ':'')+esc(d.viec)+' · <span data-bd="'+d.bd+'">'+giay(Date.now()-d.bd)+'</span>':'Rảnh'+(soViec(p.id)?' · đã làm '+soViec(p.id)+' việc':'');
   const tail=d?(d.text?d.text.slice(-220):'Đang suy nghĩ…'):p.cv;
-  return '<button type="button" class="desk'+(d?' busy':'')+'" style="--c:'+p.mau+'" data-act="nguoi" data-id="'+p.id+'"><span class="who"><span class="av">'+tat(p.ten)+'</span><span><b>'+esc(p.ten)+'</b><small>'+esc(p.vt)+'</small></span></span><span class="st">'+st+'</span><span class="tail" data-tail="'+p.id+'">'+esc(tail)+'</span></button>';
+  return '<button type="button" class="desk'+(d?' busy':'')+'" style="--c:'+p.mau+'" data-act="nguoi" data-id="'+p.id+'" data-tip="'+p.id+'"><span class="who"><span class="av">'+tat(p.ten)+'</span><span><b>'+esc(p.ten)+'</b><small>'+esc(p.vt)+'</small></span></span><span class="st">'+st+'</span><span class="tail" data-tail="'+p.id+'">'+esc(tail)+'</span></button>';
  });
  const c=choAnh();
- h.push('<button type="button" class="desk me" data-act="banAnh"><span class="who"><span class="av">A</span><span><b>Bàn của anh</b><small>Duyệt, chọn, bổ sung</small></span></span><span class="st">'+(c.length?'<span class="dot"></span>Chờ anh: '+c.length+' lệnh':'Không có gì chờ anh')+'</span><span class="tail">'+(c.length?esc(c.map(L=>L.ma+' '+(TT[ttOf(L)]||'')).join(' · ')):'Giao việc ở khung bên dưới.')+'</span></button>');
+ h.push('<button type="button" class="desk me" data-act="banAnh" data-tip="anh"><span class="who"><span class="av">A</span><span><b>Bàn của anh</b><small>Duyệt, chọn, bổ sung</small></span></span><span class="st">'+(c.length?'<span class="dot"></span>Chờ anh: '+c.length+' lệnh':'Không có gì chờ anh')+'</span><span class="tail">'+(c.length?esc(c.map(L=>L.ma+' '+(TT[ttOf(L)]||'')).join(' · ')):'Giao việc ở khung bên dưới.')+'</span></button>');
  $('desks').innerHTML=h.join('');
  const dang=[...S.run.keys()].length+(S.sep?1:0);
  $('stat').innerHTML='<button type="button" data-loc="dang" data-cuon="1"><b>'+dang+'</b> đang làm</button><button type="button" class="'+(c.length?'hot':'')+'" data-act="banAnh"><b>'+c.length+'</b> chờ anh</button>';
@@ -627,9 +627,9 @@ function veKN(){
  const h=NGUOI.map(p=>{
   const t=ttNguoi(p.id);
   const st=t.busy?'<span class="dot"></span>Đang làm '+esc(t.ma||'')+'':t.cho?'Chờ phòng máy '+esc(t.ma||''):'Rảnh'+(t.n?' · '+t.n+' việc':'');
-  return '<div class="nv'+(t.busy?' on':'')+'" style="--c:'+p.mau+'"><button type="button" class="t" data-act="nguoi" data-id="'+p.id+'"><span class="av">'+tat(p.ten)+'</span><span><b>'+esc(p.ten)+'</b><small>'+esc(p.vt)+'</small></span><span class="st">'+st+'</span></button><div class="ks">'+p.kn.map(k=>{const dung=(t.busy||t.cho)&&t.kn===k.id;return '<button type="button" class="'+(dung?'dung':'')+'" data-act="kn" data-id="'+p.id+'" data-kn="'+k.id+'" title="'+esc(k.mo)+'">'+(dung?'● ':'')+esc(k.ten)+(MAY.has(k.id)?'<small> · phòng máy</small>':'')+'</button>'}).join('')+'</div></div>';
+  return '<div class="nv'+(t.busy?' on':'')+'" style="--c:'+p.mau+'"><button type="button" class="t" data-act="nguoi" data-id="'+p.id+'" data-tip="'+p.id+'"><span class="av">'+tat(p.ten)+'</span><span><b>'+esc(p.ten)+'</b><small>'+esc(p.vt)+'</small></span><span class="st">'+st+'</span></button><p class="cv">'+esc(p.cv)+'</p><div class="ks">'+p.kn.map(k=>{const dung=(t.busy||t.cho)&&t.kn===k.id;return '<button type="button" class="'+(dung?'dung':'')+'" data-act="kn" data-id="'+p.id+'" data-kn="'+k.id+'" data-tip-kn="'+k.id+'">'+(dung?'● ':'')+esc(k.ten)+(MAY.has(k.id)?'<small> · phòng máy</small>':'')+'</button>'}).join('')+'</div></div>';
  });
- $('bangKN').innerHTML='<div class="h"><b>Nhân sự và kỹ năng</b><span>Kỹ năng đang dùng thì sáng màu. Bấm một kỹ năng để giao thẳng việc đó cho người đó; giao cho Sếp thì Sếp tự chia đúng người, đúng kỹ năng.</span></div><div class="g">'+h.join('')+'</div>';
+ $('bangKN').innerHTML='<div class="h"><b>Nhân sự và kỹ năng</b><span>Rê chuột vào tên hoặc kỹ năng để xem làm gì. Kỹ năng đang dùng thì sáng màu. Bấm một kỹ năng để giao thẳng việc đó cho người đó; giao cho Sếp thì Sếp tự chia đúng người, đúng kỹ năng.</span></div><div class="g">'+h.join('')+'</div>';
 }
 const API3D={
  nguoi:NGUOI,
@@ -690,6 +690,35 @@ function veXem(){
  if(!P3.p||(muon==='phang'&&P3.kieu!=='phang')||(muon==='3d'&&P3.kieu==='phang'&&!P3.hong3d)){bat3d(muon);return}
  P3.p.capNhat();
 }
+
+/* ---------- Thẻ giải thích khi rê chuột vào tên, kỹ năng ---------- */
+const tip=document.createElement('div');tip.className='tip';tip.hidden=true;tip.setAttribute('role','tooltip');document.body.appendChild(tip);
+let tipEl=null;
+function tipHTML(el){
+ const kn=el.dataset.tipKn,id=el.dataset.tip;
+ if(kn&&KN[kn]){const k=KN[kn],p=BY[k.nguoi];return {c:p.mau,h:'<b>'+esc(k.ten)+'</b><span> · '+esc(p.ten)+'</span><p>'+esc(k.mo)+'</p>'+(MAY.has(k.id)?'<p>Việc này cần phòng máy: anh nhắn em "Làm việc phòng máy" kèm mã lệnh.</p>':'')+'<p class="vd">Ví dụ anh giao: “'+esc(k.vd)+'”</p><small>Bấm để giao việc này cho '+esc(p.ten)+'</small>'}}
+ if(id==='anh')return {c:'#ff4a1c',h:'<b>Bàn của anh</b><p>Việc cần anh chọn góc, trả lời câu hỏi, duyệt hoặc yêu cầu sửa sẽ bay về bàn này. Số tờ giấy trên bàn là số lệnh đang chờ anh.</p><small>Bấm để xem các lệnh chờ anh</small>'};
+ const p=BY[id];if(!p)return null;
+ return {c:p.mau,h:'<b>'+esc(p.ten)+'</b><span> · '+esc(p.vt)+'</span><p>'+esc(p.cv)+'</p><p class="kh">Kỹ năng:</p><ul>'+p.kn.map(k=>'<li><b>'+esc(k.ten)+'</b>: '+esc(k.mo)+'</li>').join('')+'</ul><small>Bấm để giao việc cho '+esc(p.ten)+'</small>'};
+}
+function anTip(){tip.hidden=true;tipEl=null}
+function datTip(el){
+ const r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+ let y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+ const x=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2));
+ tip.style.left=x+'px';tip.style.top=Math.max(8,y)+'px';
+}
+document.addEventListener('pointerover',e=>{
+ if(e.pointerType&&e.pointerType!=='mouse')return;
+ const el=e.target.closest?e.target.closest('[data-tip],[data-tip-kn]'):null;
+ if(el===tipEl)return;
+ if(!el){anTip();return}
+ const t=tipHTML(el);if(!t){anTip();return}
+ tipEl=el;tip.innerHTML=t.h;tip.style.setProperty('--c',t.c);tip.hidden=false;datTip(el);
+});
+document.addEventListener('pointerout',e=>{if(!e.relatedTarget)anTip()});
+document.addEventListener('pointerdown',anTip,true);
+addEventListener('scroll',()=>{if(tipEl&&!tip.hidden)datTip(tipEl)},{passive:true});
 
 /* ---------- Khởi động ---------- */
 ve();veXem();

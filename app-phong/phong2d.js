@@ -125,7 +125,7 @@ function ve(){
 function taoNhan(id,ten,vt,mau2,laAnh){
  const d=document.createElement('button');d.type='button';d.className='n3'+(laAnh?' n3a':'');d.style.setProperty('--c',mau2);
  d.innerHTML='<b>'+esc(ten)+(vt?'<small> · '+esc(vt)+'</small>':'')+'</b><span class="n3s"></span><span class="n3b"></span>';
- d.addEventListener('click',e=>{e.stopPropagation();api.chon(id)});
+ d.dataset.tip=id;d.addEventListener('click',e=>{e.stopPropagation();api.chon(id)});
  lop.appendChild(d);NHAN[id]={d,s:d.querySelector('.n3s'),b:d.querySelector('.n3b')};
 }
 api.nguoi.forEach(p=>{if(BAN[p.id])taoNhan(p.id,p.ten,p.vt,p.mau)});

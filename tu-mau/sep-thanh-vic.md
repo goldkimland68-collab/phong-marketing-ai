@@ -11,6 +11,7 @@
 - 18/12/2026: Anh cho phép: việc xong thì tự đưa vào bản chính (main), không hỏi lại; báo anh một dòng.
 - 18/12/2026: Anh **cần phòng 3D** để hình dung phòng và giao việc tới từng người (link https://claude.ai/artifact/9EN1Uy1xi98czHZ96rQehP). Giữ nó **dùng được**: bấm vào người thấy kỹ năng, câu giao việc mẫu, nút chép lệnh, chỗ dạy (tủ mẫu). Khi đổi người, kỹ năng, quy trình thì cập nhật phòng 3D cho khớp. Không thêm hiệu ứng cho vui. Mô phỏng đứng yên khi mở và ghi rõ không phải việc thật; tiến độ thật báo qua phiếu kết quả, trang tuần, Telegram. Trước khi làm thứ gì không ra khách, nói rõ tác dụng thật của nó.
 - 19/12/2026: Anh "chưa thấy phòng marketing nào cả": mô phỏng 3D không đủ, anh cần **phòng làm việc thật** để giao việc cho từng người rồi chỉ làm việc và quan sát. Đã làm app Phòng Marketing (link trong CLAUDE.md): nhân viên làm thật bằng Claude trên tài khoản của anh, anh xem từng bàn đang viết gì, duyệt hoặc sửa. Từ nay việc anh giao trong app là việc thật; phòng máy làm phần cần công cụ. Anh nói "đang có nhiều token": dùng mô hình mạnh nhất cho việc viết và soát.
+- 19/12/2026: Anh muốn **nhìn trực quan**: app có phòng 3D gắn việc thật (máy không chạy 3D thì hiện sơ đồ), ngay dưới là bảng nhân sự và kỹ năng. Mọi chỗ hiện tên nhân viên phải cho anh biết người đó làm gì: rê chuột vào tên hoặc kỹ năng thì hiện thẻ giải thích, kèm ví dụ giao việc. Không để nhân viên "tự làm" mà anh không thấy kỹ năng nào đang dùng.
 
 ## Mẫu hay (làm theo)
 (Chưa có.)
