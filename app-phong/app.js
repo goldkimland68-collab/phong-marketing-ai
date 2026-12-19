@@ -625,28 +625,58 @@ const API3D={
  anh(){const c=choAnh();return {n:c.length,dong:c.length?'Chờ anh: '+c.slice(0,3).map(L=>L.ma).join(', ')+(c.length>3?'…':''):'Không có gì chờ anh'}},
  chon(id){if(id==='anh'){S.loc='cho';veList();$('lenhH').scrollIntoView({behavior:'smooth'})}else if(BY[id])moPane({k:'nguoi',id})}
 };
-function napJS(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error('Không tải được '+src));document.head.appendChild(s)})}
-async function bat3d(){
- if(P3.p||P3.dang||P3.loi)return;P3.dang=true;
- try{
-  if(!window.THREE)await napJS('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');
-  if(!window.THREE.OrbitControls)await napJS('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js');
-  if(!window.Phong3D)await napJS('phong3d.js');
-  const ch=$('san3dCh');
-  P3.p=window.Phong3D($('san3d'),API3D);
-  if(P3.p&&ch)ch.remove();
- }catch(e){console.warn(e)}
- P3.dang=false;
- if(!P3.p)P3.loi=true;
+function napJS(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error('không tải được '+src.split('/').pop()));document.head.appendChild(s)})}
+async function napMot(ds){let e0;for(const u of ds){try{await napJS(u);return}catch(e){e0=e}}throw e0}
+function coWebGL(){try{const c=document.createElement('canvas');return !!(window.WebGLRenderingContext&&(c.getContext('webgl')||c.getContext('experimental-webgl')))}catch(e){return false}}
+/* Chọn cách vẽ phòng: 3D thật (WebGL) nếu máy chạy được, không thì sơ đồ vẽ nổi (SVG) */
+async function bat3d(kieu){
+ if(P3.dang)return;P3.dang=true;
+ const ch=$('san3dCh');if(ch)ch.hidden=false;
+ if(P3.p){try{P3.p.huy()}catch(e){}P3.p=null}
+ let p=null,lydo='';
+ if(kieu!=='phang'){
+  if(!coWebGL())lydo='máy hoặc trình duyệt không bật đồ họa 3D (WebGL)';
+  else{
+   try{
+    const hen=new Promise((_,no)=>setTimeout(()=>no(new Error('tải thư viện 3D quá lâu')),12000));
+    await Promise.race([(async()=>{
+     if(!window.THREE)await napMot(['lib/three.min.js','https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js']);
+     if(!window.THREE.OrbitControls)await napMot(['lib/OrbitControls.js','https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js']);
+     if(!window.Phong3D)await napJS('phong3d.js');
+    })(),hen]);
+    p=window.Phong3D($('san3d'),API3D);
+    if(!p)lydo='không tạo được khung vẽ 3D';
+   }catch(e){lydo=String(e&&e.message||e);p=null}
+  }
+ }
+ if(!p){
+  try{if(!window.PhongPhang)await napJS('phong2d.js');p=window.PhongPhang($('san3d'),API3D)}catch(e){lydo+=(lydo?'; ':'')+'sơ đồ: '+String(e&&e.message||e)}
+ }
+ if(kieu!=='phang'&&(!p||p.phang))P3.hong3d=true;
+ P3.p=p;P3.kieu=p?(p.phang?'phang':'3d'):'';P3.lydo=lydo;P3.dang=false;
+ if(ch)ch.hidden=!!p;
+ const gc=$('ghi3d');
+ if(gc){gc.hidden=!(p&&p.phang&&kieu!=='phang');gc.textContent='Máy này chưa chạy được 3D nên em hiện sơ đồ. Việc hiện y như bản 3D.';gc.title=lydo}
+ if(!p)P3.loi=true;
+ baoMay();
  veXem();
+}
+/* Ghi lại máy anh vẽ được kiểu nào, để phòng biết mà sửa (chỉ anh đọc được) */
+function baoMay(){
+ if(!S.db||baoMay.da)return;baoMay.da=1;
+ try{ghi('may/'+S.tb,{luc:now(),kieu:P3.kieu||'danh-sach',lydo:P3.lydo||'',webgl:coWebGL(),man:innerWidth+'x'+innerHeight,ua:String(navigator.userAgent||'').slice(0,240)})}catch(e){}
 }
 function veXem(){
  let v='3d';try{v=localStorage.getItem('pm-view')||'3d'}catch(e){}
- if(P3.loi)v='ds';
- $('xem').hidden=P3.loi;
+ if(P3.loi&&v!=='ds')v='ds';
+ $('xem').hidden=!!P3.loi;
  document.querySelectorAll('[data-act=xem]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));
- $('san3d').hidden=v!=='3d';$('desks').hidden=v==='3d';
- if(v==='3d'){if(P3.p)P3.p.capNhat();else bat3d()}
+ $('san3d').hidden=v==='ds';$('desks').hidden=v!=='ds';
+ if(v==='ds')return;
+ const muon=v==='phang'?'phang':'3d';
+ if(P3.dang)return;
+ if(!P3.p||(muon==='phang'&&P3.kieu!=='phang')||(muon==='3d'&&P3.kieu==='phang'&&!P3.hong3d)){bat3d(muon);return}
+ P3.p.capNhat();
 }
 
 /* ---------- Khởi động ---------- */
@@ -661,6 +691,7 @@ cu('sample').then(async s=>{
 cu('db').then(db=>{
  if(!db){S.dbNote='Chỗ này không lưu được sổ lệnh. Việc vẫn chạy nhưng mất khi đóng app.';ve();return}
  S.db=db;
+ if(!P3.dang&&(P3.p||P3.loi))baoMay();
  const tm=setTimeout(()=>{if(!S.dbOk){S.dbNote='Chưa mở được sổ lệnh, có thể đang mất mạng. Lệnh hiện ra khi có mạng.';ve()}},10000);
  db.collection('lenh').orderBy('tao','desc').limit(300).onSnapshot(snap=>{
   snap.docChanges().forEach(ch=>{const id=ch.doc.id;if(S.run.has(id))return;if(ch.type==='removed'){S.lenh.delete(id);return}const d=ch.doc.data();if(d&&Array.isArray(d.buoc))S.lenh.set(id,clone(d))});

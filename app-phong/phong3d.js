@@ -178,7 +178,9 @@ const v3=new T.Vector3();
 function datNhan(d,v,w,h,dw){v3.copy(v).project(cam);const sau=v3.z>1;let x=(v3.x+1)/2*w;const y=(1-v3.y)/2*h;
  if(dw){const m=dw/2+6;x=Math.max(m,Math.min(w-m,x))}
  d.style.transform='translate(-50%,-100%) translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';d.style.visibility=sau?'hidden':''}
+let dung=false;
 function ve(now){
+ if(dung)return;
  requestAnimationFrame(ve);
  if(!vis||document.hidden)return;
  const dong=bay.length>0;let ban=false;
@@ -211,5 +213,5 @@ function ve(now){
  nhanPhu.forEach(x=>datNhan(x.d,x.v,w,h));
 }
 capNhat();requestAnimationFrame(ve);
-return {capNhat,chu,bay:bayGiay,gocDau,xoay,huy(){ro.disconnect();io.disconnect();R.dispose();el.innerHTML=''}};
+return {capNhat,chu,bay:bayGiay,gocDau,xoay,huy(){dung=true;ro.disconnect();io.disconnect();R.dispose();R.domElement.remove();lop.remove()}};
 };
