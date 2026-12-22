@@ -105,7 +105,7 @@ def main():
     p.add_argument("mo_ta", nargs="?", help="Lời mô tả hình (hoặc dùng --file)")
     p.add_argument("--file", help="File .txt chỉ chứa lời mô tả hình")
     p.add_argument("--ra", help="File ảnh ra (.png)")
-    p.add_argument("--mau", nargs="*", default=[], help="Ảnh mẫu để bám theo (hình chuẩn nhân vật, bối cảnh), tối đa 4")
+    p.add_argument("--mau", nargs="*", default=[], help="Ảnh mẫu để bám theo (hình chuẩn nhân vật, bối cảnh), tối đa 8")
     p.add_argument("--co", choices=sorted(CO), default="ngang")
     p.add_argument("--chat-luong", choices=["low", "medium", "high"], default="medium")
     p.add_argument("--model")
@@ -122,8 +122,8 @@ def main():
         for m in a.mau:
             if not os.path.exists(m):
                 sys.exit(f"Không thấy ảnh mẫu: {m}")
-        if len(a.mau) > 4:
-            sys.exit("Tối đa 4 ảnh mẫu một lần.")
+        if len(a.mau) > 8:
+            sys.exit("Tối đa 8 ảnh mẫu một lần.")
         model, dung = tao(mo_ta, a.ra, a.mau, a.co, a.chat_luong, a.model)
         print(f"Đã lưu: {a.ra} · model {model} · cỡ {CO[a.co]} · chất lượng {a.chat_luong}"
               + (f" · bám theo {len(a.mau)} ảnh mẫu" if a.mau else "")

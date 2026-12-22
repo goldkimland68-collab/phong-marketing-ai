@@ -67,7 +67,7 @@ Tập thử: từ chiều đến đêm **28 tháng Chạp**. Màn 1 khoảng 3 g
 - **Hình cố định từ tập 01**: dép Đức có vết hàn; Mít mặc áo đỏ từ mùng Một. Dép bố còn buộc dây thép cho tới khi Đức hàn cho bố: cuối tập thử Đức hứa "mai con hàn dép cho bố", **tập 01 phải có cảnh trả lời hứa này**.
 
 ## Quy ước
-- **Kiểu vẽ riêng**: hoạt hình vẽ tay hai chiều, nét mảnh, màu nước ấm; nền vẽ kỹ; ánh sáng chủ đạo là nắng chiều mùa đông, bóng điện tròn vàng và lửa bếp. Không bắt chước hình của kênh nào.
+- **Kiểu vẽ** (anh chốt hướng 22/12 sau khi chê bản màu nước nhạt): hoạt hình vẽ tay kiểu phim điện ảnh Nhật truyền thống: nhân vật tô màu phẳng, viền mảnh sắc, **màu đậm và tươi**, dáng người thật; nền là cảnh vẽ tay chi tiết, màu tự nhiên. Ánh sáng chủ đạo: nắng chiều mùa đông, bóng điện tròn vàng, lửa bếp. Học lối vẽ, không lấy nhân vật hay khung hình của kênh nào. Đoạn kiểu vẽ đầy đủ: `hinh-chuan.md`, mục A.
 - Khổ ngang 16:9. Không chữ trong hình (máy vẽ chữ hay sai): giấy tờ, biển hiệu để mờ, ai cần đọc thì đọc thành lời.
 - Không người dẫn chuyện. Lời thoại đời thường, rõ ý.
 - Giọng từng vai: [CHỜ LÀM THỬ, anh nghe duyệt]. Giọng trẻ con là chỗ khó nhất, phải thử trước.
