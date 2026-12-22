@@ -339,6 +339,8 @@ Nothing moves except the wind lifting one end of her scarf, her braids and the d
 10 đoạn là khoảng 50 giây phim.
 
 ## Giọng đề xuất (chờ anh nghe)
+**22/12: anh cho tạo giọng thử.** Phòng máy đã tạo ứng viên 1 của cả 6 vai (model `elevenlabs-v4`, tốc độ 1,0; bà Tằm 0,92), mỗi vai một câu trong bảng dưới. Máy chép lại thấy cả sáu đọc đúng chữ tiếng Việt (lệch chỉ ở số và dấu do máy chép). File: `04-video/L08/giong-thu/` (mp3 không đưa lên GitHub). Giọng hay hay dở, có ra trẻ con, ra bà cụ không: **chờ anh nghe**. Tốn khoảng 25 lượt JSON2Video.
+
 Chưa tạo giọng nào, chưa tốn lượt. Lấy từ danh mục giọng ElevenLabs tiếng Việt của JSON2Video (187 giọng, đọc ngày 22/12/2026). Mô tả dưới đây là lời của trang danh mục, phòng chưa nghe.
 
 | Vai | Ứng viên 1 (thử trước) | Ứng viên 2 | Câu thử (lấy từ kịch bản) |
