@@ -1,4 +1,4 @@
-Lệnh: L08 · Người làm: Minh Trọng · Ngày: 22/12/2026 · Trạng thái: 6 tấm hình chuẩn nhân vật bản 4 và 2 khung cảnh thử (phòng máy), chờ anh duyệt; bối cảnh và 10 cảnh màn 1 chưa tạo
+Lệnh: L08 · Người làm: Minh Trọng · Ngày: 22/12/2026 · Trạng thái: anh đã duyệt hình nhân vật bản 4 (22/12); 4 bối cảnh và 10 ảnh cảnh màn 1 đã tạo, chờ anh duyệt; hình động chưa làm
 
 # Bộ hình chuẩn và màn 1, tập thử "Hai mươi tám Tết"
 
@@ -181,6 +181,8 @@ Classic hand-drawn Japanese-style animated feature film look, traditional cel an
 ```
 
 ## D. Màn 1, cảnh 1 đến 10
+**22/12: 10 ảnh cảnh đã tạo theo kiểu vẽ bản 4.** Lời mô tả ảnh thật sự đã dùng nằm ở `04-video/L08-phim-nha-minh-ngay-ay-man-1.md` (khác bản dưới đây ở màu áo, ánh sáng, câu bố cục). Phần **"Chuyển động 5 giây"** dưới đây vẫn dùng cho bước hình động.
+
 Lời thoại chép nguyên từ `tap-00-thu.md` để biết đang làm cảnh nào; không đưa lời vào công cụ vẽ. Ở cảnh 9, Hana có ghi một chỗ chờ anh đọc ("Con ngóng bố" hay "Cháu ngóng bố"); hình không đổi.
 
 ### Cảnh 1. Mít đứng đầu ngõ ngóng xe, quay vào gọi anh.
