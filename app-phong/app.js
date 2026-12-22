@@ -18,7 +18,8 @@ const cu=n=>(window.claude&&typeof claude.use==='function')?claude.use(n).catch(
 const NGUOI=[
  {id:'sep-thanh-vic',ten:'Sếp Thành Vic',vt:'Trưởng phòng',mau:'#3f3f46',cv:'Nhận lệnh của anh, lập phiếu đặt hàng, chia việc cho đúng người, trả anh phiếu kết quả. Lên chiến lược kênh tuần, tháng.',kn:[
   {id:'sep-dat-hang',ten:'Nhận lệnh, chia việc',mo:'Phiếu đặt hàng 5 câu, chia bước cho đúng người, hỏi anh một lần khi thiếu đầu vào.',vd:'Làm video giọng AI về 3 điều cần hỏi chủ nhà trước khi đặt cọc'},
-  {id:'sep-chien-luoc-kenh',ten:'Chiến lược kênh',mo:'Định vị, 3 đến 4 mảng nội dung, lịch video và bài, chỉ tiêu 4 số.',vd:'Lên chiến lược kênh tháng 1/2027'}]},
+  {id:'sep-chien-luoc-kenh',ten:'Chiến lược kênh',mo:'Định vị, 3 đến 4 mảng nội dung, lịch video và bài, chỉ tiêu 4 số.',vd:'Lên chiến lược kênh tháng 1/2027'},
+  {id:'sep-khung-phim',ten:'Khung seri phim',mo:'Từ một dòng ý tưởng ra hồ sơ seri (nhân vật, tuyến truyện, bảng ai biết gì) và khung các tập của cả tháng. Anh duyệt khung rồi mới viết tập.',vd:'Làm seri phim hoạt hình về một gia đình trẻ đi tìm căn nhà đầu tiên, mỗi tập 3 phút, 3 tập một tuần'}]},
  {id:'minh-phuong',ten:'Minh Phương',vt:'Săn tin',mau:'#2563eb',cv:'Tìm tin mới trên mạng, tra giá, quy định, lãi suất, luôn kèm nguồn và ngày. Làm tờ dữ kiện cho bài, soi kênh đối thủ.',kn:[
   {id:'minh-phuong-san-chu-de',ten:'Săn chủ đề',mo:'5 chủ đề mới, mỗi cái có tin gốc, nguồn, ngày, góc nói, câu mở, điểm ra khách.',vd:'Tìm 5 chủ đề mới về vay mua nhà cho kênh tuần này'},
   {id:'minh-phuong-tra-cuu',ten:'Tra cứu, tờ dữ kiện',mo:'Giá khu vực, quy định, lãi suất, có nguồn và ngày; báo cáo thị trường đầu tuần.',vd:'Tra lãi suất vay mua nhà của các ngân hàng lớn tháng này'},
@@ -28,15 +29,18 @@ const NGUOI=[
   {id:'ngoc-anh-kich-ban-video',ten:'Kịch bản video',mo:'Câu mở 3 giây, lời nói, chữ trên màn hình, mô tả 3 nền tảng; lời đọc giọng AI khi anh chưa quay.',vd:'Viết lời đọc giọng AI 40 giây: 3 điều cần hỏi chủ nhà trước khi đặt cọc'},
   {id:'ngoc-anh-bai-facebook',ten:'Bài Facebook',mo:'Bài kể chuyện nghề, giải thích cho người mua, bài kéo chủ nhà ký gửi.',vd:'Viết bài Facebook kêu gọi chủ nhà Ocean Park ký gửi căn'},
   {id:'ngoc-anh-tin-dang',ten:'Tin đăng',mo:'Tin batdongsan đúng thứ tự các ô, bản nhóm Facebook, bản Zalo, lời đọc video căn.',vd:'Viết tin đăng cho căn trong giỏ hàng: [mã căn]'},
-  {id:'ngoc-anh-quang-cao',ten:'Mẫu quảng cáo',mo:'3 góc nói để anh chọn, rồi 3 bản quảng cáo hoàn chỉnh.',vd:'Viết mẫu quảng cáo cho căn [mã căn]'}]},
+  {id:'ngoc-anh-quang-cao',ten:'Mẫu quảng cáo',mo:'3 góc nói để anh chọn, rồi 3 bản quảng cáo hoàn chỉnh.',vd:'Viết mẫu quảng cáo cho căn [mã căn]'},
+  {id:'ngoc-anh-kich-ban-phim',ten:'Kịch bản tập phim',mo:'Viết một tập phim theo bảng cảnh 5 giây: lời thoại đời thường, không người dẫn chuyện, có móc cuối tập. Theo khung tháng anh đã duyệt.',vd:'Viết tập 1 của seri [tên seri] theo khung tháng đã duyệt'}]},
  {id:'hana',ten:'Hana',vt:'Kiểm duyệt',mau:'#0f766e',cv:'Soát số liệu, pháp lý, lời hứa, luật quảng cáo; chấm 5 tiêu chí, dưới điểm sàn thì trả về viết lại. Mọi thứ qua bàn này trước khi tới anh.',kn:[
   {id:'hana-soat-noi-dung',ten:'Soát nội dung',mo:'Số liệu, pháp lý, lời hứa, dự án đủ điều kiện, ảnh AI, dữ liệu khách, dòng cuối mô tả.',vd:'Soát giúp bài này: [dán bài]'},
   {id:'hana-soat-quang-cao',ten:'Soát quảng cáo',mo:'Lỗi dễ bị Facebook từ chối, quảng cáo khớp căn thật, kế hoạch tiền.',vd:'Soát mẫu quảng cáo này: [dán mẫu]'},
-  {id:'hana-cham-diem',ten:'Chấm điểm',mo:'Thang 5 tiêu chí, tối đa 25 điểm, có điểm sàn và hướng sửa.',vd:'Chấm bài này hay hay nhạt: [dán bài]'}]},
+  {id:'hana-cham-diem',ten:'Chấm điểm',mo:'Thang 5 tiêu chí, tối đa 25 điểm, có điểm sàn và hướng sửa.',vd:'Chấm bài này hay hay nhạt: [dán bài]'},
+  {id:'hana-soat-phim',ten:'Soát phim',mo:'12 mục logic truyện (nối tập, ai biết gì, đồ vật, giờ giấc), chấm thang phim 5 tiêu chí, nhãn phim AI.',vd:'Soát logic tập 3 của seri [tên seri]'}]},
  {id:'minh-trong',ten:'Minh Trọng',vt:'Edit video, đăng',mau:'#b45309',cv:'Tạo giọng Adam, dựng chữ động, video giới thiệu căn (việc này cần phòng máy). Làm gói đăng từng kênh: tiêu đề, mô tả, hashtag, giờ đăng.',kn:[
   {id:'minh-trong-dung-video',ten:'Dựng video anh quay',mo:'Chữ động, phụ đề từng chữ, cắt chỗ vấp, khổ dọc. Cần phòng máy.',vd:'Dựng video này: [link Drive]'},
   {id:'minh-trong-video-can',ten:'Video giọng AI',mo:'Giọng Adam v4, video chữ động hoặc video giới thiệu căn từ ảnh, clip thật. Cần phòng máy.',vd:'Làm video giọng AI từ lời đọc của lệnh [mã lệnh]'},
-  {id:'minh-trong-goi-dang',ten:'Gói đăng',mo:'Tiêu đề, mô tả, hashtag, giờ đăng, ô AI cần bật cho từng kênh.',vd:'Làm gói đăng TikTok, Reels, Shorts cho video về [chủ đề]'}]},
+  {id:'minh-trong-goi-dang',ten:'Gói đăng',mo:'Tiêu đề, mô tả, hashtag, giờ đăng, ô AI cần bật cho từng kênh.',vd:'Làm gói đăng TikTok, Reels, Shorts cho video về [chủ đề]'},
+  {id:'minh-trong-dung-phim',ten:'Dựng phim hoạt hình',mo:'Từ bảng cảnh đã duyệt: hình chuẩn nhân vật, hình từng cảnh, hình động 5 giây, giọng từng vai, tiếng động, ghép. Làm thử một màn trước. Cần phòng máy.',vd:'Làm thử màn 1 của tập 1 seri [tên seri]'}]},
  {id:'ruby',ten:'Ruby',vt:'Quảng cáo, số liệu',mau:'#dc2626',cv:'Lên kế hoạch quảng cáo (tệp khách, chia tiền, luật tắt và dồn tiền), đọc số anh gửi, ra phiếu tối ưu, báo cáo tuần 4 số.',kn:[
   {id:'ruby-len-chien-dich',ten:'Lên chiến dịch',mo:'Chọn căn, 2 đến 3 tệp khách, chia tiền, luật tắt và dồn tiền, điền sẵn từng ô.',vd:'Chạy quảng cáo căn [mã căn], 300 nghìn một ngày, 7 ngày, khách nhắn tin'},
   {id:'ruby-toi-uu',ten:'Tối ưu',mo:'Đọc số liệu (ảnh chụp hoặc số anh gõ): tắt gì, dồn tiền vào đâu, viết mẫu mới gì.',vd:'Số liệu quảng cáo 3 ngày: [gửi ảnh chụp]'},
@@ -52,7 +56,7 @@ const KN={};NGUOI.forEach(p=>p.kn.forEach(k=>{KN[k.id]=Object.assign({nguoi:p.id
 const ANH={id:'anh',ten:'Anh',vt:'Tổng giám đốc',mau:'#ff4a1c'};
 const ai=id=>id==='anh'?ANH:(BY[id]||{id,ten:id,vt:'',mau:'#777'});
 const tat=t=>String(t).split(/\s+/).map(w=>w[0]).join('').slice(-2).toUpperCase();
-const MAY=new Set(['minh-trong-dung-video','minh-trong-video-can']);
+const MAY=new Set(['minh-trong-dung-video','minh-trong-video-can','minh-trong-dung-phim']);
 const TIM=new Set(['minh-phuong-san-chu-de','minh-phuong-tra-cuu','minh-phuong-soi-doi-thu','minh-phuong-cau-hoi-khach']);
 const XEM_ANH=new Set(['sep-thanh-vic','dau-tay','ruby','ngoc-anh','hana','minh-trong']);
 const QUA_HANA={'ngoc-anh':true,'dau-tay':true,'ruby':true,'minh-trong':true,'minh-phuong':false,'hana':false};
@@ -71,7 +75,7 @@ S.openSt={};
 const luuHoi=()=>{try{localStorage.setItem('pm-hoi',JSON.stringify(S.hoi.slice(0,8)))}catch(e){}};
 
 /* ---------- Kiến thức của phòng ---------- */
-const FILES=['chung/quy-che.md','chung/quy-tac.md','chung/ho-so-cong-ty.md','chung/tu-soat.md','chung/so-tay-bai-hoc.md','chung/so-lenh.md','chung/cau-hoi-khach.md','chung/gio-hang.csv'];
+const FILES=['chung/quy-che.md','chung/quy-tac.md','chung/ho-so-cong-ty.md','chung/tu-soat.md','chung/so-tay-bai-hoc.md','chung/so-lenh.md','chung/cau-hoi-khach.md','chung/gio-hang.csv','chung/phim-mau.md','chung/phim-seri.md'];
 NGUOI.forEach(p=>{FILES.push('tu-mau/'+p.id+'.md');if(p.id!=='sep-thanh-vic')FILES.push('agents/'+p.id+'.md');p.kn.forEach(k=>FILES.push('skills/'+k.id+'.md'))});
 const napKT=Promise.all(FILES.map(f=>fetch('kien-thuc/'+f).then(r=>r.ok?r.text():'').catch(()=>'').then(t=>{S.kt[f]=t})));
 const kt=f=>S.kt[f]||'(chưa có)';
@@ -115,6 +119,7 @@ function promptSep(text,soAnh){
  '- Bước "anh" (nguoi "anh"): khi quy trình cần anh chọn hoặc bổ sung giữa chừng, ví dụ LÀM nặng: Ngọc Anh đưa 3 góc nói và câu mở → anh chọn góc → Ngọc Anh viết; QUẢNG CÁO: anh chọn góc. Ghi câu hỏi cho anh trong "viec".',
  '- Mức vừa và nặng: sau người làm phải có bước hana (hana-soat-noi-dung, việc gồm cả chấm điểm; quảng cáo thì hana-soat-quang-cao). Hana trả về thì app tự cho người làm viết lại, tối đa 2 vòng.',
  '- Mức nặng (có giá, pháp lý, vay, lãi suất, quy định; mọi quảng cáo; chiến lược tháng): bước đầu là minh-phuong làm tờ dữ kiện (minh-phuong-tra-cuu).',
+ '- PHIM (seri phim hoạt hình, xem lệnh PHIM trong quy chế): chưa có khung tháng anh duyệt thì các bước là sep-thanh-vic làm sep-khung-phim (hồ sơ seri và khung tháng) → hana (hana-soat-phim, soát logic khung) → bước "anh": duyệt khung hay sửa. Đã có khung duyệt (xem mục seri trong kết quả bước trước hoặc anh nhắn "viết tập ..."): mỗi tập một bước ngoc-anh làm ngoc-anh-kich-ban-phim rồi một bước hana (hana-soat-phim). Dựng phim là bước "may" (minh-trong-dung-phim) và chỉ sau khi anh duyệt kịch bản. Thiếu ý tưởng thì đề xuất 3 ý trong "cau_hoi" để anh chọn số.',
  '- Mỗi "viec" giao rõ: làm gì, dùng gì từ bước trước, ra gì, độ dài. Không bịa số liệu vào "viec".',
  '','# Người và kỹ năng (dùng đúng id)',dsKN(),
  '','# Quy chế phòng',kt('chung/quy-che.md'),
@@ -126,7 +131,7 @@ function promptSep(text,soAnh){
  '','# Bây giờ là '+homNay(),
  '','# Anh nhắn',text,soAnh?'(Anh gửi kèm '+soAnh+' ảnh, bạn xem được.)':'',
  '','# Trả về đúng một JSON, không thêm chữ nào:',
- '{"loai":"LÀM | SĂN TIN | CĂN MỚI | QUẢNG CÁO | KHÁCH | KÊNH | GIỎ HÀNG | SỐ LIỆU | ĐĂNG | DỰNG | HỎI | DẶN | DUYỆT | SỬA",',
+ '{"loai":"LÀM | PHIM | SĂN TIN | CĂN MỚI | QUẢNG CÁO | KHÁCH | KÊNH | GIỎ HÀNG | SỐ LIỆU | ĐĂNG | DỰNG | HỎI | DẶN | DUYỆT | SỬA",',
  ' "tieu_de":"tên lệnh ngắn, tối đa 10 chữ",',
  ' "muc":"nhe | vua | nang",',
  ' "tra_loi":"lời của bạn cho anh: câu trả lời (HỎI, DẶN, DUYỆT, SỬA) hoặc một dòng xác nhận nhận lệnh",',
@@ -153,7 +158,7 @@ function truocDo(L,b,kq,tran){
  return out;
 }
 function promptBuoc(L,b,kq,phu){
- const p=ai(b.nguoi),k=KN[b.kn]||{id:b.kn,ten:b.kn};
+ const p=ai(b.nguoi),k=KN[b.kn]||{id:b.kn,ten:b.kn},laPhim=/-phim$/.test(k.id||'');
  const giua=['Bạn là '+p.ten+', '+p.vt+' của phòng marketing GOLDKIM (môi giới bất động sản, chủ yếu căn chuyển nhượng Vinhomes Ocean Park). Người giao việc là anh, Tổng giám đốc; trưởng phòng là Sếp Thành Vic.',
  'Bạn đang làm trong APP PHÒNG MARKETING, anh đang xem bạn làm trên màn hình. Trong app bạn không chạy được lệnh máy (python3 cong-cu/..., ffmpeg, git), không đọc hay ghi file, không gọi GPT, Gemini, Telegram. Giáo trình bảo ghi ra file nào thì viết nội dung đó ngay trong câu trả lời. Bước nào cần máy (tạo giọng, dựng video, tải video, gửi Telegram) thì không làm, ghi một dòng "CẦN PHÒNG MÁY: <việc>".',
  'Không bịa giá, diện tích, pháp lý, số liệu, lời khách: thiếu thì ghi [CẦN ANH XÁC NHẬN]. Viết tiếng Việt, dùng Markdown (## tiêu đề, gạch đầu dòng, bảng khi cần). Không chào hỏi, vào việc luôn. Chữ để anh chép đi đăng thì để trong khối ``` riêng.',
@@ -161,7 +166,8 @@ function promptBuoc(L,b,kq,phu){
  phu.anh?'Anh gửi kèm '+phu.anh+' ảnh cho lệnh này, bạn xem được.':'',
  '','# Hồ sơ việc của bạn',b.nguoi==='sep-thanh-vic'?kt('chung/quy-che.md'):kt('agents/'+p.id+'.md'),
  '','# Giáo trình: '+k.ten+' ('+k.id+')',kt('skills/'+k.id+'.md'),
- (p.id==='hana'||p.id==='ngoc-anh')&&k.id!=='hana-cham-diem'?'\n# Thang chấm điểm (hana-cham-diem)\n'+kt('skills/hana-cham-diem.md'):'',
+ laPhim?(p.id==='ngoc-anh'?'\n# Mười hai mục logic và thang chấm phim (hana-soat-phim)\n'+kt('skills/hana-soat-phim.md'):''):((p.id==='hana'||p.id==='ngoc-anh')&&k.id!=='hana-cham-diem'?'\n# Thang chấm điểm (hana-cham-diem)\n'+kt('skills/hana-cham-diem.md'):''),
+ laPhim?'\n# Phim mẫu anh khen và 12 cách làm\n'+kt('chung/phim-mau.md')+'\n\n# Seri của phòng (hồ sơ seri, khung tháng, tập gần nhất)\n'+kt('chung/phim-seri.md'):'',
  '','# Tủ mẫu của bạn (anh dặn, mẫu hay, mẫu dở)',kt('tu-mau/'+p.id+'.md'),danText(p.id),
  '','# Quy tắc bắt buộc của phòng',kt('chung/quy-tac.md'),
  '','# Hồ sơ công ty',kt('chung/ho-so-cong-ty.md'),
@@ -198,7 +204,7 @@ function hen(){if(hen.k)return;hen.k=requestAnimationFrame(()=>{hen.k=0;liveTick
 function nguoiLamCuoi(L,truocId){
  let m=null;for(const x of L.buoc){if(truocId!=null&&x.id===truocId)break;if(x.kieu==='lam'&&x.tt==='xong'&&x.nguoi!=='hana')m=x}return m;
 }
-function hanaKN(L){return /QUẢNG CÁO/i.test(L.loai||'')?'hana-soat-quang-cao':'hana-soat-noi-dung'}
+function hanaKN(L){return /PHIM/i.test(L.loai||'')?'hana-soat-phim':/QUẢNG CÁO/i.test(L.loai||'')?'hana-soat-quang-cao':'hana-soat-noi-dung'}
 function ketLuan(t){
  const c=String(t).slice(-1500);const m=/KẾT LUẬN:\s*\**\s*(ĐẠT|TRẢ VỀ)/i.exec(c);const d=/Điểm:\s*\**\s*(\d{1,2})\s*\/\s*25/i.exec(String(t));
  return {dat:m?m[1].toUpperCase()==='ĐẠT':true,diem:d?d[1]+'/25':'',co:!!m};

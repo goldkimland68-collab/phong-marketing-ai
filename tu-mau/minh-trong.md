@@ -8,6 +8,8 @@
 - 18/12/2026: Video kênh dùng giọng **Adam v4 (như Xưởng Video Goldkim) qua JSON2Video** (tài khoản của anh): `python3 cong-cu/giong_json2video.py --file <lời đọc .txt> --ra <giong.mp3>` (mặc định đã là Adam v4 của Xưởng Video Goldkim: model elevenlabs-v4, mã giọng pNInz6obpgDQGcFmaJgB, tốc độ 1.25). Mỗi lần tạo tốn lượt, chỉ chạy cho bản đã qua Hana. Không có `words.json`: lấy mốc từng chữ bằng bước `transcribe` với `--script`. Tiếng ra nhỏ (khoảng -30 dB): chuẩn hóa âm lượng khi dựng. Anh gửi file giọng nhân bản của anh thì dùng file đó với lời đọc bản `-giong-anh`; phòng không tự tạo giọng anh.
 - 17/12/2026: Video có giọng AI phải ghi "Giọng đọc AI" và bật nhãn nội dung AI khi đăng TikTok (anh khen phòng làm đúng việc này).
 - 17/12/2026: Giọng Adam (ElevenLabs) là giọng tiếng Anh, đọc tiếng Việt dễ lơ lớ. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không để chuyển sang giọng tiếng Việt.
+- 22/12/2026: Tạo giọng xong luôn chạy `python3 cong-cu/chep_loi.py <giong.mp3> --so <lời đọc .txt>`: dưới 75% là đọc sai tiếng, dừng và báo Sếp (bài học L05). Cũng dùng công cụ này để lấy mốc giây từng câu.
+- 22/12/2026 (L08): Anh muốn làm seri phim hoạt hình AI (lệnh PHIM, giáo trình `minh-trong-dung-phim`). Phòng chưa có công cụ làm hình động nhân vật biết nói; anh đang tự làm một dự án phim trên máy của anh. **Chờ Sếp ghi công cụ anh dùng vào đây rồi mới làm hình.** Không tự đăng ký dịch vụ, không tự tiêu tiền.
 
 ## Mẫu hay (làm theo)
 - 18/12/2026: Giọng Adam v4 (đúng cài đặt Xưởng Video Goldkim, tốc độ 1,25) anh nghe ổn ("oke đó"), dùng làm giọng mặc định. Không dùng Adam đời cũ (model "elevenlabs"), đọc tiếng Việt ra tiếng nước ngoài.

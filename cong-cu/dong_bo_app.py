@@ -62,6 +62,18 @@ def main():
         ("gio-hang/gio-hang.csv", "chung/gio-hang.csv"),
     ]:
         ghi(dich, doc(nguon))
+    # Phim: phim mẫu đã mổ xẻ, và mỗi seri gồm hồ sơ seri, các khung tháng, tập mới nhất
+    mau = sorted((GOC / "10-phim" / "phim-mau").glob("*.md"))
+    ghi("chung/phim-mau.md", "\n\n---\n\n".join(f.read_text(encoding="utf-8") for f in mau) or "(chưa có phim mẫu)")
+    seri = []
+    for thu_muc in sorted(p for p in (GOC / "10-phim").iterdir() if p.is_dir() and p.name != "phim-mau"):
+        tap = sorted(thu_muc.glob("tap-*.md"))
+        for f in [thu_muc / "ho-so-seri.md", *sorted(thu_muc.glob("khung-*.md")), *tap[-1:]]:
+            if f.exists():
+                seri.append(f"# FILE {f.relative_to(GOC)}\n\n" + f.read_text(encoding="utf-8"))
+        if tap:
+            seri.append(f"# Seri {thu_muc.name}: đã viết {len(tap)} tập ({tap[0].stem} đến {tap[-1].stem})")
+    ghi("chung/phim-seri.md", "\n\n---\n\n".join(seri) or "(Chưa có seri nào. Bước đầu là Sếp lập hồ sơ seri và khung tháng.)")
     so = {"agents": 0, "skills": 0, "tu-mau": 0}
     for f in sorted((GOC / ".claude/agents").glob("*.md")):
         ghi("agents/" + f.name, bo_dau_trang(f.read_text(encoding="utf-8")))
@@ -74,7 +86,7 @@ def main():
             ghi("tu-mau/" + f.name, f.read_text(encoding="utf-8"))
             so["tu-mau"] += 1
     ghi("phien-ban.json", json.dumps({"luc": datetime.now().strftime("%d/%m/%Y %H:%M"), **so}, ensure_ascii=False))
-    print(f"Đã chép vào {RA.relative_to(GOC)}: {so['agents']} hồ sơ việc, {so['skills']} giáo trình, {so['tu-mau']} tủ mẫu, 6 file chung.")
+    print(f"Đã chép vào {RA.relative_to(GOC)}: {so['agents']} hồ sơ việc, {so['skills']} giáo trình, {so['tu-mau']} tủ mẫu, 8 file chung.")
 
 
 if __name__ == "__main__":

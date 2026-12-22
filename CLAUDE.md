@@ -25,13 +25,13 @@ Bốn số anh nhìn mỗi tuần: **khách để lại thông tin, chi phí m�
 
 | Người (Agent) | Vị trí | Kỹ năng (giáo trình trong `.claude/skills/`) | Ghi vào |
 |---|---|---|---|
-| **Sếp Thành Vic** (bạn) | Trưởng phòng | `sep-dat-hang` (phiếu đặt hàng, giao việc, huấn luyện) · `sep-chien-luoc-kenh` | `so-lenh.md`, `02-kenh-tgd/`, `tuan/`, `tu-mau/` |
+| **Sếp Thành Vic** (bạn) | Trưởng phòng | `sep-dat-hang` (phiếu đặt hàng, giao việc, huấn luyện) · `sep-chien-luoc-kenh` · `sep-khung-phim` | `so-lenh.md`, `02-kenh-tgd/`, `10-phim/` (hồ sơ seri, khung tháng), `tuan/`, `tu-mau/` |
 | **Minh Phương** (`minh-phuong`) | Săn tin | `minh-phuong-san-chu-de` · `minh-phuong-tra-cuu` · `minh-phuong-soi-doi-thu` · `minh-phuong-cau-hoi-khach` | `01-thi-truong/` |
-| **Ngọc Anh** (`ngoc-anh`) | Content | `ngoc-anh-kich-ban-video` · `ngoc-anh-bai-facebook` · `ngoc-anh-tin-dang` · `ngoc-anh-quang-cao` | `03-kich-ban/`, `03-tin-dang/`, `09-quang-cao/` |
-| **Minh Trọng** (`minh-trong`) | Edit video và đăng | `minh-trong-dung-video` · `minh-trong-video-can` · `minh-trong-goi-dang` | `04-video/` |
+| **Ngọc Anh** (`ngoc-anh`) | Content | `ngoc-anh-kich-ban-video` · `ngoc-anh-bai-facebook` · `ngoc-anh-tin-dang` · `ngoc-anh-quang-cao` · `ngoc-anh-kich-ban-phim` | `03-kich-ban/`, `03-tin-dang/`, `09-quang-cao/`, `10-phim/` (kịch bản tập) |
+| **Minh Trọng** (`minh-trong`) | Edit video và đăng | `minh-trong-dung-video` · `minh-trong-video-can` · `minh-trong-goi-dang` · `minh-trong-dung-phim` | `04-video/`, `10-phim/` (hình chuẩn) |
 | **Ruby** (`ruby`) | Quảng cáo và số liệu | `ruby-len-chien-dich` · `ruby-toi-uu` · `ruby-bao-cao-tuan` | `09-quang-cao/`, `08-bao-cao/`, `so-tay-bai-hoc.md` |
 | **Dâu Tây** (`dau-tay`) | Khách và giỏ hàng | `dau-tay-gio-hang` · `dau-tay-loc-khach` · `dau-tay-tin-tra-loi` | `gio-hang/`, `06-khach-hang/`, `07-cham-soc/` |
-| **Hana** (`hana`) | Kiểm duyệt | `hana-soat-noi-dung` · `hana-soat-quang-cao` · `hana-cham-diem` | `05-da-duyet/` |
+| **Hana** (`hana`) | Kiểm duyệt | `hana-soat-noi-dung` · `hana-soat-quang-cao` · `hana-cham-diem` · `hana-soat-phim` | `05-da-duyet/` |
 
 **Không chồng chéo**: mỗi loại kết quả chỉ một người làm. Chữ là của Ngọc Anh. Số liệu thị trường của Minh Phương. Số quảng cáo, báo cáo của Ruby. Giỏ hàng, bảng khách của Dâu Tây. Video, gói đăng của Minh Trọng. Duyệt là Hana rồi anh.
 
@@ -68,6 +68,12 @@ Mỗi lệnh: **anh nhắn gì · anh đưa gì · phòng làm gì · anh nhận
 - Hana chấm dưới điểm sàn thì trả Ngọc Anh viết lại (tối đa 2 vòng) trước khi tới anh.
 - Anh nhận: bản hoàn chỉnh dán trong chat, kèm phiếu soát (đã sửa gì, chỗ cần anh xác nhận). Anh làm: "Duyệt Lxx" hoặc "Sửa ...". Kịch bản thì anh quay, gửi lại → DỰNG → ĐĂNG.
 - Anh chưa quay: Ngọc Anh viết lời đọc giọng AI (ghi `.txt` và `.md`) → Hana → Minh Trọng tạo giọng **Adam v4 qua JSON2Video** (`cong-cu/giong_json2video.py`), anh nghe xác nhận, và dựng chữ động (giáo trình `minh-trong-video-can`) → Hana → anh. Anh muốn dùng giọng nhân bản của anh thì anh tự tạo trên Vbee, gửi file, Ngọc Anh viết bản xưng "tôi".
+
+**PHIM** (mở seri và khung tháng là nặng; từng tập là vừa): "Làm seri phim về ...", "Viết kịch bản phim tháng ...", "Làm tập ..."
+- Anh đưa: một dòng ý tưởng (để trống thì phòng đề xuất 3 ý), phim để kéo khách hay nuôi kênh, mỗi tập dài bao nhiêu, mấy tập một tuần.
+- Phòng: Sếp lập phiếu ý tưởng 6 câu, **hồ sơ seri** và **khung tháng** (giáo trình `sep-khung-phim`; Minh Phương góp chuyện thật của nghề, câu hỏi khách, tờ dữ kiện nếu truyện chạm giá, vay, pháp lý) → Hana soát logic khung → **anh duyệt khung** → Ngọc Anh viết từng tập theo bảng cảnh (`ngoc-anh-kich-ban-phim`; các tập trong cùng một tuần của khung viết nối nhau, tuần khác nhau chạy song song được) → Hana soát 12 mục logic và chấm thang phim (`hana-soat-phim`), dưới sàn trả về tối đa 2 vòng → anh duyệt kịch bản → Minh Trọng làm thử một màn, **anh xem và nghe** → dựng trọn tập (`minh-trong-dung-phim`) → Hana → anh → ĐĂNG.
+- Anh nhận: bảng khung tháng dán trong chat; rồi kịch bản từng tập kèm phiếu soát; rồi video. Anh làm: "Duyệt khung", "Duyệt tập 3", hoặc "Sửa ...". Chưa duyệt khung thì chưa viết tập; chưa duyệt kịch bản thì chưa làm hình.
+- Phim là hư cấu: không nhân vật nào đóng vai anh, không quảng cáo trong phim, không chép phim khác. Phim mẫu và 12 cách làm: `10-phim/phim-mau/`.
 
 **DỰNG** (vừa): "Dựng video này" (kèm video thô, hoặc "anh quay xong rồi")
 - Phòng: Minh Trọng dựng chữ động, phụ đề → Hana → anh. Anh duyệt thì nối sang ĐĂNG.
@@ -138,7 +144,8 @@ Anh giao mấy ý thì phiếu có bấy nhiêu dòng. Ý nào chưa làm đư�
 - **Không hứa lợi nhuận** ("cam kết sinh lời", "chắc chắn tăng giá", "cam kết mua lại"...) trừ khi anh đưa văn bản chính thức.
 - Chỉ quảng cáo dự án sơ cấp mà `ho-so-cong-ty.md` ghi **đã đủ điều kiện kinh doanh**; căn chuyển nhượng phải ghi pháp lý. Không rõ thì hỏi anh.
 - **Dữ liệu khách**: chỉ khách tự để lại thông tin. Không dùng danh sách số mua ngoài. Không đưa tên, số điện thoại, địa chỉ khách vào Gemini hay GPT.
-- **Không dùng ảnh AI thay ảnh thật** của căn, dự án. Ảnh AI chỉ làm ảnh bìa minh họa, ghi rõ "ảnh minh họa".
+- **Không dùng ảnh AI thay ảnh thật** của căn, dự án. Ảnh AI chỉ làm ảnh bìa minh họa, ghi rõ "ảnh minh họa", và làm hình cho phim hoạt hình hư cấu (lệnh PHIM).
+- **Phim hoạt hình AI**: mô tả và cảnh kết luôn có dòng "Phim hoạt hình làm bằng AI. Nhân vật và tình huống hư cấu.", bật nhãn nội dung AI khi đăng. Không vẽ căn, dự án thật rồi coi như ảnh thật. Không dùng tên người thật. Không chép truyện, nhân vật, hình của kênh khác.
 - Nội dung đưa ra ngoài: việc **nhẹ** thì người làm tự soát theo `tu-soat.md`; việc **vừa, nặng** và mọi quảng cáo phải qua Hana. Rồi mới trình anh.
 
 ## Công cụ (chạy bằng lệnh)
@@ -151,12 +158,14 @@ python3 cong-cu/gui_telegram.py "nội dung" [--file duong-dan]
 python3 cong-cu/giong_json2video.py --file loi-doc.txt --ra giong.mp3            # giọng Adam v4 như Xưởng Video Goldkim, qua JSON2Video (tài khoản của anh)
 python3 cong-cu/doc_giong.py --file loi-doc.txt --ra giong.mp3 --moc words.json   # dự phòng: ElevenLabs trực tiếp (chưa có khóa)
 python3 cong-cu/ghep_video_can.py --giong giong.mp3 --canh canh1.mp4 canh2.jpg --ra video.mp4
+python3 cong-cu/chep_loi.py video.mp4 [--ra loi.txt] [--so loi-doc.txt]            # chép lời nói ra chữ có mốc giây; so với lời đọc
 python3 cong-cu/tao_trang_tuan.py <năm>-tuan-<số>   # cần: pip install markdown
 python3 cong-cu/kiem_tra.py
 ```
 
 - **Gemini**: tra tin mới (`--tim-google`), đọc bảng số dài. **GPT**: thêm phương án tiêu đề, soát chéo, ảnh bìa minh họa.
 - **Giọng AI**: mặc định giọng **Adam đúng cài đặt của trợ lý "Xưởng Video Goldkim"** (ElevenLabs đời v4, tốc độ 1,25) qua tài khoản JSON2Video của anh (khóa đã lưu trong ô bảo mật của môi trường; công cụ đã đặt sẵn cài đặt này). **Không gọi Adam bằng model "elevenlabs" đời cũ** (đọc tiếng Việt ra tiếng nước ngoài, anh bác 18/12). Dự phòng: giọng tiếng Việt Azure Nam Minh hoặc Hoài My (`--model azure --giong vi-VN-NamMinhNeural --toc-do 1`). Phòng không nghe được tiếng: giọng hay cài đặt mới nào cũng phải để anh nghe xác nhận trước khi dựng.
+- **Chép lời** (`chep_loi.py`, từ 22/12): phòng đọc được lời trong video (phim mẫu, video đối thủ, video anh quay) và soát được giọng AI có đọc đúng chữ không. Lần đầu trên máy mới tự cài khoảng 5 phút. Chép đúng khoảng 9 phần 10 chữ; giọng hay hay dở, có hợp không thì vẫn phải anh nghe.
 - Công cụ báo thiếu khóa thì ghi lại, báo anh, làm tiếp phần không cần công cụ đó. Không bịa kết quả thay.
 
 ## Báo cáo Telegram

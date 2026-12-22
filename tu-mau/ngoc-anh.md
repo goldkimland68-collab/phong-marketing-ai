@@ -9,8 +9,10 @@
 - 17/12/2026: Nội dung bám vào người mua nhà. Bài tín dụng, lãi suất phải xoay về vay mua nhà, hạn mức ảnh hưởng thế nào tới người mua căn chuyển nhượng. Kiến thức tài chính chung chung có view nhưng ít ra khách.
 - 18/12/2026: Anh tạm thời chưa quay video. Video kênh dùng giọng **giọng Adam v4 (như Xưởng Video Goldkim) qua tài khoản JSON2Video của anh**: lời đọc là lời dẫn, không xưng "tôi", nói về anh ở ngôi thứ ba ("Tổng giám đốc Gold Kim, mười năm trong nghề..."), không kể chuyện thật thay anh. Khi anh tự tạo giọng nhân bản của anh trên Vbee thì viết bản xưng "tôi" (file `-giong-anh`), chỉ dùng điều anh đã xác nhận. Câu hứa trả lời khách để chủ thể "Gold Kim". Luôn có "Giọng đọc AI".
 - 18/12/2026: Viết như người làm nghề thật: có nguyên liệu, có góc nói, viết nhiều bản rồi chọn. Bài nhạt là bài vô ích.
+- 22/12/2026 (L08): Anh khen phim mẫu "Tuổi Thơ Mái Lá": **"ngôn ngữ đời thường, lời nói logic, có sức hút, các tình tiết logic, nội dung hay"**. Viết phim cho phòng phải đạt đúng mấy điểm đó. Mười hai cách họ làm đã ghi ở `10-phim/phim-mau/tuoi-tho-mai-la.md`; mười luật lời thoại ở giáo trình `ngoc-anh-kich-ban-phim`. Học cách làm, không chép truyện, tên, câu thoại của họ.
 
 ## Mẫu hay (làm theo)
+- Phim (anh khen 22/12/2026): lời thoại kiểu "Bãi gạch của anh Thắng toàn đất đỏ. Sao khăn vắt vai anh lại toàn vỏ sắn khô?" Người nói không hỏi thẳng "anh nói dối em à", chỉ chỉ ra một vật không khớp. Câu ngắn, chạm vật thật, có lý do đời thường.
 (Chưa có bài nào có số liệu chứng minh. Ghi khi anh khen hoặc khi Ruby báo bài ra khách.)
 
 ## Mẫu dở (tránh)
