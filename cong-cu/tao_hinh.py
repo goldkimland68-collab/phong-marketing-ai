@@ -30,7 +30,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _chung import GIU_CHO, LoiAPI, bao_loi, doc_file, goi  # noqa: E402
 
 GOC = "https://api.openai.com/v1"
-MODEL_ANH = ["gpt-image-1.5", "gpt-image-1"]
+# 22/12/2026: tài khoản của anh thấy được gpt-image-2, 2.5 và 2.6 (flare, sunburst). Mặc định dùng gpt-image-2.
+MODEL_ANH = ["gpt-image-2", "gpt-image-1.5", "gpt-image-1"]
 CO = {"ngang": "1536x1024", "doc": "1024x1536", "vuong": "1024x1024"}
 
 

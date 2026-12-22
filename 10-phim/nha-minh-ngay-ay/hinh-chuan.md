@@ -1,4 +1,4 @@
-Lệnh: L08 · Người làm: Minh Trọng · Ngày: 22/12/2026 · Trạng thái: lời mô tả hình, chưa tạo hình
+Lệnh: L08 · Người làm: Minh Trọng · Ngày: 22/12/2026 · Trạng thái: đã tạo 6 tấm hình chuẩn nhân vật (phòng máy, 22/12), chờ anh duyệt hình; bối cảnh và 10 cảnh màn 1 chưa tạo
 
 # Bộ hình chuẩn và màn 1, tập thử "Hai mươi tám Tết"
 
@@ -9,6 +9,22 @@ Lệnh: L08 · Người làm: Minh Trọng · Ngày: 22/12/2026 · Trạng thái
 4. Công cụ cho đính kèm ảnh tham chiếu thì ở mỗi cảnh đính kèm tấm chuẩn của đúng người trong cảnh và tấm bối cảnh đã ghi.
 5. Đoạn hình động: tạo từ ảnh mở đầu đã ưng, khoảng 5 giây. Công cụ tự sinh tiếng nói thì tắt hoặc bỏ tiếng; giọng lồng sau.
 6. Tên nhân vật trong lời mô tả chỉ để gọi, không được hiện thành chữ trên hình.
+
+## Hình đã tạo (phòng máy, 22/12/2026)
+Tạo bằng `cong-cu/tao_hinh.py`, máy vẽ `gpt-image-2`, cỡ 1536x1024, chất lượng vừa, khóa OpenAI của anh. Tấm Mít tạo trước từ lời mô tả B1; năm tấm sau đính kèm tấm Mít làm **mẫu nét vẽ** (thêm một câu đầu lời mô tả: chỉ lấy nét vẽ, vẽ người khác) để cả dàn cùng một kiểu. Đã tạo 6 ảnh, không tấm nào phải làm lại.
+
+| Nhân vật | File (trong `hinh-chuan/`) | Lời mô tả |
+|---|---|---|
+| Mít, áo bông hoa | `mit-ao-bong-hoa.jpg` | B1 |
+| Đức | `duc.jpg` | B3 |
+| Mẹ Hiền | `me-hien.jpg` | B4 |
+| Bà Tằm | `ba-tam.jpg` | B5 |
+| Bố Lực | `bo-luc.jpg` | B6 |
+| Bác Tân | `bac-tan.jpg` | B7 |
+
+Cả sáu người trên một tấm: `hinh-chuan/tong-hop-6-nhan-vat.jpg`. Chưa tạo: Mít áo đỏ (B2), mèo Mướp (B8), 8 bối cảnh, 10 cảnh màn 1: chờ anh duyệt nét vẽ.
+
+Sếp soát bằng mắt: đúng áo, đúng món đồ nhận diện, không chữ, tay đủ ngón; dép phải của Đức có dây nối. Chỗ để anh xem: mẹ Hiền trông hơi trẻ so với tuổi 33; áo bông của Mít và bà có khuy vải kiểu cài chéo.
 
 ## A. Kiểu vẽ dùng chung
 
