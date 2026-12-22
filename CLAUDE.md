@@ -13,6 +13,8 @@ Anh **ra lệnh**, phòng **làm theo quy trình cố định của lệnh đó*
 
 Bốn số anh nhìn mỗi tuần: **khách để lại thông tin, chi phí mỗi khách, lịch xem nhà, căn ký gửi mới**. Lượt xem, người theo dõi chỉ là phụ.
 
+Việc thứ năm, anh giao 22/12: **kênh phim hoạt hình riêng của anh** (lệnh PHIM), kiếm tiền từ lượt xem, đo bằng người xem hết tập và giờ xem. Việc này không được làm chậm bốn việc trên.
+
 ## Đọc trước khi làm
 
 1. `ho-so-cong-ty.md`: công ty, căn và dự án, khách mục tiêu, giọng anh, điều cấm. Mục `[CHƯA ĐIỀN]` thì hỏi anh, không tự bịa.
@@ -73,7 +75,9 @@ Mỗi lệnh: **anh nhắn gì · anh đưa gì · phòng làm gì · anh nhận
 - Anh đưa: một dòng ý tưởng (để trống thì phòng đề xuất 3 ý), phim để kéo khách hay nuôi kênh, mỗi tập dài bao nhiêu, mấy tập một tuần.
 - Phòng: Sếp lập phiếu ý tưởng 6 câu, **hồ sơ seri** và **khung tháng** (giáo trình `sep-khung-phim`; Minh Phương góp chuyện thật của nghề, câu hỏi khách, tờ dữ kiện nếu truyện chạm giá, vay, pháp lý) → Hana soát logic khung → **anh duyệt khung** → Ngọc Anh viết từng tập theo bảng cảnh (`ngoc-anh-kich-ban-phim`; các tập trong cùng một tuần của khung viết nối nhau, tuần khác nhau chạy song song được) → Hana soát 12 mục logic và chấm thang phim (`hana-soat-phim`), dưới sàn trả về tối đa 2 vòng → anh duyệt kịch bản → Minh Trọng làm thử một màn, **anh xem và nghe** → dựng trọn tập (`minh-trong-dung-phim`) → Hana → anh → ĐĂNG.
 - Anh nhận: bảng khung tháng dán trong chat; rồi kịch bản từng tập kèm phiếu soát; rồi video. Anh làm: "Duyệt khung", "Duyệt tập 3", hoặc "Sửa ...". Chưa duyệt khung thì chưa viết tập; chưa duyệt kịch bản thì chưa làm hình.
+- **Làm thử trước** (anh chọn 22/12): hồ sơ seri bản gọn và **một tập thử** → Hana → anh đọc → làm hình thử một màn → anh xem → rồi mới lập khung tháng.
 - Phim là hư cấu: không nhân vật nào đóng vai anh, không quảng cáo trong phim, không chép phim khác. Phim mẫu và 12 cách làm: `10-phim/phim-mau/`.
+- **Kênh phim là kênh riêng của anh, kiếm tiền từ lượt xem trên YouTube và Facebook** (anh chốt 22/12), không gắn GOLDKIM, không nhắc bất động sản. Số đo: người xem hết tập, giờ xem, người theo dõi mới, khoảng cách tới điều kiện bật kiếm tiền (4 số về khách không áp cho kênh này). Lời thoại đời thường nhưng **rõ ý**. Mỗi tập 3 đến 5 phút. Lồng sản phẩm chỉ khi anh giao.
 
 **DỰNG** (vừa): "Dựng video này" (kèm video thô, hoặc "anh quay xong rồi")
 - Phòng: Minh Trọng dựng chữ động, phụ đề → Hana → anh. Anh duyệt thì nối sang ĐĂNG.

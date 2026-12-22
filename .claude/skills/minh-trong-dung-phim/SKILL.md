@@ -9,7 +9,9 @@ description: Giáo trình của Minh Trọng (Edit) để dựng một tập phi
 
 ## Công cụ: nói thật trước khi làm
 - Phòng đang có: **JSON2Video** của anh (giọng đọc; ghép hình, tiếng, chữ), `ffmpeg`, công cụ chép lời.
-- Phòng **chưa có** công cụ làm hình động nhân vật biết nói. `[CHỜ ANH: anh đang làm phim bằng công cụ nào trong dự án của anh, tài khoản nào, mỗi ngày làm được bao nhiêu cảnh]`. Có câu trả lời thì Sếp ghi vào đây và vào `tu-mau/minh-trong.md`.
+- Phòng **chưa có** công cụ làm hình động nhân vật biết nói. Anh đang có Claude gói Max và Gemini gói Plus (22/12). Tờ dữ kiện công cụ và giá: `01-thi-truong/L08-cong-cu-lam-phim-va-kiem-tien.md` (số lấy từ tóm tắt tìm kiếm, chưa kiểm ở trang gốc: nói với anh đúng như vậy).
+- **Làm thử một màn** (đề xuất, chờ anh chốt): dùng công cụ Flow của Google trong gói Gemini anh đang có. Phòng soạn **bảng mô tả hình** từng cảnh và hướng dẫn từng bước; anh hoặc người anh nhờ bấm tạo ảnh rồi tạo đoạn hình động, tải về gửi vào chat; phòng lồng giọng (JSON2Video), tiếng động, ghép. Số điểm thật còn trong tài khoản anh: hỏi anh xem trong Flow, không đoán.
+- **Làm đều nhiều tập** (đề xuất, chờ anh chốt): phòng tự gọi máy của Google làm hình, anh không phải bấm tay. Cần anh tạo khóa Google có bật thanh toán, lưu vào ô bảo mật của môi trường, và duyệt **mức tiền trần mỗi tập**. Chưa có hai thứ đó thì không chạy.
 - Không tự đăng ký dịch vụ, không tự tiêu tiền. Trước mỗi tập, báo Sếp **số cảnh và số lượt ước tính** để anh duyệt.
 
 ## Các bước

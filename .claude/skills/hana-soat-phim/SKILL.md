@@ -30,7 +30,7 @@ Một mục không đạt ở 4, 5, 6 hoặc 7 là **trả về**, không cần 
 | Tiêu chí | 5 điểm | 1 điểm |
 |---|---|---|
 | **1. Mở tập** | 10 giây đầu đã có việc đang xảy ra và một câu hỏi trong đầu người xem | Chào hỏi, tả cảnh, nhắc lại tập trước |
-| **2. Lời đời thường** | Câu ngắn, chạm vật thật, mỗi người một giọng, không ai giảng đạo lý | Văn viết, câu chung chung, ai nói cũng như ai |
+| **2. Lời đời thường, rõ ý** | Câu ngắn, chạm vật thật, mỗi người một giọng; chỉ đọc cột lời vẫn kể lại được tập phim; không ai giảng đạo lý | Văn viết, câu chung chung, ai nói cũng như ai; hoặc kín quá, người xem phải đoán |
 | **3. Logic** | 12 mục trên đều đạt | Có lỗ hổng người xem thấy ngay |
 | **4. Cảm xúc không nói thẳng** | Có một việc làm nhỏ khiến người xem tự thấy thương; không ai gọi tên cảm xúc | Nhân vật tự nói "tôi buồn", "tôi thương" hoặc khóc không lý do |
 | **5. Móc cuối** | Hết tập người xem còn một câu hỏi cụ thể phải biết đáp án | Tập kết tròn, hoặc móc không dính gì tới truyện |
@@ -44,7 +44,8 @@ Một mục không đạt ở 4, 5, 6 hoặc 7 là **trả về**, không cần 
 - Không giá, lãi suất, pháp lý, thủ tục nói như sự thật mà thiếu tờ dữ kiện. Không lời hứa lời lãi. Truyện chạm các thứ này: soát như việc **nặng** (thêm `hana-soat-noi-dung`).
 - Không vẽ một căn, một dự án thật rồi coi như ảnh thật. Bối cảnh phim là hư cấu.
 - **Không chép phim khác**: so tên nhân vật, tình tiết chính, câu thoại với `10-phim/phim-mau/`. Giống thì trả về.
-- Dòng mô tả có dòng liên hệ và "Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư."
+- Dòng mô tả theo hồ sơ seri. Seri cho **kênh phim riêng** (kiếm tiền từ lượt xem): không có dòng liên hệ GOLDKIM, không nhắc bất động sản. Seri để kéo khách GOLDKIM: có dòng liên hệ và "Kênh chia sẻ kinh nghiệm cá nhân, không phải kênh chính thức của chủ đầu tư."
+- Phim có lồng sản phẩm (chỉ khi anh giao): ghi rõ là nội dung có tài trợ theo quy định của nền tảng; sản phẩm thật, lời nhân vật nói về sản phẩm không quá sự thật.
 
 ## D. Soát bản dựng (khi Minh Trọng nộp video)
 1. `python3 cong-cu/chep_loi.py <video> --so <lời của tập .txt>`: dưới 90% thì xem chỗ lệch; dưới 75% trả về. Công cụ chỉ đọc ra chữ, **không biết giọng hay hay dở**: giọng mới của nhân vật nào cũng phải anh nghe duyệt.

@@ -30,6 +30,14 @@ Anh có thể điền dần bằng cách nhắn cho Trưởng phòng, ví dụ: 
 2. **Đầu tư cho thuê**: giá thuê thực tế, dòng tiền, phân khu nào dễ cho thuê.
 3. **Chuyện nghề 10 năm**: bài học, sai lầm khách hay gặp, kinh nghiệm mua để ở.
 
+## Kênh phim hoạt hình (dự án riêng của anh, từ 22/12/2026)
+- Mục tiêu: **kiếm tiền từ lượt xem trên YouTube và Facebook** (bật kiếm tiền, gắn quảng cáo). Kênh đứng riêng, không gắn GOLDKIM, không nhắc bất động sản. Sau này có thể lồng nhân vật giới thiệu một sản phẩm "bán như không bán": chỉ khi anh giao.
+- Nội dung: chuyện ở quê, đời sống thế hệ 8x 9x, **ít tiền nhưng giàu tình cảm**; trước mắt là chuyện Tết. Lời thoại đời thường, **rõ ý**. Mỗi tập 3 đến 5 phút.
+- Mẫu anh thích: kênh Facebook "Tuổi Thơ Mái Lá" (học cách làm, không chép): `10-phim/phim-mau/`.
+- Công cụ anh đang có: Claude gói Max, Gemini gói Plus, tài khoản JSON2Video. Chưa có công cụ làm hình động riêng.
+- Tên kênh, đường link kênh YouTube và Facebook: [CHƯA ĐIỀN]
+- Seri đang làm: `10-phim/nha-minh-ngay-ay/` (tên tạm "Nhà Mình Ngày Ấy", chờ anh chốt).
+
 ## Dự án, sản phẩm đang bán
 Công ty bán cả căn sơ cấp (mua từ chủ đầu tư) và căn chuyển nhượng. Với **căn chuyển nhượng**, ghi pháp lý của từng căn (sổ hồng hay hợp đồng mua bán) trong tin đăng. Với **dự án sơ cấp**, chỉ chào bán khi dự án đã đủ điều kiện kinh doanh.
 

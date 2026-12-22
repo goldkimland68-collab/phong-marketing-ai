@@ -46,11 +46,22 @@ Luật xếp:
 4. Lịch trong truyện không vênh: đường đi bao lâu, hôm đó ai ở đâu.
 5. Người lần đầu xem tập bất kỳ vẫn hiểu ai là ai sau 30 giây.
 
-## Bước 5. Gắn với khách (nói rõ với anh, không tô vẽ)
+## Bước 5. Phim đưa tiền về bằng đường nào (nói rõ với anh, không tô vẽ)
+
+**A. Kênh phim riêng, kiếm tiền từ lượt xem** (anh chốt 22/12 cho seri đầu):
+- Kênh đứng riêng, không gắn GOLDKIM, không nhắc bất động sản.
+- Số đo mỗi tuần: **người xem hết tập** (phần trăm), **giờ xem**, **người theo dõi mới**, và **còn cách điều kiện bật kiếm tiền bao xa** (điều kiện hiện hành ở tờ dữ kiện của Minh Phương trong `01-thi-truong/`). Lượt xem cao mà người xem bỏ giữa chừng thì chưa đạt.
+- Nền tảng không trả tiền cho nội dung chép lại, làm hàng loạt na ná nhau: truyện, nhân vật, hình phải là của mình; mỗi tập phải khác tập trước.
+- Lồng sản phẩm "bán như không bán": **chỉ khi anh giao** sản phẩm cụ thể. Sản phẩm xuất hiện như một đồ vật trong đời sống nhân vật, có lý do trong truyện; ghi nhãn tài trợ theo quy định nền tảng.
+
+**B. Phim để kéo khách cho GOLDKIM:**
 - **Không quảng cáo trong phim.** Không nhân vật nào đọc số điện thoại, tên dự án, giá.
 - Phim đưa khách về bằng 3 đường: (1) dòng mô tả và cảnh kết có một lời mời nhắn tin; (2) Ruby lấy **tệp người đã xem phim** để chạy quảng cáo căn thật (lệnh QUẢNG CÁO); (3) kênh đông người xem thì tin căn, bài kéo ký gửi của anh có người đọc.
 - Phim ra khách chậm hơn quảng cáo căn. Báo anh số thật mỗi tuần: người xem hết tập, người nhắn tin từ phim. Bốn số của phòng không đổi.
 - Truyện chạm tới giá, vay, pháp lý, thủ tục: Minh Phương làm tờ dữ kiện trước, tập đó tính mức nặng.
+
+## Làm thử trước (khi anh muốn xem một tập rồi mới xây truyện dài)
+Hồ sơ seri bản gọn (thế giới, 5 đến 6 nhân vật, 2 đến 3 tuyến mở) và khung **một tập thử**: tập tự đứng được (người chưa xem gì vẫn hiểu, có đầu có cuối về cảm xúc), nhưng gieo sẵn 1 đến 2 bí mật để nối thành seri. Ngọc Anh viết ngay tập thử, Hana soát, trình anh cả khung lẫn kịch bản một lần. Anh duyệt tập thử rồi mới lập khung tháng.
 
 ## Trình anh
 Dán thẳng trong chat: một câu tóm tắt seri, bảng nhân vật rút gọn (tên, muốn gì, giấu gì), bảng khung tháng. Anh trả lời "Duyệt khung" hoặc "Sửa ...". **Chưa duyệt khung thì chưa viết tập.**
