@@ -1,10 +1,10 @@
-Lệnh: L08 · Người làm: Ngọc Anh · Ngày: 22/12/2026 · Trạng thái: sẵn sàng để anh duyệt (Hana soát 2 vòng, đạt 22/25; còn 4 chỗ sửa nhỏ ở cột Hình, S1 đến S4 trong phiếu soát, làm trước khi giao làm hình)
+Lệnh: L08 · Người làm: Ngọc Anh · Ngày: 22/12/2026 · Trạng thái: anh đã duyệt lời (22/12); cột Hình đã sửa S1 đến S4, S6; sẵn sàng giao làm hình
 
 # Tập thử (tập 00): "Hai mươi tám Tết"
 
 Seri "Nhà Mình Ngày Ấy" (tên tạm) · viết theo `khung-tap-thu.md` (bản Sếp sửa sau phiếu soát vòng 1) và mục "Sự thật đã chốt" trong `ho-so-seri.md` · lời riêng để tạo giọng: `tap-00-thu-loi.txt`
 
-**Cỡ (bản vòng 2)**: 52 cảnh truyện + 1 cảnh kết có dòng nhãn = 53 cảnh, khoảng 4 phút 25 giây · 86 câu thoại, 802 chữ (trung bình 9,3 chữ một câu) · không cảnh nào quá hai lượt lời, không cảnh nào quá 21 chữ · 6 cảnh không lời (10, 17, 22, 33, 51, 53) và 8 cảnh chỉ một câu · 6 giọng: Mít 16 câu, Đức 13, mẹ 13, bà 9, bố 25, bác Tân 10.
+**Cỡ (bản vòng 2)**: 52 cảnh truyện + 1 cảnh kết có dòng nhãn = 53 cảnh, khoảng 4 phút 25 giây (người làm hình tính **55 đoạn hình**: cảnh 37 và cảnh 44 mỗi cảnh hai đoạn) · 86 câu thoại, 802 chữ (trung bình 9,3 chữ một câu) · không cảnh nào quá hai lượt lời, không cảnh nào quá 21 chữ · 6 cảnh không lời (10, 17, 22, 33, 51, 53) và 8 cảnh chỉ một câu · 6 giọng: Mít 16 câu, Đức 13, mẹ 13, bà 9, bố 25, bác Tân 10.
 
 ## Câu chủ đề (chỉ để ở mô tả, không ai nói trong phim)
 "Ngày ấy Tết chẳng có gì nhiều. Chỉ cần nghe tiếng bố gọi ngoài ngõ là nhà đã đủ Tết."
@@ -21,13 +21,14 @@ Tập đầu, không có tập trước. Mở ngay giữa việc: Mít đứng �
 ## Bảng cảnh
 
 **Cách đọc** (áp cho mọi cảnh, người làm hình không phải đoán):
-- Mỗi cảnh là một hình động khoảng 5 giây, **một động tác chính**, nhiều nhất hai lượt lời.
+- Mỗi cảnh là một hình động khoảng 5 giây, **một động tác chính**, nhiều nhất hai lượt lời. Riêng **cảnh 37 và cảnh 44 tính thành hai đoạn hình** (hai nhịp động tác), hai đoạn cộng lại vẫn khoảng 5 giây; cả tập là 55 đoạn hình.
 - **Không chữ trong hình**: tiền, tranh, giấy tờ, giấy gói, nắp hộp đều trơn hoặc để mờ. Cổng chợ không có biển.
 - **Dép**: dép nhựa, loại chờ anh chốt (tạm vẽ dép nhựa quai hậu, loại tờ dữ kiện chắc nhất). Dép của Đức đứt quai ở **chiếc bên phải**, chỗ đứt có vết hàn cũ sần sùi, nối tạm bằng một sợi dây, cho tới cảnh 44 thì bố hàn lại. Dép của bố: **chiếc bên phải** đứt quai, buộc dây thép, suốt tập không đổi (cảnh 11, 19, 33, 45).
 - **Áo của Mít**: áo bông hoa ngắn tay tới hết cảnh 28. Cảnh 29 ướm áo đỏ, chưa xỏ tay. **Từ cảnh 30 tới hết tập Mít mặc áo đỏ** chồng ra ngoài áo bông hoa; áo đỏ rộng một cỡ, tay áo dài trùm bàn tay.
 - **Khăn len cũ của Mít**: bà quàng ở cảnh 9, còn trên cổ tới hết cảnh 27; từ cảnh 28 (vào nhà) thì bỏ.
-- **Ba lô con cóc**: ở vai bố suốt màn 2 (bác Tân chỉ nhấc thử); cảnh 27 Đức đỡ lấy; từ cảnh 28 nằm trên phản gỗ. Trong ba lô lúc nào cũng còn bộ quần áo cũ.
-- **Xe thồ của bác Tân**: bó lá dong buộc dọc gióng xe; yên sau để trống cho bố ngồi; xâu thịt treo tay lái.
+- **Ba lô con cóc**: bố tự mang suốt màn 2 (bác Tân chỉ nhấc thử ở cảnh 13): đeo vai; cảnh 17, 18 hạ xuống mép sạp để mở; cảnh 23, 24 ngồi sau xe thì ôm trong lòng. Cảnh 26 lại trên vai bố; cảnh 27 Đức đỡ lấy; từ cảnh 28 nằm trên phản gỗ. Trong ba lô lúc nào cũng còn bộ quần áo cũ.
+- **Xe thồ của bác Tân**: bó lá dong buộc dọc gióng xe; yên sau để trống cho bố ngồi; xâu thịt treo tay lái **từ cảnh 23** (bố mua sau cảnh 22). Cảnh 12 đến 21 xe chưa có thịt. Tới cảnh 26 bố đã cầm xâu thịt xuống xe, tay lái trống.
+- **Xâu thịt buộc lạt**: tay lái xe thồ (cảnh 23, 24) → tay bố (cảnh 26, 27) → đặt trên phản cạnh ba lô (cảnh 28, 29) → bố đưa mẹ (cảnh 30) → mẹ cầm (cảnh 31).
 - **Trời**: đêm 28 **không trăng**. Cây gạo trên đê **trụi lá, không hoa**.
 - **Nhà**: trong nhà chỉ có một bóng điện tròn ở gian giữa; cảnh ngoài sân lúc tối lấy ánh điện hắt ra từ cửa. Gian giữa có phản gỗ, buồng có hòm thóc. Bếp là gian riêng, đứng ở cửa bên nhà trên nhìn thấy bếp.
 - Đám đông ở bến xe, ở chợ để mờ phía xa. Bà hàng ở chợ không nói (cả tập chỉ 6 giọng).
@@ -57,8 +58,8 @@ Tập đầu, không có tập trước. Mở ngay giữa việc: Mít đứng �
 | 14 | Trong chợ Tết | Toàn. Chợ giáp Tết: hàng lá dong, tranh dân gian treo trên dây (để mờ), mấy cành đào; người đi chợ ở phía xa, để mờ. Bác Tân dắt xe thồ đi cạnh bố (áo bộ đội, ba lô con cóc trên vai). Nắng chiều. | BÁC TÂN: Nói thật tôi nghe. Công xá thế nào?<br>BỐ: Chủ thầu khất gần hết. Bảo ra Giêng mới trả. | Chợ đông, tiếng mặc cả lẫn vào nhau không rõ lời. |
 | 15 | Trong chợ | Trung cận hai người. Bác Tân (mũ lưỡi trai, áo khoác bông) dừng xe, quay phắt sang. Bố nhìn xuống hai bàn tay chai sạn của mình. | BÁC TÂN: Ba tháng trời mà về gần như tay trắng à?<br>BỐ: Không sao. Người ta có ứng ít tiền về quê. | Tiếng chợ lùi xa. |
 | 16 | Hàng quần áo trong chợ | Trung. Sạp tre che vải bạt, áo trẻ con treo thành dãy. Bố gỡ một chiếc áo bông đỏ, cỡ rộng hơn một đứa bé lên sáu, giơ lên ngắm. Bác Tân đứng cạnh giữ xe thồ. Bà hàng chỉ thấy lưng, không nói. | BỐ: Áo đỏ em hứa với cái Mít rồi. Lấy rộng, sang năm còn mặc.<br>BÁC TÂN: Ừ, trẻ con nó lớn nhanh lắm. | Tiếng chợ. |
-| 17 | Hàng quần áo | Cận tay, **không lời**. Bố đặt chiếc áo đỏ đã gấp vào ba lô đang mở. Trong ba lô: một bộ quần áo cũ gấp gọn, một hộp dầu cao tròn nhỏ (nắp trơn, không nhãn), một gói kẹo bọc giấy trơn (không chữ). Ba lô còn rộng chỗ. | (không lời) | Chợ nhỏ lại, vải bạt sột soạt. |
-| 18 | Hàng quần áo | Cận túi cóc bên hông ba lô. Mép một mảnh giấy gấp tư thò ra khỏi túi (giấy trơn, không thấy chữ). Bàn tay bố ấn mảnh giấy vào sâu, cài khuy túi lại. Bác Tân chỉ có tiếng, không có trong hình. | BÁC TÂN: Giấy gì mà chú cất kỹ thế?<br>BỐ: Giấy lộn ấy mà. Bác ra hàng dép với em. | Tiếng chợ. |
+| 17 | Hàng quần áo | Cận tay, **không lời**. Ba lô đã hạ khỏi vai, đặt trên mép sạp. Bố đặt chiếc áo đỏ đã gấp vào ba lô đang mở. Trong ba lô: một bộ quần áo cũ gấp gọn, một hộp dầu cao tròn nhỏ (nắp trơn, không nhãn), một gói kẹo bọc giấy trơn (không chữ). Ba lô còn rộng chỗ. | (không lời) | Chợ nhỏ lại, vải bạt sột soạt. |
+| 18 | Hàng quần áo | Cận túi cóc bên hông ba lô (ba lô vẫn đặt trên mép sạp). Mép một mảnh giấy gấp tư thò ra khỏi túi (giấy trơn, không thấy chữ). Bàn tay bố ấn mảnh giấy vào sâu, cài khuy túi lại. Bác Tân chỉ có tiếng, không có trong hình. | BÁC TÂN: Giấy gì mà chú cất kỹ thế?<br>BỐ: Giấy lộn ấy mà. Bác ra hàng dép với em. | Tiếng chợ. |
 | 19 | Hàng dép bên cạnh | Trung cận. Mẹt dép nhựa đủ cỡ. Bố cầm một đôi dép nhựa trẻ con còn mới, lật xem đế. Dưới mép mẹt thấy bàn chân bố: dép nhựa cũ, chiếc phải buộc dây thép. | BỐ: Dép thằng Đức đứt từ hồi em đi. Nó chẳng đòi bao giờ.<br>BÁC TÂN: Thì mua cho nó một đôi. Tết mà. | Tiếng chợ. |
 | 20 | Hàng dép | Cận. Một tay bố cầm đôi dép mới, tay kia cầm mấy tờ tiền giấy gập đôi, chỉ thấy mép (không thấy mặt tờ tiền). Mắt bố đi từ tiền sang dép, rồi sang hàng thịt phía xa. | BỐ: Mua dép thì hết tiền mua thịt. Tết phải có cân thịt gói bánh. | Tiếng dao chặt thịt trên thớt ở xa. |
 | 21 | Hàng dép | Trung. Bác Tân (áo khoác bông) móc túi áo lấy mấy tờ tiền gập, dúi sang. Bố đẩy bàn tay bác lại, lắc đầu. | BÁC TÂN: Tôi đưa chú vay. Ra Giêng trả cũng được.<br>BỐ: Thôi bác. Tết nhất, em không muốn mang nợ. | Tiếng chợ. |
@@ -72,17 +73,17 @@ Tập đầu, không có tập trước. Mở ngay giữa việc: Mít đứng �
 |---|---|---|---|---|
 | 25 | Đầu ngõ, chập tối | Toàn. Trời tím sẫm, còn một vệt ráng đỏ sau cây gạo trụi lá, không hoa; không trăng. Mít (khăn len quàng lệch, bím tóc dây len đỏ, áo bông hoa) ngồi bệt ở gốc râm bụt đầu ngõ, gà gật, rồi bật dậy. Trên dốc đê, bóng chiếc xe thồ chở hai người đang đổ xuống, chưa rõ mặt. | BỐ: Mít ơi! Đức ơi! Bố về rồi đây!<br>MÍT: Bố! Anh Đức ơi, bố về! | Xe đạp lạch cạch từ xa lại gần. Giọng bố gọi từ ngoài ngõ. |
 | 26 | Đầu ngõ | Trung. Xe thồ dừng ở đầu ngõ. Bố (áo bộ đội bạc màu, ba lô con cóc trên vai) đã xuống xe, một tay cầm xâu thịt buộc lạt; Mít (khăn len, áo bông hoa) ôm chặt chân bố. Bác Tân (mũ lưỡi trai) ngồi trên yên, một chân chống đất, cười nói to về phía sân. Mẹ (áo len tím than) vừa ra tới, đứng cách một bước, mắt chỉ nhìn bố. Trời còn chút tím, không trăng. | BÁC TÂN: Bà Tằm ơi! Tôi giao người tận ngõ nhá!<br>MẸ: Bố nó gầy rộc đi thế kia. | Chuông xe đạp, chó hàng xóm sủa. |
-| 27 | Cổng sân, liền đầu ngõ | Trung. Xe thồ đã đi. Đức (áo bông xanh sờn cổ) đỡ chiếc ba lô con cóc khỏi vai bố. Mít bám tay bố. Bà (khăn nhung đen, áo bông nâu) đứng ở bậc hiên phía sau, một tay vịn cột. Ánh điện vàng từ cửa hắt ra sân. | ĐỨC: Bố! Ba lô đâu, con xách cho.<br>BÀ: Rét thế mà mặc phong phanh. Vào nhà đã con. | Chân bước trên gạch. |
-| 28 | Trong nhà, gian giữa | Trung. Một bóng điện tròn ánh vàng yếu treo giữa nhà. Bố ngồi mép phản gỗ, ba lô con cóc mở bên cạnh. Mít (bím tóc dây len đỏ, áo bông hoa ngắn tay, đã bỏ khăn) chồm lên đầu gối bố. Bố rút từ ba lô ra chiếc áo bông đỏ. | MÍT: Bố ơi, bố có mua áo đỏ cho con không?<br>BỐ: Có. Áo đỏ của cái Mít đây. | Khuy ba lô, phản kẽo kẹt. |
-| 29 | Trong nhà | Cận. Mít áp chiếc áo bông đỏ lên ngực, **chưa xỏ tay**, cằm giữ cổ áo, ngước nhìn bố. Áo rộng, gấu áo dài quá gối Mít. Bóng điện vàng. | MÍT: Áo đỏ thật! Bố ơi, con mặc luôn nhá?<br>BỐ: Mặc thử một tí thôi. Mùng Một mới được diện. | Mít cười khúc khích. |
-| 30 | Trong nhà | Trung. Bố đưa xâu thịt buộc lạt cho mẹ (áo len tím than), tay kia đặt hộp dầu cao tròn nhỏ (nắp trơn, không nhãn) vào lòng bàn tay bà (khăn nhung đen, áo bông nâu). Mít **mặc áo đỏ** (rộng, tay áo trùm bàn tay) ngồi trên phản, cạnh gói kẹo bọc giấy trơn đã mở. Bóng điện vàng. | BỐ: Mẹ nó cầm cân thịt. Hộp dầu cao này của bà.<br>BÀ: Mua làm gì cho tốn. Bà có đau đâu. | Giấy gói kẹo sột soạt. |
+| 27 | Cổng sân, liền đầu ngõ | Trung. Xe thồ đã đi. Đức (áo bông xanh sờn cổ) đỡ chiếc ba lô con cóc khỏi vai bố. Bố một tay vẫn cầm xâu thịt buộc lạt, tay kia Mít bám. Bà (khăn nhung đen, áo bông nâu) đứng ở bậc hiên phía sau, một tay vịn cột. Ánh điện vàng từ cửa hắt ra sân. | ĐỨC: Bố! Ba lô đâu, con xách cho.<br>BÀ: Rét thế mà mặc phong phanh. Vào nhà đã con. | Chân bước trên gạch. |
+| 28 | Trong nhà, gian giữa | Trung. Một bóng điện tròn ánh vàng yếu treo giữa nhà. Bố ngồi mép phản gỗ, ba lô con cóc mở bên cạnh; xâu thịt buộc lạt đặt trên phản, cạnh ba lô. Mít (bím tóc dây len đỏ, áo bông hoa ngắn tay, đã bỏ khăn) chồm lên đầu gối bố. Bố rút từ ba lô ra chiếc áo bông đỏ. | MÍT: Bố ơi, bố có mua áo đỏ cho con không?<br>BỐ: Có. Áo đỏ của cái Mít đây. | Khuy ba lô, phản kẽo kẹt. |
+| 29 | Trong nhà | Cận. Mít áp chiếc áo bông đỏ lên ngực, **chưa xỏ tay**, cằm giữ cổ áo, ngước nhìn bố. Áo rộng, gấu áo dài quá gối Mít. Nền sau, nếu lọt vào khung: mép phản, ba lô mở và xâu thịt vẫn đặt cạnh ba lô. Bóng điện vàng. | MÍT: Áo đỏ thật! Bố ơi, con mặc luôn nhá?<br>BỐ: Mặc thử một tí thôi. Mùng Một mới được diện. | Mít cười khúc khích. |
+| 30 | Trong nhà | Trung. Bố nhấc xâu thịt buộc lạt trên phản đưa cho mẹ (áo len tím than), tay kia đặt hộp dầu cao tròn nhỏ (nắp trơn, không nhãn) vào lòng bàn tay bà (khăn nhung đen, áo bông nâu). Mít **mặc áo đỏ** (rộng, tay áo trùm bàn tay) ngồi trên phản, cạnh gói kẹo bọc giấy trơn đã mở. Bóng điện vàng. | BỐ: Mẹ nó cầm cân thịt. Hộp dầu cao này của bà.<br>BÀ: Mua làm gì cho tốn. Bà có đau đâu. | Giấy gói kẹo sột soạt. |
 | 31 | Trong nhà | Trung cận. Mẹ nhấc xâu thịt ngang mặt, ước lượng. Mít (mặc áo đỏ, tay áo trùm bàn tay) cầm kẹo, ngẩng lên hỏi. Đức (áo bông xanh) đứng tựa cột, hai tay sau lưng, không đòi gì. | MẸ: Cân thịt, gói sáu cái bánh là vừa khít.<br>MÍT: Thế quà của anh Đức đâu hả bố? | Nhà im dần. |
 | 32 | Trong nhà | Trung cận. Bố cúi lục ba lô, không nhìn con; trong ba lô chỉ còn bộ quần áo cũ. Bố lục sang cả túi cóc bên hông, khuy túi bật ra, để ngỏ. Mít (mặc áo đỏ) nghiêng đầu nhìn bố. | BỐ: Bố mua dép cho Đức rồi. Mà để quên trên xe khách.<br>MÍT: Thế ạ? Sao bố lại quên? | Tay lục vải bạt. |
 | 33 | Trong nhà | Cận sát nền gạch, **không lời**. Theo mắt Đức nhìn xuống: bàn chân bố đi đôi dép nhựa gót mòn vẹt, quai đứt buộc lại bằng dây thép xoắn. Cách một gang là chân Đức, chiếc dép phải nối bằng dây. Bóng điện vàng. | (không lời) | Chỉ còn tiếng Mít bóc giấy kẹo. |
 | 34 | Trong nhà | Trung cận. Đức (đầu húi cua, áo bông xanh) ngẩng lên nhìn bố. Bố rụt chân vào gầm phản. | ĐỨC: Dép bố cũng đứt quai kìa.<br>BỐ: Dép bố buộc dây thép, còn đi được chán. | Phản kẽo kẹt. |
 | 35 | Trong nhà | Trung. Đức lắc đầu, giơ chân phải cho bố xem chỗ dây nối. Mít (mặc áo đỏ) nhìn xuống chân bố rồi ngẩng nhìn bố. Bố không đáp. Mẹ (áo len tím than) nhìn sang bố. | ĐỨC: Con không cần dép đâu bố. Dép con nối dây rồi.<br>MÍT: Sao bố không mua dép cho bố ạ? | Im. |
 | 36 | Buồng trong | Trung cận. Buồng tối, ánh điện hắt qua khe cửa. Đức một mình kiễng chân nhấc con lợn đất nâu đỏ khỏi nóc hòm thóc, ôm vào ngực. | ĐỨC: Dép của bố, bố còn chẳng mua. Bố hết tiền rồi. | Tiền giấy sột soạt trong lợn. Không có tiếng xu. |
-| 37 | Sân gạch | Hai nhịp hình, ánh điện từ cửa hắt ra sân. **Nhịp một** (trung): Đức ôm lợn đất ra giữa sân, giơ cao bằng hai tay; cắt khi tay ở chỗ cao nhất, không vẽ lúc lợn vỡ. **Nhịp hai** (cận nền gạch, sau tiếng "choang"): con lợn đã vỡ nằm trên gạch, giữa mảnh sành là mấy cuộn tiền giấy nhỏ, nhàu (cuộn tròn, không thấy mặt tờ tiền, không có xu). Mít (mặc áo đỏ) đứng trên bậc hiên. | MÍT: Anh Đức ôm lợn đất ra sân làm gì?<br>MÍT: Á! Lợn vỡ rồi! Mẹ ơi! | "Choang" rơi vào giữa hai câu của Mít, rồi mảnh sành lăn trên gạch. |
+| 37 | Sân gạch | **Tính thành hai đoạn hình** (hai nhịp, cộng lại vẫn khoảng 5 giây), ánh điện từ cửa hắt ra sân. **Nhịp một** (trung): Đức ôm lợn đất ra giữa sân, giơ cao bằng hai tay; cắt khi tay ở chỗ cao nhất, không vẽ lúc lợn vỡ. **Nhịp hai** (cận nền gạch, sau tiếng "choang"): con lợn đã vỡ nằm trên gạch, giữa mảnh sành là mấy cuộn tiền giấy nhỏ, nhàu (cuộn tròn, không thấy mặt tờ tiền, không có xu). Mít (mặc áo đỏ) đứng trên bậc hiên. | MÍT: Anh Đức ôm lợn đất ra sân làm gì?<br>MÍT: Á! Lợn vỡ rồi! Mẹ ơi! | "Choang" rơi vào giữa hai câu của Mít, rồi mảnh sành lăn trên gạch. |
 | 38 | Sân gạch | Trung cận. Đức quỳ bên mảnh sành, dúi một nắm tiền giấy nhàu vào tay mẹ. Mẹ (áo len tím than) cúi xuống đỡ. | ĐỨC: Mẹ cầm lấy. Mai mẹ mua thêm thịt.<br>MẸ: Tiền con để dành mua bóng cơ mà? | Tiền giấy sột soạt. |
 | 39 | Sân gạch | Cận mặt Đức (đầu húi cua), ngẩng nhìn bố đang đứng ở bậc hiên. Ánh điện vàng hắt một bên má. Đức không khóc, nói bình thường. | ĐỨC: Tết có bố về là con vui rồi. Bóng để sang năm. | Im. Đàn bầu nhẹ vào. |
 | 40 | Sân gạch | Trung. Bố (áo bộ đội) quay lưng về phía con, ngồi thụp xuống nhặt mảnh sành bỏ vào lòng bàn tay, đầu cúi. Bà (khăn nhung đen) ở hiên cúi xuống túi trầu bên hông, lục mãi không lấy ra miếng nào. | BỐ: Để bố nhặt, kẻo giẫm phải mảnh sành.<br>BÀ: Cha bố mày. Đập thế còn gì là lợn. | Mảnh sành lách cách. |
@@ -94,14 +95,14 @@ Tập đầu, không có tập trước. Mở ngay giữa việc: Mít đứng �
 |---|---|---|---|---|
 | 42 | Bếp, nửa đêm | Toàn. Gian bếp mái rạ, vách ám bồ hóng, chạn bát ở góc. Một nồi bánh cỡ vừa trên bếp củi, lửa đỏ, hơi nước bốc. Cả nhà ngồi quanh: bà (khăn nhung đen), mẹ (áo len tím than), bố (áo bộ đội), Đức (áo bông xanh); Mít (mặc áo đỏ) tựa vào bà; mèo mướp cuộn tròn cạnh bếp. Ánh sáng chỉ có lửa bếp. | BÀ: Đức, canh nước cho bà. Cạn nước là bánh sống đấy.<br>ĐỨC: Vâng. Con vừa đổ thêm một gáo rồi. | Nước sôi lục bục, củi nổ lép bép. |
 | 43 | Bếp | Trung cận. Mít mặc chiếc áo bông đỏ (rộng, tay áo dài trùm bàn tay), bím tóc dây len đỏ, đầu ngoẹo vào vai bà, mắt díp. Mẹ với tay kéo lại vạt áo đỏ cho con. Lửa bếp. | MẸ: Dỗ mãi nó chẳng chịu cởi áo đỏ ra.<br>BÀ: Kệ cháu nó. Áo mới, ai chả muốn mặc. | Củi nổ. |
-| 44 | Bếp | Cận tay bố, lửa bếp. Bố cầm chiếc dép phải của Đức (chỗ quai đứt còn vết hàn cũ sần sùi, sợi dây nối đã tháo), dí đầu que sắt nung đỏ lên một mẩu nhựa cắt từ dép cũ chèn vào chỗ đứt; nhựa chảy, một sợi khói mỏng. Cuối cảnh bố nhúng chỗ hàn vào gáo nước. Đức ngồi cạnh, một chân trần, chỉ thấy đầu gối. | ĐỨC: Dép này mẹ hàn rồi, mấy hôm lại bung bố ạ.<br>BỐ: Phải chèn thêm mẩu nhựa dép cũ mới chắc. | Xèo nhẹ lúc hàn; xèo lần nữa lúc nhúng nước. |
+| 44 | Bếp | **Tính thành hai đoạn hình** (hai nhịp, cộng lại vẫn khoảng 5 giây), cận tay bố, lửa bếp. **Nhịp một**: bố cầm chiếc dép phải của Đức (chỗ quai đứt còn vết hàn cũ sần sùi, sợi dây nối đã tháo), dí đầu que sắt nung đỏ lên một mẩu nhựa cắt từ dép cũ chèn vào chỗ đứt; nhựa chảy, một sợi khói mỏng. **Nhịp hai**: bố nhúng chỗ hàn vào gáo nước. Đức ngồi cạnh, một chân trần, chỉ thấy đầu gối. Nếu phải bớt một đoạn: giữ nhịp một, để tiếng "xèo" lần hai làm việc nhúng nước. | ĐỨC: Dép này mẹ hàn rồi, mấy hôm lại bung bố ạ.<br>BỐ: Phải chèn thêm mẩu nhựa dép cũ mới chắc. | Xèo nhẹ lúc hàn; xèo lần nữa lúc nhúng nước. |
 | 45 | Bếp | Trung cận. Đức xỏ chiếc dép đã nguội, giậm một cái xuống nền bếp, cười; rồi cúi nhìn chiếc dép buộc dây thép dưới chân bố. | ĐỨC: Chắc hơn dép mới. Mai con hàn dép cho bố nhá?<br>BỐ: Ừ. Mai bố dạy. | Dép giậm trên nền đất. |
 | 46 | Bếp | Trung cận. Bố xoa cái đầu húi cua của Đức. Mít (áo đỏ) cựa mình bên vai bà, mắt vẫn nhắm, môi mấp máy. | BỐ: Tiền lợn đất của con, ra Giêng bố bù.<br>MÍT: Ra Giêng... bố có đi nữa không ạ? | Nước sôi. |
 | 47 | Bếp | Cận mặt bố, lửa hắt đỏ. Bố im một nhịp, cời thanh củi, rồi mới nói, không nhìn ai. Đức ngẩng nhìn bố. | BỐ: Ăn Tết đã con. Ngủ đi. | Củi nổ một tiếng to. |
 | 48 | Bếp | Trung. Bà (khăn nhung đen, áo bông nâu) tay vỗ nhẹ lưng Mít, mắt nhìn nồi bánh. Mẹ chống gối đứng dậy. | BÀ: Năm ngoái vắng bố nó. Năm nay đủ mặt, bà không phải phần bánh cho ai.<br>MẸ: Con lấy chăn cho Mít. | Nước sôi, mèo gừ gừ. |
 | 49 | Nhà trên | Trung. Bóng điện tròn vàng. Mẹ (áo len tím than) một tay ôm chiếc chăn bông cũ, tay kia nhấc ba lô con cóc của bố trên phản lên; túi cóc bên hông còn ngỏ khuy. Một mảnh giấy gấp tư rơi xuống nền gạch. | MẸ: Ba lô vứt đây chuột nó cắn. Ơ, giấy gì thế này? | Giấy chạm nền, rất khẽ. |
 | 50 | Nhà trên | Cận. Mẹ giở mảnh giấy dưới bóng điện. Mặt giấy quay về phía mẹ, người xem chỉ thấy lưng tờ giấy và đôi mắt mẹ đưa theo từng dòng. **Không vẽ chữ.** | MẸ: Giấy hẹn đi làm... Mùng bốn có mặt ở ga. Vào Nam, làm đủ một năm. | Tiếng cười từ bếp vọng lên. |
-| 51 | Cửa bên nhà trên, nhìn sang bếp | Toàn qua khung cửa, **không lời**. Gian bếp sáng hồng ánh lửa: bố đang cười, giơ chiếc dép vừa hàn cho bà xem; Đức cười; Mít ngủ trong áo đỏ; mèo mướp nằm cạnh bếp. Tiền cảnh là bóng lưng mẹ, tay cầm tờ giấy buông thõng. Khoảng trời trên mái bếp tối đen, không trăng. | (không lời) | Tiếng cười vọng lên, củi nổ. Đàn bầu nhẹ, không lời. |
+| 51 | Cửa bên nhà trên, nhìn sang bếp | Toàn qua khung cửa, **không lời**. Gian bếp sáng hồng ánh lửa: Đức chìa chân phải khoe chiếc dép vừa hàn với bà, bố cười; Mít ngủ trong áo đỏ; mèo mướp nằm cạnh bếp. Tiền cảnh là bóng lưng mẹ, tay cầm tờ giấy buông thõng. Khoảng trời trên mái bếp tối đen, không trăng. | (không lời) | Tiếng cười vọng lên, củi nổ. Đàn bầu nhẹ, không lời. |
 | 52 | Nhà trên | Cận mẹ. Bóng điện vàng trên đầu. Mẹ gấp tờ giấy, nắm chặt trong tay áp vào ngực áo len tím than, mắt vẫn nhìn về phía bếp. Bố không có trong hình. | BỐ: Mẹ nó ơi, lấy chăn mau kẻo con rét!<br>MẸ: Một năm... Sao anh không nói với em? | Giọng bố vọng lên từ bếp. Đàn bầu ngân một nốt rồi tắt. |
 | 53 (kết) | Bếp nhìn từ sân, nửa đêm | Toàn, hình tĩnh, **không lời**. Gian bếp nhỏ sáng lửa giữa đêm không trăng, khói bay lên mái rạ, cả nhà là mấy bóng người quanh nồi bánh. Chữ thêm khi ghép, không vẽ trong hình: tên seri và dòng "Phim hoạt hình làm bằng AI. Nhân vật và tình huống hư cấu." | (không lời) | Củi nổ, đàn bầu. |
 
@@ -151,8 +152,8 @@ Tập này không có giá, số tiền, pháp lý. Các mục dưới là chi t
 1. *Bỏ tiếng, chỉ nhìn hình*: Đạt phần lớn. Việc nào cũng có hình. Hai chỗ hình không tự nói được, phải nhờ lời: "chủ thầu khất gần hết" (cảnh 14) và nội dung tờ giấy (cảnh 50, cố ý không vẽ chữ).
 2. *Bỏ hình, chỉ đọc cột lời*: Đạt, và kín hơn vòng 1. Ba chỗ Hana báo người nghe bị mất nay đã có lời: lý do cần áo ("Áo con cộc rồi", cảnh 5); lần gieo tờ giấy ("Giấy gì mà chú cất kỹ thế?", cảnh 18); tờ giấy là giấy gì ("Giấy hẹn đi làm", cảnh 50, không còn "ông cai"). Cảnh 22 (bố đặt dép xuống) vẫn phải suy từ cảnh 24; em giữ theo lời Hana dặn.
 3. *Câu gọi tên cảm xúc, giảng đạo lý, không chạm vật*: ý "bố về là Tết" chỉ còn hai lần, mẹ ở cảnh 5 (nói tránh khi con hỏi áo) và Đức ở cảnh 39 (nói thật lòng). Không còn câu nào đọc lên như câu chủ đề. Câu giảng cách hàn dép đã bỏ; câu còn lại của bố ở cảnh 44 là lý do vì sao lần trước hàn không ăn. "Không sao. Bố lo được." không chạm vật, nhưng là câu cửa miệng của bố trong hồ sơ, dùng làm câu né.
-4. *Ai biết gì*: Đạt, đối chiếu bảng Sếp vừa sửa. Bác Tân biết chuyện khất công, không biết chuyện vào Nam (chỉ thấy bố cất một mảnh giấy, bố bảo "giấy lộn"). Đức không nghe ai kể, tự suy từ đôi dép. Mẹ ngờ, hỏi vì ba lô xẹp. Mẹ biết giấy hẹn ở cảnh 50; bố chưa biết. Không ai nói chữ "ông cai". Một chỗ lệch chữ với bảng, em báo Sếp ở cuối file: bảng ghi Đức "nói to" câu "bố hết tiền rồi", trong kịch bản Đức nói câu đó một mình (cảnh 36, Hana dặn giữ).
-5. *Áo, đồ vật, giờ*: Đạt, đã ghi hẳn vào đoạn "Cách đọc". Ba lô: vai bố suốt màn 2 → Đức đỡ (27) → phản (28) → mẹ nhấc (49); trong ba lô luôn còn bộ quần áo cũ. Xâu thịt: tay lái (23) → tay bố lúc xuống xe (26) → mẹ (30). Áo đỏ: sạp (16) → ba lô (17) → bố rút ra (28) → Mít ướm (29) → Mít mặc từ 30 tới hết tập. Tờ giấy: túi cóc, bố cài khuy (18) → khuy bật khi bố giả vờ lục tìm dép (32) → thấy lại túi ngỏ khuy, thò mép giấy (41) → rơi (49). Dép bố chiếc phải buộc dây thép thấy ở 11, 19 trước khi Đức nhìn thấy ở 33. Giờ: 3 giờ chiều → chập tối → nửa đêm, đêm không trăng.
+4. *Ai biết gì*: Đạt, đối chiếu bảng Sếp vừa sửa. Bác Tân biết chuyện khất công, không biết chuyện vào Nam (chỉ thấy bố cất một mảnh giấy, bố bảo "giấy lộn"). Đức không nghe ai kể, tự suy từ đôi dép. Mẹ ngờ, hỏi vì ba lô xẹp. Mẹ biết giấy hẹn ở cảnh 50; bố chưa biết. Không ai nói chữ "ông cai". Bảng ai biết gì nay đã ghi Đức "nói một mình" câu "bố hết tiền rồi", khớp cảnh 36.
+5. *Áo, đồ vật, giờ*: Đạt, đã ghi hẳn vào đoạn "Cách đọc". Ba lô: bố tự mang suốt màn 2 (đeo vai; hạ xuống mở ở 17, 18; ôm trong lòng ở 23, 24) → Đức đỡ (27) → phản (28) → mẹ nhấc (49); trong ba lô luôn còn bộ quần áo cũ. Xâu thịt: tay lái (23, 24) → tay bố (26, 27) → trên phản cạnh ba lô (28, 29) → mẹ (30, 31). Áo đỏ: sạp (16) → ba lô (17) → bố rút ra (28) → Mít ướm (29) → Mít mặc từ 30 tới hết tập. Tờ giấy: túi cóc, bố cài khuy (18) → khuy bật khi bố giả vờ lục tìm dép (32) → thấy lại túi ngỏ khuy, thò mép giấy (41) → rơi (49). Dép bố chiếc phải buộc dây thép thấy ở 11, 19 trước khi Đức nhìn thấy ở 33. Giờ: 3 giờ chiều → chập tối → nửa đêm, đêm không trăng.
 6. *Tự chấm*: bảng dưới.
 
 **Ba món đồ theo khung** (mỗi món ít nhất ba lần)
@@ -179,15 +180,22 @@ Tập này không có giá, số tiền, pháp lý. Các mục dưới là chi t
 | 5. Móc cuối | 4 | 5 | Tờ giấy có đủ ngày, nơi, hạn; câu của bà về phần bánh đứng ngay trước nên hạn "một năm" rơi trúng chỗ đau. |
 | **Tổng** | **20/25** | **22/25** | Trên sàn 18, không tiêu chí nào dưới 3, Logic 4. |
 
+Hana chấm vòng 2: **22/25, đạt** (Mở tập 4 · Lời 4 · Logic 4 · Cảm xúc 5 · Móc cuối 5). Anh duyệt lời ngày 22/12.
+
 ## Cần Sếp xem lại
-1. **P6, em không bỏ hẳn cảnh 27 cũ.** Em làm theo phương án thứ nhất của Hana (một nơi, xe thồ có trong hình): đảo thứ tự cho liền đường đi, đầu ngõ trước (cảnh 26: bố xuống xe, xâu thịt đã ở tay bố, bác Tân chào một câu, mẹ ra tới), cổng sân sau (cảnh 27: Đức đỡ ba lô, bà giục vào nhà). Lý do: bỏ hẳn thì bốn người (bác Tân, mẹ, Đức, bà) phải nói trong một cảnh, vượt hai lượt lời, hoặc phải bỏ câu của mẹ hay việc Đức đỡ ba lô. Để tổng vẫn là 53 cảnh như Hana tính, em gộp cảnh 3 cũ vào cảnh 2 (Hana ghi là gộp được). Sếp vẫn muốn bỏ thì xóa cảnh 26, đưa câu của mẹ sang cảnh 27 thay câu của bà: còn 52 cảnh.
-2. **Bảng ai biết gì** ghi "Đức nói to 'bố hết tiền rồi'". Trong kịch bản, câu đó Đức nói một mình trong buồng (cảnh 36, Hana dặn giữ nguyên). Cả nhà đoán ra bố hết tiền nhờ ba việc khác: Đức nói to "Dép bố cũng đứt quai kìa", Đức đập lợn đưa tiền, bố nói "ra Giêng bố bù". Sếp sửa chữ trong bảng cho khớp, hoặc bảo em đổi cảnh.
-3. **Cảnh 18, bác Tân thấy bố cất mảnh giấy và hỏi một câu.** Em thêm để người chỉ nghe không mất lần gieo tờ giấy (Hana mục 5.1). Bác chưa biết đó là giấy gì. Nếu Sếp giữ: thêm một dòng vào bảng ai biết gì. Nếu không: bỏ hai câu, cảnh 18 thành không lời, còn 84 câu.
-4. **"Bố hứa mua áo đỏ"** (cảnh 5, 16): em thêm để trả lời vì sao mua áo trước, dép sau (N4). Hồ sơ chưa ghi lời hứa này.
-5. **"Ba tháng trời"** (cảnh 15) lấy theo mục Sự thật đã chốt. Vì gộp cảnh 3 cũ, câu "từ hồi gặt xong" không còn trong tập.
-6. **Số câu 86**, dưới mức 95 đến 110 của phiếu đặt hàng, do N14. Sếp muốn dày lời hơn thì phải cho lại một số cảnh ba lượt.
-7. **Chữ còn sót trong file của Sếp**: `khung-tap-thu.md` màn 3 còn ghi "lọ dầu cho bà" (đã chốt hộp dầu cao), mục "Đã đối chiếu" còn ghi "tờ giấy hẹn của ông cai"; `ho-so-seri.md` tuyến A còn ghi "tờ giấy hẹn của ông cai". Kịch bản theo mục Sự thật đã chốt.
-8. **Loại dép** hồ sơ mới ghi "dép nhựa". Em tạm ghi quai hậu, chờ anh.
+Tám mục của vòng 2 đã xử lý xong, em ghi lại một dòng mỗi mục:
+1. P6, đảo cảnh 26 và 27 thay vì bỏ: **đã xong**, Hana vòng 2 đồng ý không cần bỏ.
+2. Bảng ai biết gì ghi Đức "nói to": **đã xong**, hồ sơ đã sửa thành "nói một mình".
+3. Cảnh 18, bác Tân thấy bố cất mảnh giấy: **đã xong**, Sếp giữ, bảng ai biết gì đã ghi.
+4. "Bố hứa mua áo đỏ": **đã xong**, hồ sơ đã ghi ở mục Sự thật đã chốt.
+5. "Ba tháng trời" thay cho "từ hồi gặt xong": **đã xong**, Hana vòng 2 đồng ý.
+6. Số câu 86: **đã xong**, anh đã duyệt lời.
+7. Chữ "ông cai", "lọ dầu" còn sót trong khung và hồ sơ: **đã xong**, Sếp đã sửa.
+8. Loại dép: **đã xong phần hồ sơ** (ghi tạm dép nhựa quai hậu); vẫn chờ anh chốt trước khi làm hình.
+
+Còn mở:
+- **S5** (cảnh 9, 42: Mít và Đức xưng "con" hay "cháu" với bà) và **S7** (cảnh 6: "Lợn đất ơi, ăn nốt tờ này."): lời giữ nguyên, chờ anh chọn. Anh đổi thì sửa cả file lời.
+- `khung-tap-thu.md` còn ghi số cảnh từng màn theo bản cũ (11, 13, 17, 12; nay là 10, 14, 17, 11) và chữ "mua thêm thịt gói bánh" ở màn 3 (Hana ghi ở mục V2.8).
 
 ## Đã sửa sau phiếu soát vòng 1
 
@@ -228,3 +236,17 @@ Tập này không có giá, số tiền, pháp lý. Các mục dưới là chi t
 | N15 | 11 → 10 | Ghi rõ còi xe là tiếng nối cảnh; Mít đứng yên, không quay đầu. |
 
 Ngoài danh sách, em sửa thêm theo mục 5.5 của phiếu: đám đông ở cảnh 11, 14 để mờ phía xa; cảnh 24 chỉ lấy nửa người trên; cảnh 9 còn một động tác chính.
+
+## Đã sửa sau phiếu soát vòng 2 (chỉ cột Hình và đoạn "Cách đọc")
+
+Không đổi câu thoại nào. File `tap-00-thu-loi.txt` không đổi.
+
+| # | Chỗ | Đã sửa thế nào |
+|---|---|---|
+| S1 | "Cách đọc", dòng xe thồ | Xâu thịt treo tay lái từ cảnh 23; cảnh 12 đến 21 chưa có thịt; cảnh 26 tay lái trống. Thêm một dòng riêng ghi đường đi của xâu thịt. |
+| S2 | Cảnh 27, 28, 29 (và 30) | Cảnh 27 bố một tay vẫn cầm xâu thịt. Cảnh 28, 29 xâu thịt đặt trên phản cạnh ba lô. Cảnh 30 bố nhấc từ phản lên đưa mẹ. |
+| S3 | "Cách đọc", dòng ba lô; cảnh 17, 18 | Bố tự mang suốt màn 2: đeo vai; cảnh 17, 18 hạ xuống mép sạp để mở; cảnh 23, 24 ôm trong lòng. Cảnh 17, 18 ghi thêm ba lô đặt trên mép sạp. |
+| S4 | Cảnh 51 | Đức chìa chân phải khoe chiếc dép vừa hàn với bà, bố cười (bố không còn giơ chiếc dép). |
+| S6 | Cảnh 37, 44; "Cách đọc"; dòng Cỡ | Ghi rõ hai cảnh này tính thành hai đoạn hình, cả tập 55 đoạn. Cảnh 44 chia nhịp một (hàn), nhịp hai (nhúng nước), nội dung không đổi; kèm cách bớt một đoạn Hana gợi ý. |
+| S5 | Cảnh 9, 42 | Giữ nguyên, chờ anh chọn. |
+| S7 | Cảnh 6 | Giữ nguyên, chờ anh chọn. |
