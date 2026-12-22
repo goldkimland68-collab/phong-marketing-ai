@@ -163,12 +163,14 @@ python3 cong-cu/giong_json2video.py --file loi-doc.txt --ra giong.mp3           
 python3 cong-cu/doc_giong.py --file loi-doc.txt --ra giong.mp3 --moc words.json   # dự phòng: ElevenLabs trực tiếp (chưa có khóa)
 python3 cong-cu/ghep_video_can.py --giong giong.mp3 --canh canh1.mp4 canh2.jpg --ra video.mp4
 python3 cong-cu/chep_loi.py video.mp4 [--ra loi.txt] [--so loi-doc.txt]            # chép lời nói ra chữ có mốc giây; so với lời đọc
+python3 cong-cu/tao_hinh.py --file mo-ta.txt --ra hinh.png [--mau nhan-vat.png boi-canh.png]   # hình phim hoạt hình bằng máy vẽ GPT (cần khóa OpenAI, mỗi ảnh tốn tiền)
 python3 cong-cu/tao_trang_tuan.py <năm>-tuan-<số>   # cần: pip install markdown
 python3 cong-cu/kiem_tra.py
 ```
 
 - **Gemini**: tra tin mới (`--tim-google`), đọc bảng số dài. **GPT**: thêm phương án tiêu đề, soát chéo, ảnh bìa minh họa.
 - **Giọng AI**: mặc định giọng **Adam đúng cài đặt của trợ lý "Xưởng Video Goldkim"** (ElevenLabs đời v4, tốc độ 1,25) qua tài khoản JSON2Video của anh (khóa đã lưu trong ô bảo mật của môi trường; công cụ đã đặt sẵn cài đặt này). **Không gọi Adam bằng model "elevenlabs" đời cũ** (đọc tiếng Việt ra tiếng nước ngoài, anh bác 18/12). Dự phòng: giọng tiếng Việt Azure Nam Minh hoặc Hoài My (`--model azure --giong vi-VN-NamMinhNeural --toc-do 1`). Phòng không nghe được tiếng: giọng hay cài đặt mới nào cũng phải để anh nghe xác nhận trước khi dựng.
+- **Tạo hình phim** (`tao_hinh.py`, từ 22/12): anh chọn tạo hình bằng GPT. Cần **khóa OpenAI** (trang platform.openai.com, nạp tiền trước; gói ChatGPT Plus hay Pro không kèm khóa này). Mỗi ảnh tốn tiền: chỉ chạy cho lời mô tả đã duyệt, báo anh số ảnh. Chỉ dùng cho hình phim hư cấu, không làm ảnh căn, dự án. **Phòng không đăng nhập được các trang cần tài khoản của anh** (Flow, ChatGPT, Facebook...): không nhận mật khẩu của anh; muốn phòng tự làm thì cần khóa do anh tạo, lưu trong ô bảo mật. JSON2Video **không tạo hình, không tạo hình động** (tài liệu của họ, 17/12/2026); mọi giọng đọc 0 lượt, chỉ tính 1 lượt mỗi giây video xuất ra.
 - **Chép lời** (`chep_loi.py`, từ 22/12): phòng đọc được lời trong video (phim mẫu, video đối thủ, video anh quay) và soát được giọng AI có đọc đúng chữ không. Lần đầu trên máy mới tự cài khoảng 5 phút. Chép đúng khoảng 9 phần 10 chữ; giọng hay hay dở, có hợp không thì vẫn phải anh nghe.
 - Công cụ báo thiếu khóa thì ghi lại, báo anh, làm tiếp phần không cần công cụ đó. Không bịa kết quả thay.
 

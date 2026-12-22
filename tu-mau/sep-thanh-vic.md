@@ -16,6 +16,7 @@
 - 22/12/2026: Phòng **đọc được lời trong video** bằng `cong-cu/chep_loi.py` (anh cho mở mạng tải bộ nhận dạng). Dùng để học phim mẫu và soát giọng AI đọc đúng chữ chưa. Vẫn không biết giọng hay hay dở: giọng mới vẫn phải anh nghe.
 - 22/12/2026: Đừng báo anh "sẽ có thẻ xin phép" khi chưa kiểm tra. Thư mục trên máy anh chưa bật chia sẻ thì phòng không xin vào được; kiểm tra danh sách trước rồi mới nói.
 - 22/12/2026 (L08): Anh chốt phim là **kênh riêng để kiếm tiền từ lượt xem trên YouTube và Facebook** (bật kiếm tiền, gắn quảng cáo), không phải kênh bất động sản. Sau này có thể lồng nhân vật bán một sản phẩm "bán như không bán", chỉ làm khi anh giao. Đề tài: **chuyện ở quê, Tết sắp tới, đời sống thế hệ 8x 9x, ít tiền nhưng giàu tình cảm**. Mỗi tập **3 đến 5 phút**. Anh **chưa biết gì về công cụ**, chỉ đang trả tiền Claude gói Max và Gemini gói Plus: mọi hướng dẫn công cụ phải từng bước, nói rõ tốn bao nhiêu. Anh muốn **sản xuất thử trước, phải hay**, rồi mới xây thành cốt truyện dài.
+- 22/12/2026 (L08): Anh duyệt tập thử. Anh muốn **phòng tự làm hình**, không muốn bấm tay ("e tự mở flow mà làm", "a cấp quyền cho e được mà"). Phòng không đăng nhập được trang cần tài khoản của anh; giải thích cho anh bằng một câu dễ hiểu: "cấp quyền cho phòng" là một cái khóa anh tạo, dán vào ô bảo mật. Anh chọn **tạo hình bằng GPT** và định mua ChatGPT Pro: đã báo anh gói Pro không kèm khóa, cái cần là khóa OpenAI nạp tiền trước. Khi đề xuất công cụ, đưa đường nào phòng **tự chạy được** lên đầu.
 
 ## Mẫu hay (làm theo)
 (Chưa có.)

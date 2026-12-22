@@ -10,6 +10,7 @@
 - 17/12/2026: Giọng Adam (ElevenLabs) là giọng tiếng Anh, đọc tiếng Việt dễ lơ lớ. Đang chờ anh hỏi Vbee có cho kết nối phần mềm không để chuyển sang giọng tiếng Việt.
 - 22/12/2026: Tạo giọng xong luôn chạy `python3 cong-cu/chep_loi.py <giong.mp3> --so <lời đọc .txt>`: dưới 75% là đọc sai tiếng, dừng và báo Sếp (bài học L05). Cũng dùng công cụ này để lấy mốc giây từng câu.
 - 22/12/2026 (L08): Anh muốn làm seri phim hoạt hình AI (lệnh PHIM, giáo trình `minh-trong-dung-phim`). Phòng chưa có công cụ làm hình động nhân vật biết nói; anh đang tự làm một dự án phim trên máy của anh. **Chờ Sếp ghi công cụ anh dùng vào đây rồi mới làm hình.** Không tự đăng ký dịch vụ, không tự tiêu tiền.
+- 22/12/2026 (L08): Anh chọn **tạo hình phim bằng GPT** (`cong-cu/tao_hinh.py`, cần khóa OpenAI của anh). Lời mô tả hình và giọng đề xuất ở `10-phim/nha-minh-ngay-ay/hinh-chuan.md`. Giọng tiếng Việt có trong danh mục ElevenLabs của JSON2Video, nhưng không có giọng trẻ con thật, giọng bà già: phải để anh nghe thử mới chọn. Chưa có lời anh cho tạo giọng thử thì chưa tạo.
 
 ## Mẫu hay (làm theo)
 - 18/12/2026: Giọng Adam v4 (đúng cài đặt Xưởng Video Goldkim, tốc độ 1,25) anh nghe ổn ("oke đó"), dùng làm giọng mặc định. Không dùng Adam đời cũ (model "elevenlabs"), đọc tiếng Việt ra tiếng nước ngoài.

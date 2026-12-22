@@ -58,6 +58,8 @@ def nhan_phim(duong_dan):
         return "Nhân vật, seri"
     if ten.startswith("khung"):
         return "Khung truyện"
+    if ten.startswith("hinh-chuan"):
+        return "Mô tả hình, giọng"
     return "Phim"
 
 
