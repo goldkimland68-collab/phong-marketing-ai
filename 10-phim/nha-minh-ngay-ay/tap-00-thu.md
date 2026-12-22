@@ -1,4 +1,4 @@
-Lệnh: L08 · Người làm: Ngọc Anh · Ngày: 22/12/2026 · Trạng thái: chờ Hana (vòng 2)
+Lệnh: L08 · Người làm: Ngọc Anh · Ngày: 22/12/2026 · Trạng thái: sẵn sàng để anh duyệt (Hana soát 2 vòng, đạt 22/25; còn 4 chỗ sửa nhỏ ở cột Hình, S1 đến S4 trong phiếu soát, làm trước khi giao làm hình)
 
 # Tập thử (tập 00): "Hai mươi tám Tết"
 

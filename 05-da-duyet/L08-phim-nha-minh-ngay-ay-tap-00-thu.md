@@ -4,6 +4,8 @@ Lệnh: L08 · Người làm: Hana · Ngày: 22/12/2026 · Trạng thái: phiế
 
 **Kết quả: TRẢ VỀ Ngọc Anh sửa (vòng 1) · Điểm: 20/25** · Soát chéo GPT: chưa (việc mức vừa; khóa GPT đang không dùng được)
 
+> **Vòng 2 (22/12/2026): ĐẠT, sẵn sàng để anh duyệt · Điểm: 22/25.** Xem mục "Vòng 2" ở cuối file. Phần dưới đây là phiếu vòng 1, giữ nguyên, số cảnh là số của bản cũ.
+
 Đã soát: `10-phim/nha-minh-ngay-ay/khung-tap-thu.md`, `tap-00-thu.md` (54 cảnh), `tap-00-thu-loi.txt`.
 Đối chiếu: `ho-so-seri.md`, `10-phim/phim-mau/tuoi-tho-mai-la.md`, tờ dữ kiện `01-thi-truong/L08-tet-que-thap-nien-90.md`, giáo trình `hana-soat-phim` (mục A, B, C; mục D chưa áp dụng vì chưa có bản dựng).
 Đã đếm lại bằng máy: 54 cảnh, 96 câu, 824 chữ, 6 cảnh không lời, 8 cảnh một câu, số câu từng vai đúng như Ngọc Anh ghi. File lời `.txt` khớp cột Lời của bảng cảnh từng câu một (96 trên 96).
@@ -273,3 +275,138 @@ Sửa cả `tap-00-thu.md` lẫn `tap-00-thu-loi.txt`. Ví dụ dưới đây ch
 - Sửa xong em soát vòng 2, chỉ soát các cảnh đã đổi và 12 mục logic.
 
 Giới hạn của phiếu này, nói thật: em không nghe được giọng, không xem được hình. Phần "đúng vùng" em góp theo hiểu biết chung và đã ghi "cần anh đọc", không phải kết luận. Tờ dữ kiện mới ở mức tóm tắt tìm kiếm. Hana không duyệt thay anh.
+
+---
+
+# Vòng 2 (22/12/2026)
+
+**Kết quả vòng 2: ĐẠT, sẵn sàng để anh duyệt · Điểm: 22/25** · Soát chéo GPT: chưa (việc mức vừa; khóa GPT đang không dùng được)
+
+Đã soát: bản mới của `10-phim/nha-minh-ngay-ay/tap-00-thu.md` (53 cảnh) và `tap-00-thu-loi.txt`; mục "Sự thật đã chốt" và bảng ai biết gì trong `ho-so-seri.md`; `khung-tap-thu.md` bản sửa. Phạm vi như đã hẹn: các cảnh đã đổi, 12 mục logic, chấm lại 5 tiêu chí. **Số cảnh trong mục này là số mới.**
+Đếm lại bằng máy: 53 cảnh, 86 câu, 802 chữ, 6 cảnh không lời (10, 17, 22, 33, 51, 53), 8 cảnh một câu, không cảnh nào quá hai lượt lời, không cảnh nào quá 21 chữ: đúng như Ngọc Anh ghi. File `.txt` khớp cột Lời 86 trên 86 câu. So lại với lời 3 tập phim mẫu: không câu nào trùng từ 4 chữ liền, không trùng tên.
+
+## V2.1 Bảy mục phải sửa
+
+| # | Cảnh (số mới) | Kết quả | Ghi chú |
+|---|---|---|---|
+| P1 | 14, 15 | **Đạt** | "Chủ thầu khất gần hết" · "Ba tháng trời mà về gần như tay trắng à?" · "Người ta có ứng ít tiền về quê." Hết chọi nhau, cảnh 15 hết lặp ý, khớp mục Sự thật đã chốt. Bác Tân biết "ba tháng" vì là hàng xóm: hợp lý. |
+| P2 | 44 (khớp 7, 19) | **Đạt** | "Dép này mẹ hàn rồi, mấy hôm lại bung bố ạ." · "Phải chèn thêm mẩu nhựa dép cũ mới chắc." Trả lời được cả hai câu hỏi (sao chưa ai hàn; sao bố hàn thì chắc). Vết hàn cũ có trong hình cảnh 7 và 44. Chữ "lại đứt" ở cảnh 7 giờ có nghĩa. |
+| P3 | 27, 48 (còn 5, 39) | **Đạt** | Ý "bố về là Tết" còn hai lần: mẹ nói tránh (5), Đức nói thật lòng (39). Câu bà ở 27 chạm việc thật ("mặc phong phanh"). Câu bà ở 48 xem V2.6. |
+| P4 | 16, 29, 30 trở đi | **Đạt** | "Lấy rộng, sang năm còn mặc" khớp tay áo trùm bàn tay. Cảnh 29 ghi rõ chưa xỏ tay. Từ cảnh 30 tới hết tập cột Hình đều ghi Mít mặc áo đỏ (em soát đủ 30, 31, 32, 35, 37, 42, 43, 46, 51). |
+| P5 | 13, 17, 18, 32, 41 | **Đạt** | Bác Tân chỉ nhấc thử đáy ba lô. Cảnh cũ tách hai, mỗi hình một việc. Cảnh 32 "chỉ còn bộ quần áo cũ". Cảnh 41 thấy lại túi ngỏ khuy, mép giấy. Còn một câu ở đoạn "Cách đọc" viết lỏng, xem V2.3. |
+| P6 | 26, 27 | **Đạt** | Đảo thứ tự là cách sửa đúng: đầu ngõ rồi mới cổng sân, xâu thịt đã ở tay bố, mỗi cảnh hai lượt lời. Em đồng ý với Sếp là không cần bỏ. Còn thiếu một dòng về xâu thịt ở cảnh 27 đến 29, xem V2.3. |
+| P7 | 50, 52 | **Đạt** | "Giấy hẹn đi làm... Mùng bốn có mặt ở ga. Vào Nam, làm đủ một năm." Không "ông cai", không "hết năm", không tên ga, tên tàu. Câu cuối "Một năm... Sao anh không nói với em?" đứng được. |
+
+Mười lăm mục "nên sửa" (N1 đến N15): Ngọc Anh làm đủ cả. Mít mở lời còn 5 trên 9 cảnh của màn 1 (trước là 8 trên 10).
+
+## V2.2 Ý kiến về bốn điều Sếp quyết thêm
+
+- **Đảo cảnh 26, 27, gộp cảnh 3 cũ vào 2**: đồng ý. Mất câu "từ hồi gặt xong" nhưng "ba tháng trời" ở cảnh 15 thay được.
+- **Cảnh 18 thêm hai câu về tờ giấy**: đồng ý, và được thêm một cái lợi: bác Tân vừa nghe bố chối "giấy lộn ấy mà" (cất kỹ mà bảo giấy lộn) nên câu "Chú thì nói dối dở lắm" ở cảnh 24 rơi trúng hơn. Bảng ai biết gì đã ghi bác Tân chỉ thấy mảnh giấy: khớp.
+- **Câu cuối "Một năm..."**: đồng ý. Nó gặt lại "sang năm còn mặc" (16) và "phần bánh" (48). "Mùng bốn" đã được đọc rõ ở cảnh 50, vẫn dùng làm đồng hồ cho tập sau.
+- **"Bố hết tiền rồi" Đức nói một mình**: hồ sơ đã ghi "nói một mình", khớp cảnh 36.
+
+## V2.3 Các chỗ sửa có làm hỏng chỗ khác không
+
+**Trong truyện và trong lời: không sinh vênh mới.** Em dò từng mối nối mới:
+- "nhỡ bố **lại** không về" (2) khớp "Năm ngoái vắng bố nó" (48) và hồ sơ (Tết năm ngoái bố không về).
+- "Bố hứa mua áo đỏ" (5) khớp "Áo đỏ em hứa với cái Mít rồi" (16) và hồ sơ.
+- "Nó chẳng đòi bao giờ" (19) khớp cảnh 31: người hỏi quà cho Đức là Mít, Đức đứng tựa cột không đòi.
+- "Em mách mẹ nhá?" (7) khớp cảnh 8: mẹ hỏi, Mít bụm miệng, không mách.
+- "em bảo để quên trên xe" (24) khớp câu nói dối ở 32.
+- "Người ta có ứng ít tiền" (15) khớp "Người ta trả đủ công không" (41).
+- Gáo nước bố nhúng dép (44) đã có từ cảnh 42 ("đổ thêm một gáo").
+- Bác Tân thấy mảnh giấy (18) nhưng không nhắc lại ở 23, 24, 26: không ai biết quá điều mình thấy.
+
+**Câu mới thêm**: không câu nào sai thời. Giọng đúng người: "Em mách mẹ nhá?" (Mít), "Rét thế mà mặc phong phanh" (bà), "Giấy lộn ấy mà" (bố nói tránh, câu ngắn), "Giấy gì mà chú cất kỹ thế?" (bác Tân tò mò, to tiếng). Một câu hơi lệch giọng: cảnh 6, Đức nói với con lợn "Lợn đất ơi, ăn nốt tờ này" nghe bé hơn thằng bé "ra vẻ người lớn" trong hồ sơ; nó đang ở một mình nên chấp nhận được.
+
+**Ở cột Hình: bốn chỗ viết lỏng hoặc thiếu, sinh ra khi gom ghi chú và đảo cảnh.** Chưa phải hình sai, nhưng để nguyên thì người làm hình dễ vẽ sai. Mỗi chỗ một dòng, xem V2.7 (S1 đến S4):
+- Đoạn "Cách đọc" ghi xe thồ có "xâu thịt treo tay lái" và ghi là "áp cho mọi cảnh". Thịt tới cảnh 23 mới có (mua sau cảnh 22). Vẽ theo thì từ cảnh 12 đã thấy thịt, trong khi cảnh 20 bố còn đang tính tiền mua thịt.
+- Đoạn "Cách đọc" ghi ba lô "ở vai bố suốt màn 2", nhưng cảnh 17 ba lô đang mở để cất áo, cảnh 23 bố ôm trong lòng.
+- Xâu thịt: cảnh 26 ở tay bố, cảnh 30 bố đưa mẹ; cảnh 27, 28, 29 không ghi ở đâu (cảnh 28 bố cần hai tay rút áo).
+- Cảnh 45 Đức đã xỏ chiếc dép vừa hàn; cảnh 51 bố lại "giơ chiếc dép vừa hàn cho bà xem". Chỗ này có từ vòng 1, em sót, nay báo.
+
+## V2.4 12 mục logic trên bản mới
+
+| # | Mục | Kết quả | Ghi chú |
+|---|---|---|---|
+| 1 | Nối tập | Đạt | Tập đầu. |
+| 2 | Nhân quả | Đạt | Thêm một mắt xích: chối "giấy lộn" (18), bị bảo "nói dối dở" (24), nói dối thật (32), khuy bật, giấy rơi (49). |
+| 3 | Lý do | Đạt | Hết ba chỗ hở: tiền công (14, 15), chuyện hàn dép (44), áo trước dép sau (16, 19). |
+| 4 | Ai biết gì | Đạt | Đối chiếu bảng Sếp sửa: bác Tân biết khất công, chỉ thấy mảnh giấy; Đức tự suy, nói một mình; mẹ ngờ rồi biết giấy hẹn ở 50; bố chưa biết mẹ biết. |
+| 5 | Thời gian | Đạt | "Ba tháng trời" khớp "từ sau vụ mùa". Chiều, chập tối, nửa đêm không đổi. |
+| 6 | Đồ vật | Đạt | Đường đi của ba lô, áo đỏ, tờ giấy, dép, lợn đất, khăn, hộp dầu cao, gói kẹo đều khớp từng cảnh. Còn ba dòng ghi chú phải bổ sung (S1 đến S3), không phải mâu thuẫn giữa các cảnh. |
+| 7 | Người | Đạt | Áo đỏ hết vênh. Áo, tóc, món đồ, tuổi đúng hồ sơ. Xưng hô đúng hồ sơ; riêng chuyện cháu xưng "con" với bà (9, 42) em đưa sang phần anh đọc. |
+| 8 | Giọng nhân vật | Đạt | Xem V2.3. |
+| 9 | Đúng thời, đúng vùng | Đạt | Chữ mới ("đèo", "dầu cao", "phong phanh", "giấy lộn", "mách mẹ", "ứng tiền", "phần bánh") không chữ nào lạc thời. Vẫn chờ anh đọc như người quê Bắc. |
+| 10 | Không thừa | Đạt | Không ý nào nói quá ba lần. Không còn cảnh lặp ý. |
+| 11 | Người mới xem | Đạt | Sau 6 cảnh đã rõ bốn người ở nhà, đang chờ bố, là hai tám Tết (chữ "Tết" có ngay cảnh 2), năm ngoái bố không về, bố hứa áo đỏ. Tên "bà Tằm" có từ cảnh 12. |
+| 12 | Móc cuối | Đạt | Đủ ngày, nơi, hạn. Tập sau có chỗ nối. |
+
+Mười hai mục đều đạt. Nhóm "sai là trả về" (4, 5, 6, 7): không mục nào không đạt.
+
+## V2.5 Bảng điểm
+
+| Tiêu chí | Vòng 1 | Vòng 2 | Trích cảnh, câu |
+|---|---|---|---|
+| 1. Mở tập | 4 | 4 | 10 giây đầu đã có nỗi sợ cụ thể: "Mẹ ơi, nhỡ bố **lại** không về thì sao?" (2), chữ "Tết" có ngay. Vẫn là cảnh ngóng, chưa căng; tới "Ơ, sao nhẹ thế?" (13) truyện mới kéo. |
+| 2. Lời đời thường, rõ ý | 4 | 4 | Hết ý lặp, hết câu giảng cách hàn dép, người chỉ nghe không còn mất chỗ nào. Câu mới hay: "Nó chẳng đòi bao giờ" (19), "Em mách mẹ nhá?" (7), "Áo mới, ai chả muốn mặc" (43). Chưa cho 5 vì ba câu còn hơi gượng (6 "Lợn đất ơi..."; 24 bố tự khai trước câu sẽ nói dối; 9 và 42 cháu xưng "con" với bà) và cả tập chưa có người quê Bắc đọc. |
+| 3. Logic | 3 | 4 | Mười hai mục đạt. Giữ ở 4 vì bốn dòng cột Hình chưa kín (V2.3); bổ sung xong là 5. |
+| 4. Cảm xúc không nói thẳng | 5 | 5 | Các cảnh em dặn giữ, lời còn nguyên (22, 33, 34, 36, 39, 40, 45 đến 47). Thêm hai việc làm nhỏ: bố mua áo rộng cho "sang năm còn mặc" (16), bà giục con vào nhà vì "mặc phong phanh" (27). |
+| 5. Móc cuối | 4 | 5 | "Vào Nam, làm đủ một năm" (50) rơi ngay sau "bà không phải phần bánh cho ai" (48) và sau câu Mít hỏi "ra Giêng bố có đi nữa không" (46). Hết tập còn đúng một câu hỏi phải biết: mẹ có hỏi không, mùng bốn bố có đi không. |
+| **Tổng** | 20 | **22/25** | Trên sàn 18, không tiêu chí nào dưới 3, Logic 4: **đạt**. |
+
+## V2.6 Thử lại "chỉ nghe tiếng" (file lời mới)
+
+- **Cảnh 17, 18 (tờ giấy)**: đạt. Người nghe được: "Giấy gì mà chú cất kỹ thế?", "Giấy lộn ấy mà. Bác ra hàng dép với em." Biết có một tờ giấy bố đang giấu, và bố lảng sang chuyện khác.
+- **Cảnh 49, 50 (giấy hẹn)**: đạt. "Ơ, giấy gì thế này?" lặp đúng câu hỏi của bác Tân ở chợ, người nghe tự nối. "Giấy hẹn đi làm" nói thẳng là giấy gì.
+- **Cảnh 48 (phần bánh)**: đạt, tự hiểu được. "Năm ngoái vắng bố nó" giải nghĩa luôn cho chữ "phần bánh" đứng sau. Không còn là câu bài học.
+- **Cảnh 44 (hàn dép)**: bỏ câu bố mở lời nên người nghe vào thẳng giữa việc. Vẫn hiểu nhờ "mẹ hàn rồi... lại bung", tiếng xèo, và "Mai con hàn dép cho bố" ở cảnh sau.
+- **Cảnh 22**: vẫn phải suy từ cảnh 24, nhưng nay bố nói thẳng "em bảo để quên trên xe" nên suy rất dễ.
+- **Cảnh 5**: "Áo con cộc rồi" đã nói ra lý do cần áo.
+- Kể lại cả tập bằng file lời: được, kín hơn vòng 1.
+
+## V2.7 Sửa nhỏ còn lại (không cần vòng 3)
+
+Không chỗ nào đụng tới truyện. S1 đến S4 làm trước khi giao Minh Trọng làm hình; S5 chờ anh đọc; S6, S7 tùy Ngọc Anh.
+
+| # | Cảnh | Chỗ | Một ví dụ |
+|---|---|---|---|
+| S1 | "Cách đọc", dòng xe thồ | "xâu thịt treo tay lái" áp cho mọi cảnh | "xâu thịt treo tay lái **từ cảnh 23**; cảnh 12 đến 21 chưa có thịt." |
+| S2 | 27, 28, 29 | Không ghi xâu thịt ở đâu | Cảnh 27: tay kia bố vẫn cầm xâu thịt. Cảnh 28, 29: xâu thịt đặt trên phản cạnh ba lô. |
+| S3 | "Cách đọc", dòng ba lô | "ở vai bố suốt màn 2" | "Bố tự mang suốt màn 2: đeo vai; cảnh 17, 18 hạ xuống mở; cảnh 23 ôm trong lòng." |
+| S4 | 51 | Bố giơ chiếc dép mà Đức đã xỏ từ cảnh 45 | "Đức chìa chân khoe chiếc dép vừa hàn với bà, bố cười." |
+| S5 | 9, 42 | Mít, Đức xưng "con" với bà | Người Bắc thường xưng "cháu" với bà: "Cháu ngóng bố cơ.", "Cháu vừa đổ thêm một gáo rồi." Có từ vòng 1, em sót. Cần anh đọc. |
+| S6 | 44, 37 | Cảnh 44 có hai động tác (hàn, nhúng nước); cảnh 37 là hai nhịp hình | Cảnh 44 để tiếng "xèo" lần hai làm việc nhúng nước. Cảnh 37 ghi rõ là hai đoạn hình, để Minh Trọng tính 54 đoạn. |
+| S7 | 6 | "Lợn đất ơi, ăn nốt tờ này." hơi bé so với Đức | "Thêm tờ này nữa. Sắp đủ mua bóng rồi." Không bắt sửa. |
+
+## V2.8 Việc của Sếp (không chặn việc trình anh)
+
+1. Cảnh 45 Đức hứa "Mai con hàn dép cho bố", bố nhận lời. Hồ sơ lại ghi từ tập 01 "dép bố vẫn buộc dây thép". Tập 01 (sáng 29) phải trả lời hứa này hoặc có lý do chưa làm.
+2. Khung còn sót chữ cũ: màn 3 "mua thêm thịt **gói bánh**" (bánh gói ngay tối 28, kịch bản chỉ nói "mua thêm thịt"); số cảnh từng màn (11, 13, 17, 12) nay là 10, 14, 17, 11.
+3. Mục "Cần Sếp xem lại" số 2, 4, 7 trong file của Ngọc Anh đã cũ: hồ sơ và khung đã được sửa đúng các chỗ đó.
+4. Tên seri chưa tra trùng: cần Minh Phương tra trước khi đăng.
+
+## V2.9 Cần anh xác nhận (gom lại, 8 mục, theo thứ tự quan trọng)
+
+Trước khi duyệt kịch bản:
+1. **Câu cuối tập**: "Một năm... Sao anh không nói với em?" (đang dùng) hay "Mùng bốn... Sao anh không nói với em?".
+2. **Câu của bà ở cảnh 48**: "Năm ngoái vắng bố nó. Năm nay đủ mặt, bà không phải phần bánh cho ai." có thuận tai anh không; bà gọi con trai là "bố nó" hay "bố chúng nó".
+3. **Xưng hô**: "bố, mẹ" hay "bố, u", dùng suốt seri; cháu xưng với bà là "cháu" hay "con" (cảnh 9, 42).
+4. **Lời ăn tiếng nói**, anh đọc như người quê Bắc: "phỏng", "đèo", "công xá", "Tết nhất", "gầy rộc", "phong phanh", "còn đi được chán", "dầu cao", "giấy lộn", "mách mẹ", "khất", "ra Giêng", "diện", "cạn nước là bánh sống", "cha bố mày".
+5. **Đời sống nhà anh ngày ấy**: gói bánh tối 28 rồi luộc qua đêm; chợ huyện chiều 28 còn họp, còn thịt không; thịt Tết mua chợ hay đụng lợn; để dành bằng lợn đất hay ống tre; có kiêng vay nợ ngày Tết; mẹ tự hàn dép cho con; người đi làm xa mang gì về. Anh có chuyện thật nào thì đổi vào cảnh 4, 30, 43.
+
+Trước khi làm hình:
+6. **Loại dép** (đang tạm ghi dép nhựa quai hậu); anh xem hình chuẩn xe khách, ba lô con cóc, áo bông, và hình Mít có giống bé trong phim mẫu không.
+7. **Giọng 6 vai**: anh nghe duyệt, Mít và Đức trước.
+
+Trước khi đăng:
+8. **Tên seri, tên kênh, logo, lời nhắn cuối tập**; cài đặt "không dành cho trẻ em" và nhãn nội dung AI (cần Minh Phương mở trang gốc soát lại tờ dữ kiện kiếm tiền và tra trùng tên).
+
+## V2.10 Kết luận vòng 2
+
+**ĐẠT: sẵn sàng để anh duyệt.** Điểm 22/25 (Mở tập 4 · Lời 4 · Logic 4 · Cảm xúc 5 · Móc cuối 5). Bảy mục phải sửa đều đạt, mười hai mục logic đều đạt, các chỗ sửa không làm hỏng truyện.
+
+Vì sao đạt mà vẫn còn danh sách sửa: vòng 1 có chỗ hở trong truyện và hình mâu thuẫn với lời; vòng 2 không còn chỗ nào như vậy. Bốn dòng S1 đến S4 là ghi chú cho người làm hình, chưa kín; bổ sung xong trước khi giao Minh Trọng thì không cần soát vòng 3.
+
+Giới hạn như vòng 1: em không nghe được giọng, không xem được hình; phần đúng vùng là góp ý chờ anh đọc. Hana không duyệt thay anh.

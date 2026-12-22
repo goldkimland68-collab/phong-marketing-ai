@@ -1,4 +1,4 @@
-Lệnh: L08 · Người làm: Sếp Thành Vic · Ngày: 22/12/2026 · Trạng thái: bản gọn để làm thử, chờ anh duyệt
+Lệnh: L08 · Người làm: Sếp Thành Vic · Ngày: 22/12/2026 · Trạng thái: bản gọn để làm thử, Hana đã soát cùng tập thử, chờ anh duyệt
 
 # Hồ sơ seri "Nhà Mình Ngày Ấy" (tên tạm)
 
@@ -64,7 +64,7 @@ Tập thử: từ chiều đến đêm **28 tháng Chạp**. Màn 1 khoảng 3 g
 - **Nếp bán bớt**: để trả tiền phân đạm mua chịu vụ mùa (bà biết). Khoản mẹ vay bác Tân tiền thuốc là khoản khác (bà và bố chưa biết).
 - **Nhà**: gian giữa có phản gỗ, buồng có hòm thóc. Bếp là gian riêng, đứng ở cửa bên nhà trên nhìn thấy bếp.
 - **Lịch**: năm trong truyện tháng Chạp có ngày 30. Đêm 28 không trăng. Cây gạo trên đê mùa này trụi lá, chưa có hoa.
-- **Hình cố định từ tập 01**: dép Đức có vết hàn; Mít mặc áo đỏ từ mùng Một; dép bố vẫn buộc dây thép.
+- **Hình cố định từ tập 01**: dép Đức có vết hàn; Mít mặc áo đỏ từ mùng Một. Dép bố còn buộc dây thép cho tới khi Đức hàn cho bố: cuối tập thử Đức hứa "mai con hàn dép cho bố", **tập 01 phải có cảnh trả lời hứa này**.
 
 ## Quy ước
 - **Kiểu vẽ riêng**: hoạt hình vẽ tay hai chiều, nét mảnh, màu nước ấm; nền vẽ kỹ; ánh sáng chủ đạo là nắng chiều mùa đông, bóng điện tròn vàng và lửa bếp. Không bắt chước hình của kênh nào.

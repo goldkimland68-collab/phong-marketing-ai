@@ -44,7 +44,21 @@ def md_dong(text):
 LOAI = {"01-thi-truong": "Dữ kiện", "02-kenh-tgd": "Kế hoạch", "03-kich-ban": "Bài",
         "03-tin-dang": "Tin đăng", "04-video": "Gói đăng", "05-da-duyet": "Kiểm duyệt",
         "06-khach-hang": "Khách", "07-cham-soc": "Tin khách", "08-bao-cao": "Báo cáo",
-        "09-quang-cao": "Quảng cáo"}
+        "09-quang-cao": "Quảng cáo", "10-phim": "Phim"}
+
+
+def nhan_phim(duong_dan):
+    """Tên tab dễ hiểu cho file trong 10-phim/."""
+    ten = os.path.basename(duong_dan)[:-3]
+    if "phim-mau" in duong_dan:
+        return "Phim mẫu"
+    if ten.startswith("tap-"):
+        return "Kịch bản " + ten.replace("tap-", "tập ").replace("-thu", " (thử)")
+    if ten.startswith("ho-so-seri"):
+        return "Nhân vật, seri"
+    if ten.startswith("khung"):
+        return "Khung truyện"
+    return "Phim"
 
 
 def lenh_tuan(tuan):
@@ -135,7 +149,7 @@ def main():
             if dd.endswith(".md") and thu_muc in LOAI and os.path.exists(os.path.join(GOC, dd)):
                 if dd not in tab:
                     id_ = "f-" + re.sub(r"[^a-z0-9]+", "-", dd[:-3].lower()).strip("-")
-                    nhan = f"{ma} {LOAI[thu_muc]}"
+                    nhan = f"{ma} {nhan_phim(dd) if thu_muc == '10-phim' else LOAI[thu_muc]}"
                     if any(n == nhan for _, n, _ in muc):
                         nhan += f" {sum(n.startswith(nhan) for _, n, _ in muc) + 1}"
                     tab[dd] = id_
