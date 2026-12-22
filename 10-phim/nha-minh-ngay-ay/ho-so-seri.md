@@ -29,7 +29,7 @@ Nhà năm người ở xóm Bãi: bố đi làm thuê xa, mẹ và bà ở nhà 
 | Tên | Tuổi, vai | Muốn gì | Sợ gì | Đang giấu gì | Cách nói | Hình cố định |
 |---|---|---|---|---|---|---|
 | **Bà Tằm** | 68, bà nội, góa chồng | Con cháu đủ mặt | Thành gánh nặng cho con | Bớt thuốc của mình để dành tiền mừng tuổi cháu | Xưng "bà", gọi "con", "cháu". Hay nhắc thời đói. "Có sao ăn vậy." "Cha bố mày." | Khăn nhung đen vấn tóc, áo bông nâu, lưng hơi còng, túi vải đựng trầu bên hông |
-| **Anh Lực** (bố) | 36, làm thuê ở Hà Nội từ sau vụ gặt | Vợ con có cái Tết không thua ai | Con thấy mình bất lực | Bị chủ thầu khất nửa tiền công; ông cai hẹn mùng bốn vào Nam làm | Ít lời, câu ngắn. "Không sao." "Bố lo được." Gọi vợ là "mẹ nó", "mẹ cái Mít" | Gầy, rắn, da sạm; áo bộ đội bạc màu, **ba lô con cóc**, dép nhựa buộc dây thép |
+| **Anh Lực** (bố) | 36, làm thuê ở Hà Nội từ sau vụ gặt | Vợ con có cái Tết không thua ai | Con thấy mình bất lực | Bị chủ thầu khất gần hết tiền công, chỉ được ứng ít tiền về quê; đã nhận lời một ông cai thợ vào Nam làm đủ một năm, hẹn mùng bốn ở ga | Ít lời, câu ngắn. "Không sao." "Bố lo được." Gọi vợ là "mẹ nó", "mẹ cái Mít" | Gầy, rắn, da sạm; áo bộ đội bạc màu, **ba lô con cóc**, dép nhựa buộc dây thép |
 | **Chị Hiền** (mẹ) | 33, làm ruộng, nuôi lợn, bán rau | Chồng thôi phải đi xa | Nợ | Đã vay bác Tân tiền thuốc cho bà | Nói nhanh, thẳng, tính từng đồng. Gọi chồng "bố nó", "anh" | Tóc kẹp sau gáy, **áo len tím than cũ, khăn len quàng cổ**, tay hay lau vào vạt áo |
 | **Đức** | 10, anh cả, học lớp bốn | Một quả bóng; bố ở nhà | Bố lại đi | Biết nhà túng nhưng vờ không biết | Xưng "con", với em xưng "anh". Hay ra vẻ người lớn: "Mày biết gì." | Đầu húi cua, áo bông xanh sờn cổ, **dép nhựa đứt quai nối bằng dây** |
 | **Mít** | 6, em út | Áo mới; bố về | Bóng tối, bị bỏ ở nhà | Không giấu gì: hay nói ra điều người lớn tránh | Hỏi suốt: "Sao ...?" "Thế ạ?" Gọi anh là "anh Đức" | **Hai bím tóc buộc dây len đỏ**, áo bông hoa đã ngắn tay |
@@ -38,21 +38,33 @@ Nhà năm người ở xóm Bãi: bố đi làm thuê xa, mẹ và bà ở nhà 
 Con mèo mướp của nhà tên là Mướp (hay nằm cạnh bếp).
 
 ## Tuyến truyện (mở trong tập thử, kéo dài khi thành seri)
-- **A. Bố có phải đi xa nữa không?** Bố giấu tờ giấy hẹn của ông cai: mùng bốn vào Nam. Mẹ biết ở cuối tập thử.
+- **A. Bố có phải đi xa nữa không?** Bố giấu tờ giấy hẹn đi làm: mùng bốn có mặt ở ga, vào Nam làm đủ một năm. Mẹ biết ở cuối tập thử.
 - **B. Món nợ của mẹ.** Mẹ vay bác Tân tiền thuốc cho bà; bà thì lén bớt thuốc. Hai người giấu nhau vì thương nhau.
 - **C. Đức lớn lên.** Đứa trẻ hiểu chuyện sớm, những lần nhường nhỏ.
 
 ## Bảng ai biết gì
 | Sự thật | Ai biết | Ai chưa biết | Người xem biết từ | Gỡ ở |
 |---|---|---|---|---|
-| Bố bị khất nửa tiền công | Bố, bác Tân | Mẹ, bà, Mít | Tập thử, màn 2 | Đức đoán ra ở màn 3; mẹ ngờ ở màn 3; bố nói thật với mẹ ở tập sau |
+| Bố bị chủ thầu khất gần hết tiền công | Bố, bác Tân | Mẹ, bà, hai con (chỉ biết bố hết tiền, chưa biết vì sao) | Tập thử, màn 2 | Màn 3: Đức tự hiểu ra (nói một mình "bố hết tiền rồi"). Cả nhà đoán bố hết tiền qua đôi dép buộc dây thép của bố, việc Đức đập lợn đất và câu "ra Giêng bố bù"; mẹ hỏi "người ta trả đủ công không", bố lảng. Bố nói thật với mẹ ở tập sau |
 | Bố không mua được dép cho Đức, nói là để quên trên xe | Bố, bác Tân | Mẹ, bà, Mít | Tập thử, màn 2 | Đức hiểu ở màn 3 |
-| Ông cai hẹn bố mùng bốn vào Nam | Bố | Cả nhà | Tập thử, màn 4 | Mẹ thấy tờ giấy cuối tập thử; hai vợ chồng nói chuyện ở tập sau |
+| Bố đã nhận lời vào Nam làm đủ một năm, mùng bốn có mặt ở ga | Bố (bác Tân chỉ thấy bố cất kỹ một mảnh giấy ở chợ, chưa biết giấy gì) | Cả nhà | Tập thử, màn 4 | Mẹ thấy tờ giấy hẹn cuối tập thử; bố chưa biết là mẹ biết; hai vợ chồng nói chuyện ở tập sau |
 | Mẹ vay bác Tân tiền thuốc | Mẹ, bác Tân | Bố, bà | Chưa (để tập sau) | Tập sau |
 | Bà bớt thuốc để dành tiền mừng tuổi | Bà | Cả nhà | Chưa (để tập sau) | Tập sau |
 
 ## Lịch trong truyện
 Tập thử: từ chiều đến đêm **28 tháng Chạp**. Màn 1 khoảng 3 giờ chiều; màn 2 cùng lúc đó ở phố huyện rồi trên đê; màn 3 chập tối; màn 4 nửa đêm bên nồi bánh.
+
+## Sự thật đã chốt (Sếp chốt 22/12 sau phiếu soát vòng 1 của Hana; mọi tập phải khớp)
+- **Tiền công**: bố đi phụ hồ ở Hà Nội từ sau vụ mùa (gặt tháng Mười âm), khoảng ba tháng. Chủ thầu **khất gần hết**, chỉ ứng cho ít tiền về quê, hẹn ra Giêng trả. Số tiền ứng đủ mua một cân thịt, một cái áo trẻ con, hộp dầu cao, gói kẹo; không đủ thêm đôi dép.
+- **Chủ thầu và ông cai là hai người.** Chủ thầu ở Hà Nội là người đang nợ công. Ông cai là cai thợ cùng huyện, đưa thợ vào Nam làm công trình, công trả theo tháng; bố nhận lời vì không còn tin tiền chủ thầu. Phần công chủ thầu còn nợ, bố định nhờ bác Tân lên lấy hộ (chưa nói với ai). Trong lời thoại tập thử không cần nhắc "ông cai": tờ giấy là **giấy hẹn đi làm**.
+- **Đi bao lâu**: đủ một năm, tới Tết sang năm.
+- **Tết năm ngoái bố không về** (ở lại trông công trình lấy thêm công). Vì thế năm nay cả nhà ngóng, và bà có lệ "phần bánh" cho người vắng.
+- **Dép của Đức**: dép nhựa quai hậu (tạm ghi, chờ anh xem có đúng loại trẻ con quê hay đi không), đứt quai từ hồi bố đi. Mẹ đã hàn một lần nhưng không ăn, lại bung, nên Đức nối tạm bằng dây. Bố hàn chắc tay hơn (chèn thêm mẩu nhựa dép cũ). **Dép của bố**: dép nhựa, chiếc bên phải đứt quai, buộc dây thép.
+- **Cái áo đỏ**: trước khi đi bố đã hứa Tết về mua áo đỏ cho Mít. Bố mua rộng một cỡ để sang năm còn mặc được, tay áo dài trùm bàn tay Mít. Bố cho mặc thử tối 28, Mít không chịu cởi.
+- **Nếp bán bớt**: để trả tiền phân đạm mua chịu vụ mùa (bà biết). Khoản mẹ vay bác Tân tiền thuốc là khoản khác (bà và bố chưa biết).
+- **Nhà**: gian giữa có phản gỗ, buồng có hòm thóc. Bếp là gian riêng, đứng ở cửa bên nhà trên nhìn thấy bếp.
+- **Lịch**: năm trong truyện tháng Chạp có ngày 30. Đêm 28 không trăng. Cây gạo trên đê mùa này trụi lá, chưa có hoa.
+- **Hình cố định từ tập 01**: dép Đức có vết hàn; Mít mặc áo đỏ từ mùng Một; dép bố vẫn buộc dây thép.
 
 ## Quy ước
 - **Kiểu vẽ riêng**: hoạt hình vẽ tay hai chiều, nét mảnh, màu nước ấm; nền vẽ kỹ; ánh sáng chủ đạo là nắng chiều mùa đông, bóng điện tròn vàng và lửa bếp. Không bắt chước hình của kênh nào.
